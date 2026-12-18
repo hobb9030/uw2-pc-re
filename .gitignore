@@ -1,0 +1,39 @@
+# Build output
+/build/
+/out/
+/dist/
+
+# User-supplied original game files. Never commit these.
+/uw2_orig/
+*.LZW
+*.DAT
+*.MES
+*.EXE
+*.COM
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Save files, dumps and generated frames
+*.sav
+*.bmp
+*.png
+*.wav
+*.ogg
+*.flac
+
+# Local tooling / editor state
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

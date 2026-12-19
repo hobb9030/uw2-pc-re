@@ -14,6 +14,8 @@ The port is written in C11 and uses SDL3 for the window, input and display
 layer. It does not ship game data. To run it, you need a legally obtained copy
 of the original English MS-DOS release.
 
+**If you want to help or contribute with the project, contact me by email at hobb90922@gmail.com**
+
 ## Project goals
 
 - Reimplement the game's behaviour as portable source code, keeping the

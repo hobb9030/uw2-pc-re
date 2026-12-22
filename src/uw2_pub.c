@@ -65,6 +65,19 @@ enum {
     PH_WAIT_INV_536
 };
 
+/* Opt-in extension; 0 keeps the original three patron submenu items. */
+static int pb_duel_enabled = 0;
+
+void uw2_pb_set_duel_enabled(int enabled)
+{
+    pb_duel_enabled = enabled ? 1 : 0;
+}
+
+unsigned uw2_pb_patron_item_count(void)
+{
+    return UW2_PB_PATRON_ITEMS + (pb_duel_enabled ? 1u : 0u);
+}
+
 static unsigned pb_u16(const uint8_t *p)
 {
     return (unsigned)p[0] | ((unsigned)p[1] << 8);
@@ -683,7 +696,7 @@ static void pb_open_submenu(uw2_pb_state *pb)
 {
     pb->kind = UW2_PB_KIND_CHOICE;
     pb->choice_record = UW2_PB_MENU_PATRON;
-    pb->choice_items = UW2_PB_PATRON_ITEMS;
+    pb->choice_items = uw2_pb_patron_item_count();
     pb->choice_order = 0u;
     pb->choice_mask = 0u;
     pb->choice_epoch++;
@@ -696,7 +709,7 @@ static void pb_back_to_submenu(uw2_pb_state *pb)
 {
     pb->kind = UW2_PB_KIND_CHOICE;
     pb->choice_record = UW2_PB_MENU_PATRON;
-    pb->choice_items = UW2_PB_PATRON_ITEMS;
+    pb->choice_items = uw2_pb_patron_item_count();
     pb->choice_order = 0u;
     pb->choice_mask = 0u;
     pb->choice_epoch++;
@@ -1850,6 +1863,9 @@ unsigned uw2_pb_choose(uw2_pb_state *pb, const uw2_pb_env *env, int index)
         if (index == 2) {                        /* Hire */
             pb_start_hire(pb, env, pb->patron, 1);
             return UW2_PB_OUT_STILL;
+        }
+        if (index == 3) {                        /* Duel (opt-in extension) */
+            return pb_duel_enabled ? UW2_PB_OUT_DUEL : UW2_PB_OUT_STILL;
         }
         return UW2_PB_OUT_STILL;
     }

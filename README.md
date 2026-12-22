@@ -6,9 +6,10 @@ Windows and Linux.
 
 > **Status: work in progress. This is not a finished game and not a playable
 > full-game replacement yet.** The repository is a public development snapshot:
-> parts of the UI, save system and town services already run, while large parts
-> of the game loop are still missing. See [docs/status.md](docs/status.md) for
-> the current coverage and known gaps.
+> parts of the UI, save system and town services, plus prototype sea/duel/
+> naval-battle and story-host code, are present, while the full story content
+> and playable campaign are still missing. See [docs/status.md](docs/status.md)
+> for the current coverage and known gaps.
 
 The port is written in C11 and uses SDL3 for the window, input and display
 layer. It does not ship game data. To run it, you need a legally obtained copy
@@ -90,8 +91,9 @@ with an `uw2_orig/` folder.
 
 The no-argument entry point follows the original startup sequence where the
 corresponding parts are implemented: intro scenes, title, start menu, hero
-selection, a new-game flow, then the town screen. Many in-game actions and the
-sea phase are incomplete.
+selection, a new-game flow, then the town screen and its connected prototypes.
+Many in-game actions, the full sea/navigation phase and the story content are
+still incomplete.
 
 ## Status at a glance
 
@@ -103,14 +105,25 @@ Already prototyped in this snapshot:
 - town screen, panel, tab menus, common list forms and townspeople;
 - load/save slot UI and byte-preserving save-slot writes;
 - building entry and interaction flows, including the church, bank, market,
-  pub, shipyard, harbour and lodge services (with incomplete branches);
-- the story-script virtual machine and the dialog layer.
+  pub, shipyard, harbour, lodge, item shop and palace actions (with incomplete
+  branches);
+- a sea vertical slice (leaving port, sailing, port call/arrival) and basic NPC
+  fleet activity;
+- pub gambling (Black Jack and poker dice), the shared duel core/art and the
+  pub duel screen;
+- a naval-battle prototype: battle core, AI, settlement, turn flow, pre-battle
+  dialog, supporting fleets, outcome screen, prizes/cargo and loyalty-based
+  withdrawal;
+- the story-script virtual machine, the dialog layer, and headless story host
+  core/UI primitives (not yet wired into the game loop).
 
 Still missing or incomplete:
 
-- a complete playable game loop and the full sea/navigation phase;
-- naval combat, duels, endings and many story actions;
-- several shipyard, harbour and service sub-flows;
+- a complete playable game loop, full story integration and the remaining
+  storylines, quests, royal missions, prologues and endings;
+- full world-map navigation, strategic fleet routing and sea events;
+- complete naval-combat/duel presentation parity and several shipyard, harbour,
+  palace, collector/cartographer and guild sub-flows;
 - audio playback (OPL2/OPL3 and CD audio);
 - complete mouse/keyboard/UI parity with the original;
 - verified Linux support, packaging and CI;

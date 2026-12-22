@@ -817,8 +817,10 @@ static void ba_sy_sync(uw2_ba_state *st)
         st->kind = UW2_BA_KIND_TEXT;
         memcpy(st->text_input, m->text_input, sizeof st->text_input);
         st->text_max = m->text_max;
-        (void)snprintf(st->text, sizeof st->text, "%s\n%s_",
-                       m->text, m->text_input);
+        (void)snprintf(st->text, sizeof st->text, "%.*s\n%.*s_",
+                       (int)(sizeof st->text - sizeof st->text_input - 2u),
+                       m->text,
+                       (int)sizeof st->text_input - 1, m->text_input);
         break;
     default:
         st->kind = UW2_BA_KIND_NONE;
@@ -899,6 +901,67 @@ static void ba_hb_sync(uw2_ba_state *st)
                      i < UW2_BA_LIST_LABELS; i++) {
             memcpy(st->list_labels[i], m->list_labels[i],
                    UW2_BA_LIST_LABEL);
+        }
+        break;
+    default:
+        st->kind = UW2_BA_KIND_NONE;
+        break;
+    }
+}
+
+/* --- Item Shop (doc-first [D]): proxy to uw2_itemshop ------------------ */
+
+static int ba_is_env(uw2_is_env *e, const uw2_ba_ctx *c)
+{
+    memset(e, 0, sizeof *e);
+    if (c == NULL || c->slot == NULL) {
+        return 0;
+    }
+    e->slot = c->slot;
+    e->hero = c->hero;
+    e->port = c->port;
+    e->tick = c->tick;
+    e->msg = c->msg;
+    e->msg2 = c->msg2;
+    e->rng = c->rng;
+    return 1;
+}
+
+static void ba_is_sync(uw2_ba_state *st)
+{
+    const uw2_is_state *m = &st->is;
+    unsigned i;
+
+    if (!m->active) {
+        st->active = 0;
+        st->kind = UW2_BA_KIND_NONE;
+        st->list_labeled = 0;
+        return;
+    }
+    st->active = 1;
+    st->msg = m->msg;
+    memcpy(st->text, m->text, sizeof st->text);
+    st->input_max = 0u;
+    st->list_labeled = 0;
+    switch (m->kind) {
+    case UW2_IS_KIND_MSG:
+        st->kind = UW2_BA_KIND_MSG;
+        break;
+    case UW2_IS_KIND_YN:
+        st->kind = UW2_BA_KIND_YN;
+        break;
+    case UW2_IS_KIND_LIST:
+        st->kind = UW2_BA_KIND_LIST;
+        st->list_type = m->list_type;
+        st->list_count = m->list_count;
+        st->list_cursor = m->list_cursor;
+        st->list_scroll = m->list_scroll;
+        st->list_labeled = 1;
+        for (i = 0u; i < m->list_count && i < UW2_IS_MAX_LABELS &&
+                     i < UW2_BA_LIST_LABELS; i++) {
+            memset(st->list_labels[i], 0, UW2_BA_LIST_LABEL);
+            memcpy(st->list_labels[i], m->list_labels[i], UW2_IS_LABEL);
+            st->list_ids[i] = (uint8_t)m->list_ids[i];
         }
         break;
     default:
@@ -1167,6 +1230,76 @@ static int ba_gossip_meet(uw2_ba_state *st, const uw2_ba_ctx *c)
     return UW2_BA_OUT_STILL;
 }
 
+/* Palace -> Defect (`0x3051D`): switch the protagonist's affiliation, move
+ * the home port, clear the new nation's pending royal aid and update
+ * Friendship.  The original message sequence (458, YES/NO, 459/460) is
+ * handled by the item state machine. */
+static void ba_palace_defect_apply(const uw2_ba_ctx *c)
+{
+    uint8_t *slot;
+    uint8_t *sailor;
+    uint8_t *fame;
+    uint8_t *country;
+    unsigned hero;
+    unsigned old_nation;
+    unsigned new_nation;
+    unsigned fleet_id;
+
+    if (c == NULL || c->slot == NULL || c->hero >= UW2_BA_SAILOR_COUNT) {
+        return;
+    }
+    slot = (uint8_t *)c->slot;
+    hero = c->hero;
+    new_nation = c->port_nation & 7u;
+    if (new_nation >= UW2_BA_NATION_N) {
+        return;
+    }
+    sailor = slot + UW2_BA_OFS_SAILOR +
+             (size_t)hero * UW2_BA_SAILOR_SIZE;
+    old_nation = sailor[UW2_BA_SAILOR_STATUS] & 0x07u;
+
+    country = slot + UW2_BA_OFS_COUNTRY +
+              (size_t)new_nation * UW2_BA_COUNTRY_SIZE;
+    if (country[UW2_BA_COUNTRY_TARGET] == 7u) {
+        country[UW2_BA_COUNTRY_TARGET] = 6u;
+    }
+    country[UW2_BA_COUNTRY_AID] = 0u;
+    country[UW2_BA_COUNTRY_AID + 1u] = 0u;
+    country[UW2_BA_COUNTRY_AID + 2u] = 0u;
+
+    fleet_id = sailor[UW2_BA_SAILOR_FLEET];
+    if (fleet_id < UW2_BA_FLEET_COUNT) {
+        uint8_t *fleet = slot + UW2_BA_OFS_FLEETS +
+                         (size_t)fleet_id * UW2_BA_FLEET_SIZE;
+
+        fleet[UW2_BA_FLEET_HOME] = (uint8_t)c->port;
+    }
+
+    fame = slot + UW2_BA_OFS_FAME + (size_t)hero * UW2_BA_FAME_SIZE;
+    if (old_nation < 7u) {
+        uint8_t *oldf = fame + UW2_BA_FAME_NATION + old_nation;
+
+        if (*oldf >= 30u) {
+            *oldf = (uint8_t)(*oldf - 30u);
+        }
+    }
+    {
+        uint8_t *newf = fame + UW2_BA_FAME_NATION + new_nation;
+        unsigned v = (unsigned)*newf + 10u;
+
+        if (v > 200u) {
+            v = 200u;
+        }
+        if (v < 100u) {
+            v = 100u;
+        }
+        *newf = (uint8_t)v;
+    }
+    sailor[UW2_BA_SAILOR_STATUS] =
+        (uint8_t)((sailor[UW2_BA_SAILOR_STATUS] & 0xF0u) |
+                  (new_nation & 0x07u));
+}
+
 int uw2_ba_item_begin(uw2_ba_state *st, uw2_ba_ctx *c, unsigned item)
 {
     uw2_pb_visit visit;
@@ -1312,6 +1445,71 @@ int uw2_ba_item_begin(uw2_ba_state *st, uw2_ba_ctx *c, unsigned item)
             return 1;
         }
         return 0;
+    }
+
+    if (c->building == 9u &&
+        (item == UW2_IS_CMD_BUY || item == UW2_IS_CMD_SELL)) {
+        /* Item Shop Buy/Sell [D] */
+        uw2_is_env e;
+
+        if (!ba_is_env(&e, c)) {
+            return 0;
+        }
+        st->mode = UW2_BA_MODE_ITEM;
+        st->item = item;
+        st->active = 1;
+        if (uw2_is_begin(&st->is, &e, item) == UW2_IS_OUT_DONE) {
+            st->msg = st->is.msg;
+            memcpy(st->text, st->is.text, sizeof st->text);
+            st->active = 0;
+            st->mode = UW2_BA_MODE_NONE;
+            st->kind = UW2_BA_KIND_NONE;
+            return 1;
+        }
+        ba_is_sync(st);
+        return 1;
+    }
+
+    if (c->building == 5u && item == UW2_BA_PALACE_CMD_DEFECT) {
+        /* Palace -> Defect `0x3051D`: 458 -> YES/NO -> 459/460. */
+        st->mode = UW2_BA_MODE_ITEM;
+        st->item = item;
+        st->active = 1;
+        ba_show(st, c, UW2_BA_MSG_PALACE_DEFECT_ASK, UW2_BA_KIND_MSG, NULL,
+                0u);
+        st->step = 1;
+        return 1;
+    }
+
+    if (c->building == 5u && item == UW2_BA_PALACE_CMD_GOLD) {
+        /* Palace → Gold `0x3063A` [D]: aid to the nation in thousands of gold. */
+        const unsigned nation = c->port_nation & 7u;
+        const unsigned aid = uw2_ba_country_byte(c->slot, nation,
+                                                 UW2_BA_COUNTRY_AID);
+        const uint32_t gold = uw2_ba_gold(c->slot);
+
+        st->mode = UW2_BA_MODE_ITEM;
+        st->item = item;
+        st->active = 1;
+        st->nation = nation;
+        st->pending = aid;
+        if (aid == 0u) {
+            ba_show(st, c, UW2_BA_MSG_PALACE_GOLD_NONE, UW2_BA_KIND_MSG, NULL,
+                    0u);
+            st->step = 1;
+        } else if ((uint64_t)gold + 1000u * (uint64_t)aid >
+                   (uint64_t)UW2_BA_GOLD_CAP) {
+            ba_show(st, c, UW2_BA_MSG_GOLD_MAX, UW2_BA_KIND_MSG, NULL, 0u);
+            st->step = 1;
+        } else {
+            ba_arg a;
+
+            ba_arg_num(&a, (long)aid);
+            ba_show(st, c, UW2_BA_MSG_PALACE_GOLD_GIVE, UW2_BA_KIND_MSG, &a,
+                    1u);
+            st->step = 2;
+        }
+        return 1;
     }
 
     if (c->building == 4u) {                     /* Lodge `0x29543` */
@@ -1585,6 +1783,7 @@ static int ba_finish(uw2_ba_state *st)
     st->pb.active = 0;
     st->sy.active = 0;
     st->hb.active = 0;
+    st->is.active = 0;
     return UW2_BA_OUT_DONE;
 }
 
@@ -1592,6 +1791,11 @@ static int ba_finish(uw2_ba_state *st)
  * (0x2EA1F..0x2EA3D) the exchange ends and it returns to the Lodge list. */
 static int ba_pb_result(uw2_ba_state *st, const uw2_ba_ctx *c, unsigned out)
 {
+    if (out == UW2_PB_OUT_DUEL) {
+        st->duel_sailor = st->pb.patron;
+        (void)ba_finish(st);
+        return UW2_BA_OUT_DUEL;
+    }
     if (out != UW2_PB_OUT_DONE) {
         ba_pb_sync(st);
         return UW2_BA_OUT_STILL;
@@ -1706,6 +1910,54 @@ int uw2_ba_advance(uw2_ba_state *st, const uw2_ba_ctx *c)
         }
         ba_hb_sync(st);
         return UW2_BA_OUT_STILL;
+    }
+    if (st->is.active) {                         /* Item Shop [D] */
+        uw2_is_env e;
+        unsigned out;
+
+        if (!ba_is_env(&e, c)) {
+            return ba_finish(st);
+        }
+        out = uw2_is_advance(&st->is, &e);
+        if (out == UW2_IS_OUT_DONE) {
+            return ba_finish(st);
+        }
+        ba_is_sync(st);
+        return UW2_BA_OUT_STILL;
+    }
+
+    if (c->building == 5u && st->item == UW2_BA_PALACE_CMD_DEFECT) {
+        if (st->step == 1) {
+            st->kind = UW2_BA_KIND_YN;
+            st->step = 2;
+            return UW2_BA_OUT_STILL;
+        }
+        if (st->step == 3) {
+            return ba_finish(st);
+        }
+        if (st->step == 4) {
+            ba_palace_defect_apply(c);
+            return ba_finish(st);
+        }
+        return ba_finish(st);
+    }
+
+    if (c->building == 5u && st->item == UW2_BA_PALACE_CMD_GOLD) {
+        if (st->step == 2) {
+            const uint32_t award = (uint32_t)st->pending * 1000u;
+            const unsigned nation = st->nation & 7u;
+
+            uw2_ba_gold_store(c->slot,
+                              uw2_ba_gold(c->slot) + award);
+            c->slot[UW2_BA_OFS_COUNTRY +
+                    (size_t)nation * UW2_BA_COUNTRY_SIZE +
+                    UW2_BA_COUNTRY_AID] = 0u;
+            ba_show(st, c, UW2_BA_MSG_PALACE_GOLD_BYE, UW2_BA_KIND_MSG, NULL,
+                    0u);
+            st->step = 3;
+            return UW2_BA_OUT_STILL;
+        }
+        return ba_finish(st);
     }
 
     if (c->building == 10u) {
@@ -2383,6 +2635,20 @@ int uw2_ba_cancel(uw2_ba_state *st, const uw2_ba_ctx *c)
         ba_hb_sync(st);
         return UW2_BA_OUT_STILL;
     }
+    if (c != NULL && st->is.active) {             /* Item Shop [D] */
+        uw2_is_env e;
+        unsigned out;
+
+        if (!ba_is_env(&e, c)) {
+            return ba_finish(st);
+        }
+        out = uw2_is_cancel(&st->is, &e);
+        if (out == UW2_IS_OUT_DONE) {
+            return ba_finish(st);
+        }
+        ba_is_sync(st);
+        return UW2_BA_OUT_STILL;
+    }
     if (c != NULL && st->active && st->kind == UW2_BA_KIND_NUM &&
         st->step == 20 &&
         ((c->building == 0u && st->item == 2u) ||
@@ -2542,6 +2808,36 @@ int uw2_ba_answer(uw2_ba_state *st, const uw2_ba_ctx *c, int yes)
         ba_hb_sync(st);
         return UW2_BA_OUT_STILL;
     }
+    if (st->is.active) {                         /* Item Shop [D] */
+        uw2_is_env e;
+        unsigned out;
+
+        if (!ba_is_env(&e, c)) {
+            return ba_finish(st);
+        }
+        out = uw2_is_answer(&st->is, &e, yes);
+        if (out == UW2_IS_OUT_DONE) {
+            return ba_finish(st);
+        }
+        ba_is_sync(st);
+        return UW2_BA_OUT_STILL;
+    }
+    if (c->building == 5u && st->item == UW2_BA_PALACE_CMD_DEFECT) {
+        if (st->step != 2) {
+            return ba_finish(st);
+        }
+        if (!yes) {
+            ba_show(st, c, UW2_BA_MSG_PALACE_DEFECT_NO, UW2_BA_KIND_MSG,
+                    NULL, 0u);
+            st->step = 3;
+        } else {
+            ba_show(st, c, UW2_BA_MSG_PALACE_DEFECT_YES, UW2_BA_KIND_MSG,
+                    NULL, 0u);
+            st->step = 4;
+        }
+        return UW2_BA_OUT_STILL;
+    }
+
     if (c->building == 6u && st->item == 1u) {   /* Guild Country Info: 86 */
         if (st->step != 1) {
             return ba_finish(st);
@@ -2732,6 +3028,20 @@ int uw2_ba_list_select(uw2_ba_state *st, const uw2_ba_ctx *c, int index)
             return ba_finish(st);
         }
         ba_hb_sync(st);
+        return UW2_BA_OUT_STILL;
+    }
+    if (st->is.active) {                         /* Item Shop [D] */
+        uw2_is_env e;
+        unsigned out;
+
+        if (!ba_is_env(&e, c)) {
+            return ba_finish(st);
+        }
+        out = uw2_is_list_select(&st->is, &e, index);
+        if (out == UW2_IS_OUT_DONE) {
+            return ba_finish(st);
+        }
+        ba_is_sync(st);
         return UW2_BA_OUT_STILL;
     }
     if (c->building == 4u && st->item == 1u &&

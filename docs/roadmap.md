@@ -9,8 +9,8 @@ ordered by their value to a complete, verifiable port.
 |---|---|---|
 | **P0. Skeleton** | Window, input, files, logging, asset replacement, load archives/text. | Mostly in place; still coupled to Windows-style default paths. |
 | **P1. Frame** | GRPDRV-equivalent drawing: palette, sprites, tiles, font, fades. | Broad coverage; a few visual paths are `[G]` approximations. |
-| **P2. Loop** | Ticks, RNG, calendar/time, world map, navigation. | Calendar/time partially done; sea and navigation are mostly open. |
-| **P3. Game systems** | Ports/buildings, trade, ships, crew, dialogs/VM, battles, duels. | Many town services and the dialog/VM layer are prototyped; sea, battles, duels and some services remain. |
+| **P2. Loop** | Ticks, RNG, calendar/time, world map, navigation. | Calendar/time and a first sea/port-arrival slice are prototyped; full world navigation and long-term simulation remain. |
+| **P3. Game systems** | Ports/buildings, trade, ships, crew, dialogs/VM, battles, duels. | Many town services, the dialog/VM layer, gambling, duels and a naval-battle prototype exist; story integration, most quests/endings and several service branches remain. |
 | **P4. Audio** | OPL2/OPL3 synthesis, music/effects, optional CD audio. | Not integrated. |
 | **P5. Compatibility and packaging** | Save read/write, settings, Windows/Linux builds, releases. | Save read/write is heavily prototyped; packaging, Linux validation and CI are open. |
 
@@ -25,33 +25,42 @@ the original. That criterion has not been met yet.
    - Make game data an external requirement rather than a hard-coded path.
    - Provide a documented smoke test that a new contributor can run.
 
-2. **Finish the service flows already started**
-   - Shipyard: new/used ships, remaining remodel branches, rename;
-   - harbour: sail and remaining exchange branches;
-   - palace, item shop, collector/cartographer, guild job assignment;
-   - complete the pub/lodge submenus marked as partially implemented.
+2. **Story engine integration and content**
+   - Wire the story host into the building, city, sea and battle entry points.
+   - Complete the remaining story actions and system selectors, common quests,
+     royal missions/invitations, character storylines, prologues and endings.
+   - Connect scripted duels and other script-driven events.
 
-3. **Sea phase**
-   - Implement the "at sea" screen, navigation, time passage, arrival and the
-     transitions between port and sea.
-   - Then connect fleet movement and the world map to the story VM.
+3. **Sea and world simulation**
+   - Complete the "at sea" screen and the world-map navigation graph.
+   - Add strategic NPC fleet orders, encounters, sea events and the long-term
+     port/sea/world transitions.
+   - Keep the sea loop connected to the story VM.
 
-4. **Combat, duels and endings**
-   - Port the remaining battle/duel state machines and the ending sequence.
+4. **Remaining service and sub-menu flows**
+   - Shipyard: new/used ships, remaining remodel branches and rename.
+   - Harbour: sail and remaining exchange branches.
+   - Palace: meet-ruler, permit, ship and secret-call commands.
+   - Collector/cartographer, guild job assignment and the remaining pub/lodge
+     submenus.
+
+5. **Combat and duel parity**
+   - Finish the remaining battle/duel state machines and edge cases.
+   - Complete presentation/timing parity and the `E8` story-duel integration.
    - Verify with the original using deterministic input scripts.
 
-5. **Audio**
+6. **Audio**
    - Integrate the chosen OPL3 emulation and the original music data;
    - port the OPL2 driver command stream and the MML playback layer;
    - evaluate optional CD audio support without requiring it.
 
-6. **Cross-platform and packaging**
+7. **Cross-platform and packaging**
    - Abstract all path handling and default data locations.
    - Validate Linux builds and runtime paths.
    - Add CI for at least Windows and Linux builds.
    - Produce clear release archives that contain no game data.
 
-7. **Code quality**
+8. **Code quality**
    - Split the flat source tree into clear layers.
    - Move the developer CLI out of the application entry point.
    - Reduce compile-time coupling and document the data structures.

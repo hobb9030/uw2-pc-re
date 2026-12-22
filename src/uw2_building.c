@@ -54,14 +54,72 @@ unsigned uw2_bld_menu_items(unsigned building)
     }
 }
 
-unsigned uw2_bld_vendor_kao(unsigned building, const uw2_bld_state *st)
+unsigned uw2_bld_vendor_graph(unsigned building, const uw2_bld_state *st)
 {
-    /* `0x8D4E`: `bx = si + 6`; but with tile set 2 and building 10 —
- * `bx = 0x14` (20). */
+    /* `0x8D4E`: `bx = si + 6`; 0x58B7 — a GRAPH.DAT frame, not KAO.
+     * With tile set 2 and building 10 — `bx = 0x14` (20). */
     if (st != NULL && st->mosque && building == 10u) {
         return UW2_BLD_VENDOR_MOSQUE;
     }
     return UW2_BLD_VENDOR_BASE + building;
+}
+
+/* One call `0x063E` (near-call with 16-bit address wrap
+ * `0x1063E`) → `0x572` in mode 1: source — 1 bit per pixel, x/y — in
+ * VGA byte columns (1 byte = 8 pixels), the blitter itself clears all
+ * planes and writes to plane 0, so the result — color 0 or 1. */
+static void bld_bg_block(uint8_t *canvas, int cw, int ch, const uint8_t *src,
+                         unsigned bx, unsigned by, unsigned wbytes, unsigned rows)
+{
+    unsigned row;
+    unsigned col;
+    unsigned bit;
+
+    for (row = 0u; row < rows; row++) {
+        const int y = (int)(by + row);
+
+        for (col = 0u; col < wbytes; col++) {
+            const uint8_t bits = src[row * wbytes + col];
+
+            for (bit = 0u; bit < 8u; bit++) {
+                const int x = (int)((bx + col) * 8u + bit);
+
+                if (x >= 0 && x < cw && y >= 0 && y < ch) {
+                    canvas[(size_t)y * (size_t)cw + (size_t)x] =
+                        (uint8_t)((bits >> (7u - bit)) & 1u);
+                }
+            }
+        }
+    }
+}
+
+int uw2_bld_background_draw(uint8_t *canvas, int canvas_w, int canvas_h,
+                            const uint8_t *record, size_t size)
+{
+    unsigned dx;
+    unsigned si;
+
+    if (canvas == NULL || record == NULL || canvas_w <= 0 || canvas_h <= 0 ||
+        size < (size_t)UW2_BLD_BG_RECORD_SIZE) {
+        return 0;
+    }
+    /* `0x8C8F`: `dx` = 0..5 (y = 8+64·dx), `si` = 0..2 (x = 12+16·si and
+     * 20+16·si in VGA byte columns). Three calls per step: A (0x3CA0,
+     * 8×64), B (0x3CA0, 8×32 at y+40), C (0x3DA0, 8×32 at y). */
+    for (dx = 0u; dx < 6u; dx++) {
+        for (si = 0u; si < 3u; si++) {
+            bld_bg_block(canvas, canvas_w, canvas_h,
+                         record + UW2_BLD_BG_SRC_A,
+                         12u + 16u * si, 8u + 64u * dx, 8u, 64u);
+            bld_bg_block(canvas, canvas_w, canvas_h,
+                         record + UW2_BLD_BG_SRC_A,
+                         20u + 16u * si, 40u + 64u * dx, 8u, 32u);
+            bld_bg_block(canvas, canvas_w, canvas_h,
+                         record + UW2_BLD_BG_SRC_C,
+                         20u + 16u * si, 8u + 64u * dx, 8u, 32u);
+        }
+    }
+    return 1;
 }
 
 unsigned uw2_bld_mask(unsigned building, const uw2_bld_state *st)
@@ -109,11 +167,17 @@ unsigned uw2_bld_mask(unsigned building, const uw2_bld_state *st)
         }
         break;
     case 5u:   /* Palace `0x2B4C9`..: own nation → 2 (Defect), foreign → 0xC
-                * (Gold, Ship); story flags are not modeled */
-        if (st->port_nation == st->hero_nation) {
+                * (Gold, Ship); story flags 17/18 and shared section/variable
+                * 6 can additionally disable Defect (`0x30ACA–0x30B1F`). */
+        if ((st->port_nation & 7u) == (st->hero_nation & 7u)) {
             mask |= 0x02u;
         } else {
             mask |= 0x0Cu;
+        }
+        if ((st->shared_flags & 0x06u) != 0u ||
+            (st->shared_section != 0u && st->shared_section != 0xFFu &&
+             st->shared_var6 >= 6u)) {
+            mask |= 0x02u;
         }
         break;
     case 6u:

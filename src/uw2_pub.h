@@ -41,6 +41,8 @@
 
 #define UW2_PB_OUT_DONE    0u
 #define UW2_PB_OUT_STILL   1u
+/* Extension: explicit duel call from the patron submenu (the original hides Duel). */
+#define UW2_PB_OUT_DUEL    2u
 
 /* Pub menu items (MENU.DAT 15). */
 #define UW2_PB_CMD_RECRUIT 0u
@@ -179,7 +181,7 @@
 #define UW2_PB_MENU_FAME     10u      /* MENU.DAT 10: Merchant/Pirate/Adventurer */
 #define UW2_PB_MENU_CLASS    11u      /* MENU.DAT 11: Fleet/Merchant Fleet/... */
 #define UW2_PB_MENU_PATRON   12u      /* MENU.DAT 12: Treat/Gossip/Hire/Duel */
-#define UW2_PB_PATRON_ITEMS  3u       /* only 3 are shown (no Duel)   */
+#define UW2_PB_PATRON_ITEMS  3u       /* original: Treat/Gossip/Hire; Duel hidden */
 
 /* Message numbers. */
 #define UW2_PB_MSG_REC_FULL   29u
@@ -316,6 +318,11 @@ unsigned uw2_pb_cancel(uw2_pb_state *pb, const uw2_pb_env *env);
 /* Start shared hiring of the already selected sailor (Lodge Gossip→Hire). */
 unsigned uw2_pb_begin_hire(uw2_pb_state *pb, const uw2_pb_env *env,
                            unsigned sailor, int pub);
+
+/* Opt-in Pub Duel extension. Default 0 — the original 3 items;
+ * the interactive city turns it on, headless tests see the original. */
+void uw2_pb_set_duel_enabled(int enabled);
+unsigned uw2_pb_patron_item_count(void);
 
 /* Bar drink table (DS:0x9A4 — 14 names, DS:0x9C0 — 14 prices). */
 const char *uw2_pb_drink_name(const uint8_t *image, size_t image_size,

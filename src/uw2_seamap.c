@@ -148,7 +148,11 @@ void uw2_sm_place(const uint8_t *large, const uint8_t *tiles,
                     /* `0x22E2D`: only tiles ≥ 0x34, otherwise 0. */
                     if (o < tiles_size) {
                         v = tiles[o];
-                        if (v < 0x34u) {
+                        /* In DATA1.018, 136/138/254/255 occur — these are not
+                         * indices of the 16x16 sheet but "no tile" (research:
+                         * readLargeTiles -> 0). Without this, holes/foreign numbers
+                         * remain in the window. */
+                        if (v < 0x34u || v > 0x80u) {
                             v = 0;
                         }
                     }
@@ -343,10 +347,19 @@ void uw2_sm_fixed(uint8_t view[UW2_SM_VIEW_SIZE], const uint8_t *large,
                 const size_t o = (size_t)t * 4u;
 
                 if (o + 4u <= tiles_size) {
-                    view[at] = tiles[o];
-                    view[at + 1u] = tiles[o + 1u];
-                    view[at + UW2_SM_VIEW_STRIDE] = tiles[o + 2u];
-                    view[at + UW2_SM_VIEW_STRIDE + 1u] = tiles[o + 3u];
+                    uint8_t v0 = tiles[o];
+                    uint8_t v1 = tiles[o + 1u];
+                    uint8_t v2 = tiles[o + 2u];
+                    uint8_t v3 = tiles[o + 3u];
+
+                    if (v0 > 0x80u) { v0 = 0u; }
+                    if (v1 > 0x80u) { v1 = 0u; }
+                    if (v2 > 0x80u) { v2 = 0u; }
+                    if (v3 > 0x80u) { v3 = 0u; }
+                    view[at] = v0;
+                    view[at + 1u] = v1;
+                    view[at + UW2_SM_VIEW_STRIDE] = v2;
+                    view[at + UW2_SM_VIEW_STRIDE + 1u] = v3;
                 }
             }
         }

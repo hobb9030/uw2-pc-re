@@ -1,13 +1,14 @@
-/* uw2_building.h - entering a port building: greeting, portrait, main menu.
+/* uw2_building.h - entering a port building: greeting, GRAPH.DAT frame, main menu.
  *
- * Everything taken from the code; report with commands — `notes/findings/port-screen.md` §41.
+ * Everything is taken from the code; a report with the commands — `notes/findings/port-screen.md` §41.
  *
  * Dispatcher `0x1B330` (far-call table `DS:0xA9F8`, 12 entries):
  * finds the building on the player's cell (`0x5D7E` → ZA_DAT), checks the schedule
  * (`0x1B372`), when the building is open:
- *   1B3F5  lcall 0,0x8D4E  — KAO portrait: `0x58B7(0x68, 0x10, building+6)` =
- *           KAO #(building+6) at (104,16); for a church with tileset 2
- *           (`0x2D5F9`: CHIP_NO.DAT[port] == 2 — mosque) KAO 20 (`0x14`)
+ *   1B3F5  lcall 0,0x8D4E  — GRAPH.DAT frame: `0x58B7(0x68, 0x10, building+6)` =
+ *           GRAPH.DAT #(building+6) 136×112 at (104,16); for a church with tileset
+ *           2 (`0x2D5F9`: CHIP_NO.DAT[port] == 2 — mosque) frame 20
+ *           (`0x14`)
  *   1B413  inc word [0x0E3E] — player one cell down (immediately, before the menu)
  *   1B505  lcall [DS:0xA9F8 + 4·building] — building handler:
  *           greeting `0x8D95(message, …)` = window (30,8) 30 columns ×
@@ -39,13 +40,20 @@
 #define UW2_BLD_MENU_COL_MAX  74u
 #define UW2_BLD_MENU_W_PAD    4u     /* frame width = width + 4 columns  */
 #define UW2_BLD_MENU_ROW      24u    /* item step 0x18                    */
-#define UW2_BLD_VENDOR_W      0x40u  /* KAO 64×80 (`0x58B7` → `0x5A0E` …)   */
-#define UW2_BLD_VENDOR_H      0x50u
-#define UW2_BLD_VENDOR_BASE   6u     /* KAO = building + 6 (`lea bx,[si+6]`)  */
-#define UW2_BLD_VENDOR_MOSQUE 20u    /* `0x14` — mosque KAO                 */
+#define UW2_BLD_VENDOR_W      0x88u  /* GRAPH.DAT frame 136×112              */
+#define UW2_BLD_VENDOR_H      0x70u
+#define UW2_BLD_VENDOR_BASE   6u     /* GRAPH.DAT = building + 6 (`lea bx,[si+6]`) */
+#define UW2_BLD_VENDOR_MOSQUE 20u    /* `0x14` — mosque frame                */
 #define UW2_BLD_MOSQUE_SET    2u     /* CHIP_NO.DAT[port] == 2 (`0x2D5F9`)  */
 #define UW2_BLD_MOSQUE_MSGS   0x2C8u /* 712: mosque message = +712        */
 #define UW2_BLD_ENTER_Y_INC   1u     /* `inc word [0x0E3E]`                 */
+/* Building background `0x8C8F(1)` (before the `0x8D4E` frame → `0x58B7`): 1-bit
+ * pattern from record 14 of DATA1.LZW. Sources: `0x3CA0` (tiles A/B, 512 and
+ * 256 B) and `0x3DA0` (tile C, 256 B); the whole record — `0x3EA0` B. */
+#define UW2_BLD_BG_DATA1_RECORD 14u
+#define UW2_BLD_BG_RECORD_SIZE  0x3EA0u
+#define UW2_BLD_BG_SRC_A        0x3CA0u
+#define UW2_BLD_BG_SRC_C        0x3DA0u
 
 #define UW2_BLD_NPC_COUNT     20u    /* `0x5962(0)` = DS:0x27EA, 0x18 B     */
 #define UW2_BLD_NPC_SIZE      0x18u
@@ -122,6 +130,9 @@ typedef struct {
     unsigned npc_type;      /* 0x13: 0 Collector, 1 Cartographer, 2/3 …       */
     int      npc_contract;  /* `+0x16 & 0x10`                                 */
     int      story;         /* `[0x0F6A]`/`[0x0EE0]` != 0 — 0 in the port for now    */
+    unsigned shared_section; /* shared story section, slot +0xBA           */
+    unsigned shared_flags;   /* shared flags 16-23, slot +0xBE             */
+    unsigned shared_var6;    /* shared variable 6, slot +0xD0              */
     int      pub_full;      /* `[0x0E34] & 1` — 0 in the port for now [G]            */
 } uw2_bld_state;
 
@@ -129,8 +140,14 @@ typedef struct {
 unsigned uw2_bld_menu_record(unsigned building);
 /* How many items `bl` shows at `0xFC4:0xB4A4`. */
 unsigned uw2_bld_menu_items(unsigned building);
-/* KAO portrait of the building: building + 6, 20 for a church-mosque. */
-unsigned uw2_bld_vendor_kao(unsigned building, const uw2_bld_state *st);
+/* GRAPH.DAT frame of the building: building + 6, 20 for a church-mosque. */
+unsigned uw2_bld_vendor_graph(unsigned building, const uw2_bld_state *st);
+/* Building entry background (`0x8C8F`, argument AX=1): 6×3 steps of three calls
+ * A/B/C (64×64) in the area x 96..480, y 8..392 — only colors 0/1 (plane 0
+ * mask, bytes 0x3CA0 / 0x3DA0 of record 14 of DATA1.LZW). Returns 1 if the
+ * pattern was drawn. */
+int uw2_bld_background_draw(uint8_t *canvas, int canvas_w, int canvas_h,
+                            const uint8_t *record, size_t size);
 /* Mask of unavailable items `DS:0xA554` (bit i = item i unavailable). */
 unsigned uw2_bld_mask(unsigned building, const uw2_bld_state *st);
 /* Greeting message number; 0 — no greeting. */

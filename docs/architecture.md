@@ -23,7 +23,8 @@ window/input and a few utility paths.
   +-------------------------------------------------------------------+
   |  game state and screens                                            |
   |  menus, dialogs, town, lists, fleet/ship/crew cards, services      |
-  |  script VM, building actions, market, pub, shipyard, harbour       |
+  |  script VM/story host, buildings, market, pub, shipyard, harbour,  |
+  |  sea/navigation, duels and naval battle                            |
   |  save-slot model and slot serialisation                            |
   +-------------------------------------------------------------------+
                                       |
@@ -93,6 +94,13 @@ The table groups modules by responsibility. Filenames are in `src/`.
 | `uw2_loadsave` | Load/Save slot selection screen and confirmation boxes. |
 | `uw2_time` | Calendar, ticks, monthly economy and payroll logic. |
 
+### Sea, navigation and world
+
+| Module | Responsibility |
+|---|---|
+| `uw2_sea` | First sea slice: leaving port, wind/current, movement, supplies/time/health, weather, watch, port discovery, Port Call and arrival. |
+| `uw2_fleet` | NPC fleet activity, speed, simple movement toward a target and near-player detection (no route graph yet). |
+
 ### Buildings and game systems
 
 | Module | Responsibility |
@@ -103,16 +111,45 @@ The table groups modules by responsibility. Filenames are in `src/`.
 | `uw2_pub` | Pub services (recruit, dismiss, treat, meet, waitress, hire, …). |
 | `uw2_shipyard` | Shipyard services and submenus. |
 | `uw2_harbor` | Harbour supply, mooring and fleet exchange. |
+| `uw2_itemshop` | Item Shop buy/sell state machine. |
+| `uw2_tavern` | Pub gambling: Black Jack and poker dice. |
 | `uw2_vm` | Interpreter for the story-script VM and its action hooks. |
+
+### Duels and naval battle
+
+| Module | Responsibility |
+|---|---|
+| `uw2_duel` | Shared duel core: balance, damage, AI, experience and save data. |
+| `uw2_bdata` | Duel-fighter records from the save slot and duel captions. |
+| `uw2_duelart` | Duel sprite/frame decoding and cell rendering data. |
+| `uw2_nbattle` | Naval battle core: coast map, turns, fire, boarding and duel calls. |
+| `uw2_nbdata` | Assembles a naval battle from the save slot and world sample. |
+| `uw2_nai` | Naval AI: attack/exposure/candidate maps, movement and attacks. |
+| `uw2_nsettle` | Battle settlement: experience, losses, capture, prizes, cargo and surrender. |
+| `uw2_nbflow` | Battle turn dispatcher and integration with duels and settlement. |
+| `uw2_nbenc` | Pre-battle Fight/Flee/Surrender dialog, fleet rating and merchant offer. |
+| `uw2_nbplan` | Plan-window layout and orders. |
+| `uw2_nbresult` | Battle outcome screen layout and messages. |
+| `uw2_nbstat` | Post-battle Piracy Fame, Relations, Friendship and exile/disgrace. |
+| `uw2_nbsupport` | Supporting-fleet selection for sides 2 and 3. |
+| `uw2_nbwithdraw` | Loyalty-based sailor withdrawal and retreat losses. |
+
+### Story and quests
+
+| Module | Responsibility |
+|---|---|
+| `uw2_storyhost` | Headless story host: hero/shared SNR scripts, separate VM contexts, route dispatch, slot-persisted state and UI/compute/system-value hooks. |
+| `uw2_storyui` | Headless story presentation primitives: panels, paged text, waits, yes/no and C9 menus. |
+| `uw2_storyduel` | Story-triggered duel (`E8`, system value 8) bridge and result handling. |
 
 ### Application entry point
 
 `main.c` contains the SDL entry point, command-line handling, the current
-high-level startup/app flow, and a large set of developer switches used by the
+high-level startup/app flow (including the town, sea, duel, naval-battle and
+story-host prototypes), and a large set of developer switches used by the
 private test harness (`--no-window`, `--dump`, `--city`, `--new-game`, and
-others). It is intentionally verbose in this snapshot. Splitting the
-application shell out of the developer CLI is a planned cleanup; see
-[roadmap.md](roadmap.md).
+others). It is intentionally verbose in this snapshot. Splitting the application
+shell out of the developer CLI is a planned cleanup; see [roadmap.md](roadmap.md).
 
 ## Data flow
 
@@ -124,7 +161,7 @@ application shell out of the developer CLI is a planned cleanup; see
    works from the user's game directory.
 3. **Build game state.** Screens and services populate the structures that
    represent date/time, the hero, fleet, ships, crew, goods, discoveries, town
-   services and script variables.
+   services, sea/battle/duel state and script variables.
 4. **Render.** The game works with a 640x400 indexed frame (16 colours). The
    platform/display layer converts it for SDL3. The exact video timing of the
    original is approximated with a fixed 18.2 Hz tick.

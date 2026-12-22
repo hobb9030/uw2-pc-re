@@ -19,6 +19,7 @@ find_package(SDL3 3.2 REQUIRED CONFIG)
 set(UW2_PORT_SOURCES
     src/main.c
     src/uw2_arch.c
+    src/uw2_bdata.c
     src/uw2_bldact.c
     src/uw2_building.c
     src/uw2_char.c
@@ -26,6 +27,9 @@ set(UW2_PORT_SOURCES
     src/uw2_common.c
     src/uw2_crewlist.c
     src/uw2_dialog.c
+    src/uw2_duel.c
+    src/uw2_duelart.c
+    src/uw2_fleet.c
     src/uw2_fleetinfo.c
     src/uw2_font.c
     src/uw2_harbor.c
@@ -33,6 +37,7 @@ set(UW2_PORT_SOURCES
     src/uw2_img.c
     src/uw2_info.c
     src/uw2_item.c
+    src/uw2_itemshop.c
     src/uw2_journal.c
     src/uw2_kao.c
     src/uw2_kbd.c
@@ -41,9 +46,20 @@ set(UW2_PORT_SOURCES
     src/uw2_market.c
     src/uw2_matecard.c
     src/uw2_menu.c
+    src/uw2_nai.c
     src/uw2_nameentry.c
+    src/uw2_nbattle.c
+    src/uw2_nbdata.c
+    src/uw2_nbenc.c
+    src/uw2_nbflow.c
+    src/uw2_nbplan.c
+    src/uw2_nbresult.c
+    src/uw2_nbstat.c
+    src/uw2_nbsupport.c
+    src/uw2_nbwithdraw.c
     src/uw2_newgame.c
     src/uw2_newparty.c
+    src/uw2_nsettle.c
     src/uw2_palette.c
     src/uw2_panel.c
     src/uw2_platform.c
@@ -54,12 +70,17 @@ set(UW2_PORT_SOURCES
     src/uw2_save.c
     src/uw2_savegame.c
     src/uw2_scrap.c
+    src/uw2_sea.c
     src/uw2_seamap.c
     src/uw2_select.c
     src/uw2_shipinfo.c
     src/uw2_shipyard.c
     src/uw2_splash.c
     src/uw2_splash_events.c
+    src/uw2_storyduel.c
+    src/uw2_storyhost.c
+    src/uw2_storyui.c
+    src/uw2_tavern.c
     src/uw2_text.c
     src/uw2_time.c
     src/uw2_transfer.c

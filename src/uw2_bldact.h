@@ -50,6 +50,7 @@
 #include "uw2_pub.h"
 #include "uw2_shipyard.h"
 #include "uw2_harbor.h"
+#include "uw2_itemshop.h"
 #include "uw2_text.h"
 
 #define UW2_BA_TEXT_MAX    512u
@@ -81,6 +82,7 @@
 #define UW2_BA_OUT_STILL  1     /* next step shown                        */
 #define UW2_BA_OUT_CLOSE  2     /* close the building (entry brawl, farewell)       */
 #define UW2_BA_OUT_GREETING 3   /* entry warning cleared — greeting+menu */
+#define UW2_BA_OUT_DUEL   4     /* extension: a duel was requested (duel_sailor)    */
 
 /* Entry check outcome. */
 #define UW2_BA_ENTRY_NONE  0
@@ -199,6 +201,22 @@
 #define UW2_BA_MSG_GUILD_PIRATES  1367u /* MESSAGE2 367: «…cracking down…»  */
 #define UW2_BA_MSG_GUILD_FLEET    89u   /* «A merchant fleet is going…»     */
 #define UW2_BA_GUILD_FEE          100u
+#define UW2_BA_MSG_PALACE_GOLD_NONE 461u /* «His Majesty thinks you can…»    */
+#define UW2_BA_MSG_PALACE_GOLD_GIVE 462u /* «…assistance of %d000 gold…»     */
+#define UW2_BA_MSG_PALACE_GOLD_BYE  463u /* «Serve well for the glory…»      */
+#define UW2_BA_MSG_GOLD_MAX         530u /* «We can't carry any more gold.»  */
+#define UW2_BA_COUNTRY_AID          0x05u /* royal aid, thousands of gold */
+#define UW2_BA_COUNTRY_TARGET       0x02u /* target nation; 7 -> 6 on Defect   */
+#define UW2_BA_PALACE_CMD_GOLD      2u    /* Palace: Meet/Defect/Gold/Ship   */
+#define UW2_BA_PALACE_CMD_DEFECT    1u
+#define UW2_BA_MSG_PALACE_DEFECT_ASK 458u /* «Is it really true…»            */
+#define UW2_BA_MSG_PALACE_DEFECT_NO  459u
+#define UW2_BA_MSG_PALACE_DEFECT_YES 460u
+#define UW2_BA_OFS_FLEETS           0x1DE0u
+#define UW2_BA_FLEET_SIZE           0x85u
+#define UW2_BA_FLEET_HOME           0x26u
+#define UW2_BA_FLEET_COUNT          70u
+#define UW2_BA_GOLD_CAP             600000000u
 #define UW2_BA_MSG_MATES_ASK      792u  /* «Whose fortune shall I tell?»    */
 #define UW2_BA_MSG_MATES_LUCK     78u   /* 78..82: Luck/25                  */
 #define UW2_BA_MSG_MATES_LOYAL    793u  /* 793..797: Loyalty/25             */
@@ -250,6 +268,7 @@ typedef struct {
     unsigned hero;            /* 0..5 — the slot's protagonist                */
     unsigned building;        /* 0..11                                   */
     unsigned port;
+    unsigned tick;            /* time-of-day tick 0..71 (slot +0x0009)          */
     unsigned mosque;          /* 0/1 (`0xC1E4`)                          */
     unsigned port_nation;     /* `[port record +0x13] & 7`              */
     int      pray_flag;       /* `[0xC76C]`: 1 on entering the church       */
@@ -300,8 +319,10 @@ typedef struct {
     uw2_pb_visit pb_visit;    /* Pub visit enthusiasm (between commands)  */
     uw2_sy_state sy;          /* Shipyard: Repair [D]                    */
     uw2_hb_state hb;          /* Harbor: Supply [D]                      */
+    uw2_is_state is;          /* Item Shop: Buy/Sell [D]                 */
     int      close_now;       /* the action closes the building immediately (Check In) */
     int      time_changed;    /* time/date changed (Check In) — [D]  */
+    unsigned duel_sailor;     /* Pub Duel extension: selected patron; 0..119 */
 } uw2_ba_state;
 
 /* Reset the action state. */
@@ -339,7 +360,7 @@ const char *uw2_ba_order_name(const uint8_t *image, size_t image_size,
 /* Port Support (slot metarecord `+0x5968 + 0x25·port + 8 + nation`). */
 unsigned uw2_ba_lodge_support(const uint8_t *slot, unsigned port,
                               unsigned nation);
-/* Waitress for Fortune Love (`0x2DE2D`): the first DS:0x29CA record (30×0x10)
+/* Waitress for Fortune Love (`0x2DE2D`): the first DS:0x29CA record (30×0x10),
  * whose port matches, flag 8 is set, and 0x40 (Carlotta) is not. 1 — found;
  * name — name (up to 11 bytes), favor — byte +0x0C. */
 int uw2_ba_love_waitress(const uint8_t *image, size_t image_size, unsigned port,

@@ -48,10 +48,11 @@ DOS release. The related website's data files were treated as a structural
 reference, not as byte-exact data; some of its binary extracts did not match our
 own unpacked data.
 
-### 2. ASKA C. — daikoukai2-resource-tools
+### 2. ASKA C. — daikoukai2-resource-tools and daikoukai2-starter
 
 - Repository: <https://github.com/askac/daikoukai2-resource-tools>
-- License: MIT (see its `LICENSE`).
+- Related project: <https://github.com/askac/daikoukai2-starter>
+- License: MIT (see each project's `LICENSE`).
 - Documentation used: its `README.md`, `docs/formats.md` and
   `docs/architecture.md`, plus `PROVENANCE.md`.
 - Tool documentation refers to a research commit `e9fb138`; the tool's docs
@@ -70,6 +71,11 @@ What we used:
 
 The tool was not copied into this repository. Its MIT license and attribution
 remain with its author.
+
+The related `daikoukai2-starter` Godot project was used as a secondary
+behavioural reference for the duel, tavern-gambling, sea and naval-battle
+rules. Its rules were treated as hypotheses and checked against the original
+documentation and our own files; no code from it was copied into this port.
 
 ### 3. KaronLabs — Uncharted Waters 2
 

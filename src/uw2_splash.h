@@ -1,7 +1,7 @@
 /* uw2_splash.h - UW2 intro screens (OPGRAPH.LZW) in C11, no SDL.
  *
- * The game shows the intro from a separate executable (`OPEN.EXE`, launched by
- * the `KOEI.COM` launcher): the A6 test-rig log catches it opening
+ * The game shows the intro from a separate executable (`OPEN.EXE`, launched
+ * by the `KOEI.COM` launcher): the A6 test-rig log catches it opening
  * `C:OPGRAPH.LZW`. The archive itself is LS11 (uw2_arch parses the same format),
  * and its records are laid out like the frame sets of `GRAPH*.DAT`: a big-endian
  * table of 4-byte offsets, a frame = width/height + compressed 4 planes.
@@ -13,9 +13,8 @@
  * The intro palette is not stored in the frames: OPEN.EXE sets it, using the same
  * convention as the game (B,R,G triples, values 0..15, nibble x 4 in the DAC;
  * code: OPEN.EXE image 0x17B8 — one color, 0x4AEC — a loop over 16 colors from
- * the DS:0x0B30 table). In the OPEN.EXE image the only clean "black ... white"
- * table is at 0xA748 — it is what was taken as the intro palette (see
- * uw2_splash_palette_intro).
+ * the DS:0x0B30 table). In the OPEN.EXE image the only clean "black ... white" table
+ * is at 0xA748 — it is what was taken as the intro palette (see uw2_splash_palette_intro).
  */
 #ifndef UW2_SPLASH_H
 #define UW2_SPLASH_H

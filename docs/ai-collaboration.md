@@ -32,9 +32,11 @@ unverifiable dump.
 
 Good candidates are listed in [roadmap.md](roadmap.md):
 
-- remaining shipyard, harbour, palace, item-shop, collector/cartographer and
-  guild-job branches;
-- the sea/navigation phase, combat, duels and ending sequence;
+- story-host integration, story actions, quests, royal missions, character
+  storylines, prologues and endings;
+- full sea/world navigation and strategic fleet behaviour;
+- remaining shipyard, harbour, palace, collector/cartographer and guild-job
+  branches, plus combat/duel parity and the ending sequence;
 - audio (OPL2/OPL3 and the original music driver);
 - the public test harness and deterministic input scripts;
 - Linux/CI/packaging and path abstraction.

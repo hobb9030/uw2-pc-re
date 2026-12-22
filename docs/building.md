@@ -120,6 +120,13 @@ These switches are development interfaces and may change without notice.
 
 ## Verification history
 
+- 2026-12-22: the updated public source set (70 C files, including the new
+  sea, duel, naval-battle and story-host modules) was compiled and linked
+  directly with MinGW-w64 GCC 16.2.0 and SDL3 3.4.20 on Windows x64 with the
+  warning flags above, both at `-O2` and with Release-style `-O3 -DNDEBUG`,
+  and produced no compiler warnings. The CMake configure step could not be
+  re-run for this update; the earlier CMake verification below refers to the
+  previous snapshot.
 - 2026-12-18: the public snapshot was configured and built with CMake 4.4.4
   (Ninja generator), MinGW-w64 GCC 16.2.0 and SDL3 3.4.20 on Windows x64. All
   50 build steps completed without compiler warnings. Linux was not tested.

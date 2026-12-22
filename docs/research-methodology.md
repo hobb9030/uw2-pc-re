@@ -87,7 +87,7 @@ The private working tree has an extensive verification harness:
   the original data;
 - differential runs of the original in DOSBox and the port with the same input
   script, comparing state or frames;
-- 54 automated gates at the time of writing, with zero failures.
+- 67 automated gates at the time of writing, with zero failures.
 
 Most gates need the original game files. Removing that dependency, or making
 it an explicit optional step, is part of preparing a public test harness.

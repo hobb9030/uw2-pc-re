@@ -24,11 +24,15 @@ bundled with this repository, and their licenses remain their own.
   was also consulted for data-model structure, but its data was treated as
   hypothesis, not as ground truth.
 
-- **ASKA C. — daikoukai2-resource-tools**
-  <https://github.com/askac/daikoukai2-resource-tools>
-  (MIT). Independent Python implementation of the LS10/LS11/LW11 archive,
-  image and text formats, used to cross-check our decoders and to document
-  format limitations.
+- **ASKA C. — daikoukai2-resource-tools and daikoukai2-starter**
+  <https://github.com/askac/daikoukai2-resource-tools>,
+  <https://github.com/askac/daikoukai2-starter>
+  (MIT). The resource tools provided independent implementations of the
+  LS10/LS11/LW11 archive, image and text formats, used to cross-check our
+  decoders and to document format limitations. The Godot-based starter project
+  served as a secondary behavioural reference for the duel, tavern-gambling,
+  sea and naval-battle rules; its rules were treated as hypotheses and no code
+  was copied into this port.
 
 - **KaronLabs — Uncharted Waters 2**
   <https://github.com/KaronLabs/Uncharted-Waters-2>

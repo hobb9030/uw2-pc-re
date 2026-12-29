@@ -13,6 +13,8 @@ Before contributing, please read:
    or agents.
 5. [AGENTS.md](AGENTS.md) — the short contract for AI agents and AI-assisted
    work.
+6. [src_dos/README.md](src_dos/README.md) — the C-source recovery workspace,
+   a separate task from the portable port.
 
 ## Quick rules
 

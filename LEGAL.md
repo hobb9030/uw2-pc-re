@@ -37,9 +37,10 @@ abandonware sites, ROM sites or other unauthorized sources. The project does not
 provide, link to or endorse such sources.
 
 The public source tree contains reimplemented behaviour, data-format
-descriptions and technical constants needed for interoperability. It does not
-contain the original executable or a reconstructed assembly/binary listing of
-the game.
+descriptions and technical constants needed for interoperability, plus the
+project's reconstructed stage-1 assembly and C-source recovery workspace under
+[`src_dos/`](src_dos/README.md). The original executable and game data files
+are not included or distributed.
 
 ## Purpose of the research
 
@@ -57,7 +58,9 @@ They are not intended to enable redistribution of the game itself.
 By contributing, you confirm that:
 
 - you will not add original game files, extracted assets, save files, or large
-  verbatim extracts from the game or its disassembly;
+  verbatim extracts from the game or its disassembly, except for the
+  reconstructed stage-1 assembly that is part of the `src_dos/` recovery
+  workspace;
 - any third-party code or text you add is compatible with this project's
   licenses and is properly attributed;
 - your contribution is your own work or is used with permission.

@@ -87,7 +87,15 @@ with the documentation, record the discrepancy.
 - Add a "how to verify this" command or procedure.
 - Translate an unclear source comment into precise technical English.
 
-### 5. AI-assisted work
+### 5. Recover original C sources
+
+The separate [`../src_dos/`](../src_dos/README.md) workspace recovers the
+original C functions of `MAIN.EXE` from the byte-exact stage-1 assembly. It is
+the right place for byte-exact C reconstruction, validation against the
+original compiler and the function manifest. Read
+[`../src_dos/AGENTS.md`](../src_dos/AGENTS.md) before changing that workspace.
+
+### 6. AI-assisted work
 
 If you have access to frontier AI models or agents, see
 [ai-collaboration.md](ai-collaboration.md). The most valuable AI work is

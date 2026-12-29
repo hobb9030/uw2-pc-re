@@ -1,0 +1,6 @@
+seg;addr;size;name;source
+0;0x12ADA;42;int24_critical_error_handler;"install: mov ax,2524h; mov dx,2ADAh; int 21h @0x12B1B (INT 24h vector); body: ES=A800h fills 0FFFFh, mov al,0; iret @0x12B01"
+0;0x13F84;100;int1c_timer_handler;"install: mov ax,351Ch; int 21h @0x116F2 (read old handler), then mov dx,3F84h; mov ax,251Ch; int 21h @0x116FF (INT 1Ch vector); body up to 0x13FDA, calls 0x115DA; tail 0x13FDA..0x13FE8: jne back + pops + ljmp cs:[3F70h] (chain to previous handler)"
+0;0x15869;78;stream_get_byte;"passed as far pointer 0000:5869 @0x15921 (push dx/push ax + call 0xF88); body: refill via lcall 2DFF:843F, mov al,es:[bx]; retf @0x158B6"
+0;0x12FAC;21;mouse_event_handler;"ES:DX=0000:2FACh for INT 33h AX=0Ch @0x12F2A; Ghidra did not create a function here"
+0;0x14057;48;kbd_dispatch_cases;"branches of table jt_kbd_dispatch (25 words): all 12 values 0x4057..0x4083 matched instruction starts — mov al,imm; pop si; retf (or jmp 0x4085), common epilogue 0x14085 pop si/retf"

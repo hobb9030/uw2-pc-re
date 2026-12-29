@@ -1,0 +1,17 @@
+# Local game data.  Only the explanatory README is tracked.
+/uw2_orig/*
+!/uw2_orig/README.md
+
+# Local toolchain configuration and generated compiler work.
+/work/*
+!/work/function-ranges.csv
+!/work/calls_resolved2.txt
+!/work/README.md
+!/work/toolchain.example.json
+
+# Generated DOSBox configuration at the workspace root.
+/_dosrun.conf
+
+# Python caches.
+__pycache__/
+*.pyc

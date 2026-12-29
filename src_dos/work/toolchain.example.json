@@ -1,0 +1,5 @@
+{
+  "msc_kit": "C:/path/to/msc6-run",
+  "dosbox": "C:/path/to/DOSBox-0.74/DOSBox.exe",
+  "main_exe": "C:/path/to/uw2_orig/MAIN.EXE"
+}

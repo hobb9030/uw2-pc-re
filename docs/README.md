@@ -21,6 +21,7 @@ Start with the project [README](../README.md) and [LEGAL.md](../LEGAL.md).
 | [collaboration.md](collaboration.md) | How to contribute, what skills are useful, what data is needed. |
 | [ai-collaboration.md](ai-collaboration.md) | Guidance for contributors with frontier AI models or agent tooling. |
 | [glossary.md](glossary.md) | Terms used in the source, research notes and issues. |
+| [../src_dos/README.md](../src_dos/README.md) | C-source recovery workspace: recovered C, reconstructed assembly, recovery tools and setup. |
 
 ## Research notes
 

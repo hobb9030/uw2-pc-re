@@ -1,0 +1,249 @@
+097B6 ext=  6 FUN_1000_97b6          c-frameless  intra=0 T:0155AFUN_1000_155a
+24666 ext=  7 FUN_3000_4666          c-frameless  intra=1 I:243FEFUN_3000_43fe
+003CA ext=  8 FUN_1000_03ca          c-frame-bp   intra=1 I:002A7FUN_1000_02a7
+00636 ext=  8 FUN_1000_0636          c-frame-bp   intra=1 I:00572FUN_1000_0572
+044BE ext=  8 FUN_1000_44be          c-frameless  intra=1 I:04450FUN_1000_4450
+044C6 ext=  8 FUN_1000_44c6          c-frameless  intra=1 I:04450FUN_1000_4450
+0AC0B ext=  8 FUN_1000_ac0b          c-frameless  intra=1 I:0ABA9FUN_1000_aba9
+2466D ext=  8 FUN_3000_466d          c-frameless  intra=1 I:243FEFUN_3000_43fe
+24675 ext=  8 FUN_3000_4675          c-frameless  intra=1 I:243FEFUN_3000_43fe
+2467D ext=  8 FUN_3000_467d          c-frameless  intra=1 I:243FEFUN_3000_43fe
+2468D ext=  8 FUN_3000_468d          c-frameless  intra=1 I:243FEFUN_3000_43fe
+24695 ext=  8 FUN_3000_4695          c-frameless  intra=1 I:243FEFUN_3000_43fe
+2469D ext=  8 FUN_3000_469d          c-frameless  intra=1 I:243FEFUN_3000_43fe
+246A5 ext=  8 FUN_3000_46a5          c-frameless  intra=1 I:243FEFUN_3000_43fe
+27007 ext=  8 FUN_3000_7007          c-frameless  intra=1 I:26EEEFUN_3000_6eee
+34E97 ext=  8 FUN_4000_4e97          c-frameless  intra=1 I:34D7DFUN_4000_4d7d
+09884 ext=  9 FUN_1000_9884          c-frameless  intra=1 I:097D7FUN_1000_97d7
+0C3E4 ext=  9 FUN_1000_c3e4          c-frameless  intra=2 I:0C189FUN_1000_c189 I:0BFA3FUN_1000_bfa3
+0C3ED ext=  9 FUN_1000_c3ed          c-frameless  intra=2 I:0C3E4FUN_1000_c3e4 I:0BF6AFUN_1000_bf6a
+098A7 ext= 10 FUN_1000_98a7          c-frameless  intra=1 I:0988DFUN_1000_988d
+15BA0 ext= 12 FUN_2000_5ba0          c-frameless  intra=1 I:15A8EFUN_2000_5a8e
+17B32 ext= 13 FUN_2000_7b32          c-frameless  intra=3 I:1777Fupdate_relations I:178FBFUN_2000_78fb I:17A51FUN_2000_7a51
+1B1F6 ext= 13 FUN_2000_b1f6          c-frameless  intra=3 I:1B10Anoop_b10a I:1B10Bnoop_b10b I:1B10CFUN_2000_b10c
+003D2 ext= 15 FUN_1000_03d2          c-frame-bp   intra=1 I:002A7FUN_1000_02a7
+08745 ext= 15 FUN_1000_8745          c-frameless  intra=1 T:04CBBmouse_hide I:083DCFUN_1000_83dc T:04CA3mouse_show
+0D5A3 ext= 15 FUN_1000_d5a3          c-frameless  intra=1 I:0D36EFUN_1000_d36e
+27F2D ext= 16 FUN_3000_7f2d          c-frameless  intra=1 F:05952hero_record I:26C83FUN_3000_6c83
+18653 ext= 17 FUN_2000_8653          c-frameless  intra=4 I:175E6FUN_2000_75e6 I:17B32FUN_2000_7b32 I:17D63FUN_2000_7d63 I:1863EFUN_2000_863e
+18B5C ext= 17 FUN_2000_8b5c          c-frameless  intra=4 I:18664FUN_2000_8664 I:187D0FUN_2000_87d0 I:18871FUN_2000_8871 I:189F6FUN_2000_89f6
+00F9C ext= 19 FUN_1000_0f9c          c-frame-bp   intra=1 I:00B9CFUN_1000_0b9c
+07A5A ext= 19 FUN_1000_7a5a          c-frameless  intra=2 I:079FEFUN_1000_79fe I:079B6FUN_1000_79b6
+13085 ext= 19 FUN_2000_3085          c-frameless  intra=2 F:029F5FUN_1000_29f5 F:03FEEkbd_flush_buffer I:1306Freset_input I:13059FUN_2000_3059
+243CD ext= 19 FUN_3000_43cd          c-frameless  intra=2 I:23BFDFUN_3000_3bfd I:24307?
+0055E ext= 20 FUN_1000_055e          c-frame-bp   intra=1 I:0044DFUN_1000_044d
+00F88 ext= 20 FUN_1000_0f88          c-frame-bp   intra=1 I:00B9CFUN_1000_0b9c
+044CE ext= 20 FUN_1000_44ce          c-frameless  intra=1 I:04450FUN_1000_4450
+0063E ext= 21 FUN_1000_063e          c-frame-bp   intra=1 I:00572FUN_1000_0572
+1863E ext= 21 FUN_2000_863e          c-frameless  intra=5 I:17E55FUN_2000_7e55 I:17F49FUN_2000_7f49 I:1803EFUN_2000_803e I:184F4FUN_2000_84f4 I:1856CFUN_2000_856c
+020D3 ext= 22 FUN_1000_20d3          c-frameless  intra=0 
+13059 ext= 22 FUN_2000_3059          c-frame      intra=1 F:03FEEkbd_flush_buffer I:1303Einput_type
+02F90 ext= 23 FUN_1000_2f90          c-frameless  intra=1 I:032D8FUN_1000_32d8
+0421A ext= 23 FUN_1000_421a          c-frameless  intra=1 I:04790FUN_1000_4790
+0B5AA ext= 23 FUN_1000_b5aa          c-frameless  intra=2 I:0B4F2FUN_1000_b4f2 I:0B2DEFUN_1000_b2de
+18FD5 ext= 23 FUN_2000_8fd5          c-frameless  intra=2 I:18F08FUN_2000_8f08 I:18F8Adec_provisions_word
+190BF ext= 23 FUN_2000_90bf          c-frameless  intra=2 I:18FECFUN_2000_8fec I:1904FFUN_2000_904f
+0AB8C ext= 24 FUN_1000_ab8c          c-frameless  intra=3 I:0A711FUN_1000_a711 I:0A926FUN_1000_a926 I:0AAE9FUN_1000_aae9
+0BBEA ext= 25 FUN_1000_bbea          c-frameless  intra=0 T:01713FUN_1000_1713 T:098B1FUN_1000_98b1
+15834 ext= 25 FUN_2000_5834          c-frameless  intra=2 I:15647FUN_2000_5647 I:15647FUN_2000_5647
+04977 ext= 26 FUN_1000_4977          c-frame      intra=2 I:04231FUN_1000_4231 I:041C7FUN_1000_41c7
+0988D ext= 26 FUN_1000_988d          c-frame      intra=1 I:097D7FUN_1000_97d7
+0E3A4 ext= 26 FUN_1000_e3a4          c-frameless  intra=1 T:0C4DFFUN_1000_c4df I:0E359FUN_1000_e359
+2218A ext= 27 FUN_3000_218a          c-frame      intra=1 I:22029FUN_3000_2029
+221A5 ext= 27 FUN_3000_21a5          c-frame      intra=1 I:22029FUN_3000_2029
+032D8 ext= 28 FUN_1000_32d8          c-frameless  intra=1 I:030EEFUN_1000_30ee
+0E8C8 ext= 29 FUN_1000_e8c8          c-frameless  intra=3 I:0E853FUN_1000_e853 I:0E672FUN_1000_e672 I:0E704FUN_1000_e704
+098B1 ext= 30 FUN_1000_98b1          c-frame      intra=1 T:04A0Emem_set I:0988DFUN_1000_988d
+0FA7B ext= 30 FUN_1000_fa7b          c-frame      intra=2 I:0F712FUN_1000_f712 I:0F7FBFUN_1000_f7fb
+13280 ext= 30 FUN_2000_3280          c-frameless  intra=2 I:13104FUN_2000_3104 I:13104FUN_2000_3104
+19690 ext= 30 FUN_2000_9690          c-frameless  intra=1 F:04B98rand_range I:195DBFUN_2000_95db
+243E0 ext= 30 FUN_3000_43e0          c-frameless  intra=0 
+0C189 ext= 31 FUN_1000_c189          c-frameless  intra=1 I:0C15EFUN_1000_c15e
+07B16 ext= 32 FUN_1000_7b16          c-frameless  intra=2 I:07ACDFUN_1000_7acd T:04B98rand_range I:079DAFUN_1000_79da
+07B36 ext= 32 FUN_1000_7b36          c-frameless  intra=2 I:07ACDFUN_1000_7acd T:04B98rand_range I:079DAFUN_1000_79da
+281FD ext= 32 FUN_3000_81fd          c-frameless  intra=1 F:12ACAFUN_2000_2aca I:27F93FUN_3000_7f93 F:08D4EFUN_1000_8d4e
+0F5CD ext= 33 FUN_1000_f5cd          c-frameless  intra=1 I:0F584set_hit_xy
+18B6D ext= 33 FUN_2000_8b6d          c-frameless  intra=5 I:1740EFUN_2000_740e I:1748FFUN_2000_748f I:1754EFUN_2000_754e I:18653FUN_2000_8653 I:18B5CFUN_2000_8b5c
+33B29 ext= 33 FUN_4000_3b29          c-frame      intra=2 I:33A85FUN_4000_3a85 I:339F4FUN_4000_39f4
+17016 ext= 34 FUN_2000_7016          c-frameless  intra=1 I:16D42FUN_2000_6d42 F:04C1Bmouse_init F:04D18mouse_set_xy
+09E7F ext= 35 FUN_1000_9e7f          c-frameless  intra=1 I:09D4BFUN_1000_9d4b
+21E51 ext= 35 FUN_3000_1e51          c-frame      intra=1 I:21A4EFUN_3000_1a4e
+246AD ext= 35 FUN_3000_46ad          c-frame      intra=0 
+079B6 ext= 36 FUN_1000_79b6          c-frame      intra=1 I:078D6FUN_1000_78d6
+079DA ext= 36 FUN_1000_79da          c-frame      intra=1 T:04B98rand_range I:078D6FUN_1000_78d6
+08F3F ext= 37 FUN_1000_8f3f          c-frame      intra=1 I:08ED9FUN_1000_8ed9
+08F64 ext= 37 FUN_1000_8f64          c-frame      intra=1 I:08ED9FUN_1000_8ed9
+12F9C ext= 38 FUN_2000_2f9c          c-frameless  intra=0 
+17999 ext= 38 FUN_2000_7999          c-frame      intra=0 
+1B0E4 ext= 38 FUN_2000_b0e4          c-frame      intra=0 F:08745FUN_1000_8745 T:13E31FUN_2000_3e31
+15B15 ext= 39 FUN_2000_5b15          c-frameless  intra=1 I:15ADDis_century_nonleap
+020E9 ext= 40 FUN_1000_20e9          c-frame-bp   intra=0 
+0D36E ext= 40 FUN_1000_d36e          c-frame      intra=1 I:0D302FUN_1000_d302
+12C01 ext= 40 FUN_2000_2c01          c-frameless  intra=0 
+250DB ext= 40 FUN_3000_50db          c-frameless  intra=3 I:2480FFUN_3000_480f I:248B7tax_free_permit F:08D95FUN_1000_8d95 F:14278FUN_2000_4278 I:24D36FUN_3000_4d36
+29D47 ext= 40 FUN_3000_9d47          c-frame      intra=1 F:0721AFUN_1000_721a I:29BE4FUN_3000_9be4
+0A0D2 ext= 41 FUN_1000_a0d2          c-frame      intra=0 
+0BCDF ext= 41 FUN_1000_bcdf          c-frameless  intra=0 F:15A8EFUN_2000_5a8e T:0005BFUN_1000_005b T:00030FUN_1000_0030
+196AE ext= 42 FUN_2000_96ae          c-frameless  intra=1 F:04B98rand_range F:04B98rand_range I:195DBFUN_2000_95db
+256D7 ext= 42 FUN_3000_56d7          c-frame      intra=1 I:248E3FUN_3000_48e3
+07B56 ext= 43 FUN_1000_7b56          c-frame      intra=2 I:07ACDFUN_1000_7acd I:078D6FUN_1000_78d6
+0C15E ext= 43 FUN_1000_c15e          c-frame      intra=2 I:0BD45in_rect I:0C00BFUN_1000_c00b
+147BC ext= 43 FUN_2000_47bc          c-frame      intra=0 F:34D60gfx_call_125 F:041C7FUN_1000_41c7 F:04B28str_len
+07BCD ext= 44 FUN_1000_7bcd          c-frame      intra=2 I:07ACDFUN_1000_7acd I:079FEFUN_1000_79fe T:04977FUN_1000_4977
+0BBBE ext= 44 FUN_1000_bbbe          c-frameless  intra=0 T:0988DFUN_1000_988d T:016BEFUN_1000_16be
+259A5 ext= 44 FUN_3000_59a5          c-frameless  intra=1 I:25701FUN_3000_5701 F:15544FUN_2000_5544
+04991 ext= 45 FUN_1000_4991          c-frameless  intra=1 I:041C7FUN_1000_41c7
+0D6DB ext= 45 FUN_1000_d6db          c-frame      intra=1 I:0D5B2FUN_1000_d5b2
+11F93 ext= 45 FUN_2000_1f93          c-frameless  intra=2 I:11DF9FUN_2000_1df9 I:1189AFUN_2000_189a
+15B73 ext= 45 FUN_2000_5b73          c-frameless  intra=4 I:15A8EFUN_2000_5a8e I:15A8EFUN_2000_5a8e I:15A8EFUN_2000_5a8e I:15A8EFUN_2000_5a8e
+2FA93 ext= 45 FUN_3000_fa93          c-frameless  intra=0 
+34D11 ext= 45 FUN_4000_4d11          c-frameless  intra=2 F:05A22discovery_record I:34CB0FUN_4000_4cb0 I:34C44FUN_4000_4c44
+049E0 ext= 46 FUN_1000_49e0          c-frameless  intra=0 
+07BF9 ext= 46 FUN_1000_7bf9          c-frame      intra=3 I:07B16FUN_1000_7b16 I:07ACDFUN_1000_7acd T:05952hero_record I:07A5AFUN_1000_7a5a
+07C27 ext= 46 FUN_1000_7c27          c-frame      intra=3 I:07B36FUN_1000_7b36 I:07ACDFUN_1000_7acd T:05952hero_record I:07A5AFUN_1000_7a5a
+16A6E ext= 46 FUN_2000_6a6e          c-frameless  intra=1 F:0001CFUN_1000_001c I:16661FUN_2000_6661 F:00030FUN_1000_0030
+34684 ext= 46 FUN_4000_4684          c-frameless  intra=0 F:08F64FUN_1000_8f64 T:33D36FUN_4000_3d36 F:14169FUN_2000_4169 F:07690FUN_1000_7690
+0229A ext= 47 FUN_1000_229a          c-frame-bp   intra=0 
+0756C ext= 47 FUN_1000_756c          c-frame      intra=1 T:04E98FUN_1000_4e98 I:0749CFUN_1000_749c
+12BD2 ext= 47 FUN_2000_2bd2          c-frameless  intra=0 
+2A75E ext= 47 FUN_3000_a75e          c-frameless  intra=0 F:15544FUN_2000_5544
+1E7E2 ext= 48 FUN_2000_e7e2          c-frame      intra=1 I:1E773FUN_2000_e773
+1E812 ext= 48 FUN_2000_e812          c-frame      intra=1 I:1E773FUN_2000_e773
+1E842 ext= 48 FUN_2000_e842          c-frame      intra=1 I:1E773FUN_2000_e773
+135BD ext= 49 FUN_2000_35bd          c-frame      intra=2 I:13308FUN_2000_3308 I:13557FUN_2000_3557
+16073 ext= 50 FUN_2000_6073          c-frameless  intra=0 F:079FEFUN_1000_79fe
+04450 ext= 51 FUN_1000_4450          c-frameless  intra=0 
+2FAC0 ext= 51 FUN_3000_fac0          c-frameless  intra=0 
+363FC ext= 51 FUN_4000_63fc          c-frame      intra=0 T:3652BFUN_4000_652b
+1D375 ext= 52 FUN_2000_d375          c-frame      intra=0 T:12ACAFUN_2000_2aca T:15544FUN_2000_5544
+15BDF ext= 53 FUN_2000_5bdf          c-frameless  intra=2 F:01626FUN_1000_1626 F:007F7FUN_1000_07f7 F:02AACFUN_1000_2aac F:097B6FUN_1000_97b6 F:098A7FUN_1000_98a7 I:15B3Cset_drive_letters F:098B1FUN_1000_98b1 I:15B73FUN_2000_5b73 F:36239FUN_4000_6239
+35231 ext= 53 FUN_4000_5231          c-frame      intra=0 F:04A0Emem_set F:1E5F6FUN_2000_e5f6 F:1FDB2FUN_2000_fdb2
+05E1D ext= 54 FUN_1000_5e1d          c-frame      intra=1 I:05CBEFUN_1000_5cbe T:020E9FUN_1000_20e9
+179D4 ext= 54 FUN_2000_79d4          c-frame      intra=0 F:05938country_record
+1F3A0 ext= 54 FUN_2000_f3a0          c-frame      intra=3 I:1F297FUN_2000_f297 I:1E5F6FUN_2000_e5f6 I:1E889FUN_2000_e889 F:13FF1FUN_2000_3ff1
+2C1C7 ext= 54 FUN_3000_c1c7          c-frameless  intra=1 F:08D95FUN_1000_8d95 F:14278FUN_2000_4278 I:2C070FUN_3000_c070
+135EE ext= 55 FUN_2000_35ee          c-frame      intra=2 I:13308FUN_2000_3308 I:13557FUN_2000_3557
+17038 ext= 55 FUN_2000_7038          c-frameless  intra=3 F:098A7FUN_1000_98a7 I:17016FUN_2000_7016 I:16CA8FUN_2000_6ca8 F:357B6noop_57b6 T:15BA0FUN_2000_5ba0 I:16D25enter_game F:095D0int66_ah2 F:04CA3mouse_show F:098A7FUN_1000_98a7
+1D3F6 ext= 55 FUN_2000_d3f6          c-frame      intra=2 F:097BCcopy_palette F:08C8FFUN_1000_8c8f F:098A7FUN_1000_98a7 I:1BE15FUN_2000_be15 I:1D375FUN_2000_d375
+36239 ext= 55 FUN_4000_6239          c-frame      intra=1 I:36176FUN_4000_6176
+3642F ext= 55 FUN_4000_642f          c-frameless  intra=2 I:3611Aget_table_entry_20 I:363FCFUN_4000_63fc
+19658 ext= 56 FUN_2000_9658          c-frameless  intra=1 F:04B98rand_range I:195DBFUN_2000_95db F:09626int66_ah5 F:096C2int66_ah6
+09FDF ext= 57 FUN_1000_9fdf          c-frameless  intra=1 T:0D3DBptr_9c62 I:09D4BFUN_1000_9d4b
+0BF6A ext= 57 FUN_1000_bf6a          c-frame      intra=2 I:0BF1AFUN_1000_bf1a I:0BD76FUN_1000_bd76
+0DF37 ext= 57 FUN_1000_df37          c-frame      intra=2 I:0D3EEptr_9c5a I:0DE0FFUN_1000_de0f
+05B05 ext= 58 FUN_1000_5b05          c-frame      intra=2 I:059ACship_slot I:05A8Acargo
+16368 ext= 58 FUN_2000_6368          c-frameless  intra=1 F:32F0BFUN_4000_2f0b I:161BAFUN_2000_61ba F:04DF6mouse_set_event_mask
+23F7E ext= 58 FUN_3000_3f7e          c-frame      intra=2 I:23EE0FUN_3000_3ee0 I:239E5FUN_3000_39e5
+35589 ext= 58 FUN_4000_5589          c-frame      intra=1 I:3556Aset_rect
+0A257 ext= 59 FUN_1000_a257          c-frameless  intra=6 T:0D2E4entry_active I:0996AFUN_1000_996a I:0A0FBFUN_1000_a0fb I:0A0D2FUN_1000_a0d2 T:0E2F7FUN_1000_e2f7 I:0A16DFUN_1000_a16d I:0A13Fmenu_check_9c4e I:0A1F4FUN_1000_a1f4
+0789A ext= 60 FUN_1000_789a          c-frame      intra=0 T:000AAFUN_1000_00aa T:0005BFUN_1000_005b
+0EE27 ext= 60 FUN_1000_ee27          c-frameless  intra=2 F:3642FFUN_4000_642f F:3642FFUN_4000_642f F:3642FFUN_4000_642f I:0EBA2FUN_1000_eba2 I:0EDBFFUN_1000_edbf
+3053A ext= 60 FUN_4000_053a          c-frame      intra=0 F:044CEFUN_1000_44ce F:04977FUN_1000_4977
+093B8 ext= 61 FUN_1000_93b8          c-frame      intra=2 T:04CBBmouse_hide I:09311FUN_1000_9311 I:09311FUN_1000_9311 T:04CA3mouse_show
+094B0 ext= 61 FUN_1000_94b0          c-frame      intra=2 T:04CBBmouse_hide I:093F5FUN_1000_93f5 I:093F5FUN_1000_93f5 T:04CA3mouse_show
+0BD08 ext= 61 FUN_1000_bd08          c-frame      intra=0 T:00636FUN_1000_0636
+0D396 ext= 61 FUN_1000_d396          c-frame      intra=1 I:0D302FUN_1000_d302
+12F0E ext= 61 FUN_2000_2f0e          c-frame      intra=0 F:059EEport_record
+0E6C5 ext= 63 FUN_1000_e6c5          c-frame      intra=2 I:0D708FUN_1000_d708 T:04B54min I:0D708FUN_1000_d708 T:04B54min
+1108D ext= 63 FUN_2000_108d          c-frameless  intra=1 F:363B2FUN_4000_63b2 F:363B2FUN_4000_63b2 F:363B2FUN_4000_63b2 F:363B2FUN_4000_63b2 F:3635CFUN_4000_635c I:11016close_and_exit
+12ACA ext= 63 FUN_2000_2aca          c-frame      intra=0 F:059ACship_slot
+36270 ext= 63 FUN_4000_6270          c-frame      intra=0 T:364C0FUN_4000_64c0 T:364F9FUN_4000_64f9
+0AE70 ext= 64 FUN_1000_ae70          c-frame      intra=0 T:04977FUN_1000_4977 T:04977FUN_1000_4977
+08235 ext= 65 FUN_1000_8235          c-frame      intra=0 F:15A8EFUN_2000_5a8e F:3594Bread_record_header F:3597AFUN_4000_597a T:00030FUN_1000_0030
+08754 ext= 66 FUN_1000_8754          c-frameless  intra=0 F:15A8EFUN_2000_5a8e T:000AAFUN_1000_00aa T:00044FUN_1000_0044 T:00030FUN_1000_0030
+0D699 ext= 66 FUN_1000_d699          c-frame      intra=1 I:0D5B2FUN_1000_d5b2
+0E421 ext= 66 FUN_1000_e421          c-frame      intra=2 I:0E3BEFUN_1000_e3be T:0C4DFFUN_1000_c4df I:0E359FUN_1000_e359
+1935E ext= 66 FUN_2000_935e          c-frameless  intra=3 I:19219FUN_2000_9219 I:1928FFUN_2000_928f I:19336waitress_timers F:07DFCFUN_1000_7dfc
+270E2 ext= 66 FUN_3000_70e2          c-frame      intra=3 I:270B7pick_sailor_list86 F:05952hero_record F:07C27FUN_1000_7c27 I:2700FFUN_3000_700f F:07690FUN_1000_7690 I:27073check_selection_message
+32EC9 ext= 66 FUN_4000_2ec9          c-frame      intra=1 I:32D08FUN_4000_2d08
+05204 ext= 67 FUN_1000_5204          c-frame      intra=2 F:1306Freset_input F:1303Einput_type I:04D80right_button I:0504EFUN_1000_504e T:04087kbd_get_key
+1B77F ext= 67 FUN_2000_b77f          c-frame      intra=2 F:08745FUN_1000_8745 I:1B00Etime_invalid T:1306Freset_input I:1B5DCFUN_2000_b5dc T:1306Freset_input
+081F1 ext= 68 FUN_1000_81f1          c-frame      intra=0 F:15A8EFUN_2000_5a8e F:3594Bread_record_header F:3597AFUN_4000_597a T:00030FUN_1000_0030
+0A0FB ext= 68 FUN_1000_a0fb          c-frameless  intra=0 F:3642FFUN_4000_642f T:0D1B3fill_far T:0D1B3fill_far T:0D1B3fill_far T:0DF70FUN_1000_df70
+04132 ext= 69 FUN_1000_4132          c-frame      intra=2 I:04132FUN_1000_4132 I:04132FUN_1000_4132
+29446 ext= 69 FUN_3000_9446          c-frame      intra=2 F:1B1F6FUN_2000_b1f6 F:15544FUN_2000_5544 F:07C27FUN_1000_7c27 I:292ABFUN_3000_92ab F:07690FUN_1000_7690 I:29246FUN_3000_9246
+144C9 ext= 70 FUN_2000_44c9          c-frame      intra=0 F:0598Cprovisions_record F:059ACship_slot F:059CEship_record F:05A8Acargo F:04977FUN_1000_4977
+193B4 ext= 70 FUN_2000_93b4          c-frameless  intra=1 I:193A0palette_slot_for_tick F:097BCcopy_palette
+363B2 ext= 70 FUN_4000_63b2          c-frameless  intra=1 I:3611Aget_table_entry_20 F:02A0DFUN_1000_2a0d T:36541FUN_4000_6541
+05E53 ext= 71 FUN_1000_5e53          c-frame      intra=0 
+06791 ext= 71 FUN_1000_6791          c-frame      intra=0 F:3642FFUN_4000_642f T:0063EFUN_1000_063e
+08D4E ext= 71 FUN_1000_8d4e          c-frameless  intra=1 T:098B1FUN_1000_98b1 T:04CBBmouse_hide I:08C8FFUN_1000_8c8f F:2D5F9check_chip_file T:058B7FUN_1000_58b7 T:04CA3mouse_show T:098A7FUN_1000_98a7
+17A0A ext= 71 FUN_2000_7a0a          c-frame      intra=0 F:05938country_record
+05A42 ext= 72 FUN_1000_5a42          c-frame      intra=1 I:05952hero_record
+07648 ext= 72 FUN_1000_7648          c-frame      intra=1 T:044CEFUN_1000_44ce T:04E98FUN_1000_4e98 I:0759BFUN_1000_759b
+111EB ext= 72 FUN_2000_11eb          c-frame      intra=1 I:110CCdraw_commands_panel F:04977FUN_1000_4977 T:13EDEFUN_2000_3ede
+11233 ext= 72 FUN_2000_1233          c-frame      intra=1 I:110CCdraw_commands_panel F:33D36FUN_4000_3d36 T:13EDEFUN_2000_3ede
+2D4A8 ext= 72 FUN_3000_d4a8          c-frameless  intra=0 F:08D95FUN_1000_8d95 F:04B98rand_range F:04B54min F:14278FUN_2000_4278
+07ACD ext= 73 FUN_1000_7acd          c-frame      intra=1 T:04E98FUN_1000_4e98 I:0707BFUN_1000_707b T:044CEFUN_1000_44ce
+1127B ext= 73 FUN_2000_127b          c-frame      intra=2 I:111EBFUN_2000_11eb I:11233FUN_2000_1233
+12FC2 ext= 73 FUN_2000_2fc2          c-frame      intra=0 F:05A32item_record
+232F0 ext= 73 FUN_3000_32f0          c-frameless  intra=0 
+35864 ext= 73 FUN_4000_5864          c-frameless  intra=0 T:357B9read_record_data
+35902 ext= 73 FUN_4000_5902          c-frame      intra=2 I:358ADFUN_4000_58ad I:358ADFUN_4000_58ad
+36313 ext= 73 FUN_4000_6313          c-frame      intra=1 I:3614Cfind_free_c0d6 F:029FAFUN_1000_29fa
+046C7 ext= 74 FUN_1000_46c7          c-frameless  intra=1 T:09504wait_mouse_tone I:0464DFUN_1000_464d
+04CCE ext= 74 FUN_1000_4cce          c-frame      intra=0 T:035C4FUN_1000_35c4
+0C4DF ext= 74 FUN_1000_c4df          c-frameless  intra=3 I:0BD45in_rect I:0C15EFUN_1000_c15e I:0BD08FUN_1000_bd08
+2A0C2 ext= 74 FUN_3000_a0c2          c-frame      intra=4 I:29EE4FUN_3000_9ee4 I:2A00Duse_rats I:2A039FUN_3000_a039 I:2A096use_scurvy
+05D7E ext= 75 FUN_1000_5d7e          c-frame      intra=0 
+0E359 ext= 75 FUN_1000_e359          c-frame      intra=1 I:0D3DBptr_9c62
+12B09 ext= 75 FUN_2000_2b09          c-frame      intra=1 I:12ACAFUN_2000_2aca F:0598Cprovisions_record
+16508 ext= 75 FUN_2000_6508          c-frameless  intra=0 
+17D63 ext= 75 FUN_2000_7d63          c-frame      intra=2 F:05938country_record I:17B3FFUN_2000_7b3f I:17CD8FUN_2000_7cd8
+07B81 ext= 76 FUN_1000_7b81          c-frame      intra=2 I:0707BFUN_1000_707b I:079FEFUN_1000_79fe T:044CEFUN_1000_44ce T:04977FUN_1000_4977
+1447D ext= 76 FUN_2000_447d          c-frameless  intra=0 F:041C7FUN_1000_41c7 F:04B28str_len F:041C7FUN_1000_41c7 F:04977FUN_1000_4977
+26139 ext= 76 FUN_3000_6139          c-frame      intra=1 I:25F0EFUN_3000_5f0e F:0598Cprovisions_record F:059ACship_slot
+30D11 ext= 76 FUN_4000_0d11          c-frame      intra=2 I:30C52FUN_4000_0c52 I:30CA0FUN_4000_0ca0 F:1306Freset_input
+33C9E ext= 76 FUN_4000_3c9e          c-frame      intra=0 T:357B9read_record_data T:357B9read_record_data F:04231FUN_1000_4231
+33CEA ext= 76 FUN_4000_3cea          c-frame      intra=0 T:357B9read_record_data T:357B9read_record_data F:04231FUN_1000_4231
+0BA44 ext= 77 FUN_1000_ba44          c-frameless  intra=2 I:0B7DEFUN_1000_b7de I:0B864FUN_1000_b864 F:3642FFUN_4000_642f T:0D2E4entry_active
+1706F ext= 77 FUN_2000_706f          c-frameless  intra=2 F:00030FUN_1000_0030 F:357B6noop_57b6 F:097B6FUN_1000_97b6 I:16CA8FUN_2000_6ca8 F:357B6noop_57b6 T:15A8EFUN_2000_5a8e I:16D25enter_game F:095D0int66_ah2 F:04CA3mouse_show F:098A7FUN_1000_98a7
+003E1 ext= 78 FUN_1000_03e1          c-frame-bp   intra=0 
+12DEC ext= 78 FUN_2000_2dec          c-frame      intra=0 
+30C52 ext= 78 FUN_4000_0c52          c-frame      intra=0 F:044FBcopy_glyph F:04522spread_bits_16 F:04CBBmouse_hide F:00653FUN_1000_0653 F:04CA3mouse_show
+0D4A3 ext= 79 FUN_1000_d4a3          c-frame      intra=0 
+15A8E ext= 79 FUN_2000_5a8e          c-frame      intra=0 F:0001CFUN_1000_001c F:007F7FUN_1000_07f7 F:04977FUN_1000_4977 F:098A7FUN_1000_98a7 F:02A99FUN_1000_2a99 F:02F3EFUN_1000_2f3e F:0165AFUN_1000_165a F:03501FUN_1000_3501
+04177 ext= 80 FUN_1000_4177          c-frame      intra=2 I:04177FUN_1000_4177 I:04177FUN_1000_4177
+0BF1A ext= 80 FUN_1000_bf1a          c-frame      intra=2 I:0BD45in_rect I:0BDD5FUN_1000_bdd5
+0F5EE ext= 80 FUN_1000_f5ee          c-frame      intra=4 I:0F32BFUN_1000_f32b I:0EE27FUN_1000_ee27 I:0F4F5FUN_1000_f4f5 I:0F5CDFUN_1000_f5cd
+21E74 ext= 80 FUN_3000_1e74          c-frame      intra=4 I:21BA3FUN_3000_1ba3 I:21BA3FUN_3000_1ba3 I:21BA3FUN_3000_1ba3 I:21BA3FUN_3000_1ba3
+21EC4 ext= 80 FUN_3000_1ec4          c-frame      intra=4 I:21CFAFUN_3000_1cfa I:21CFAFUN_3000_1cfa I:21CFAFUN_3000_1cfa I:21CFAFUN_3000_1cfa
+3239A ext= 80 FUN_4000_239a          c-frame      intra=0 F:00030FUN_1000_0030 T:357B6noop_57b6 F:15A8EFUN_2000_5a8e F:058B7FUN_1000_58b7 F:00030FUN_1000_0030 T:357B6noop_57b6 F:15A8EFUN_2000_5a8e
+08E88 ext= 81 FUN_1000_8e88          c-frameless  intra=3 I:08E18FUN_1000_8e18 I:08E18FUN_1000_8e18 I:08E18FUN_1000_8e18
+0996A ext= 81 FUN_1000_996a          c-frameless  intra=0 T:059CEship_record
+12F4B ext= 81 FUN_2000_2f4b          c-frame      intra=0 F:059FEportmeta_record
+19B68 ext= 81 FUN_2000_9b68          c-frameless  intra=0 F:04B98rand_range F:09746FUN_1000_9746 F:04CBBmouse_hide F:08F64FUN_1000_8f64 F:05952hero_record F:33D36FUN_4000_3d36 T:14278FUN_2000_4278 F:07690FUN_1000_7690 F:04CA3mouse_show
+1D42D ext= 81 FUN_2000_d42d          c-frame      intra=7 I:1C515FUN_2000_c515 I:1D3A9pick_hero_from_list I:1C8E3FUN_2000_c8e3 I:1CAB4FUN_2000_cab4 I:1D375FUN_2000_d375 I:1CC4EFUN_2000_cc4e I:1CDFDFUN_2000_cdfd
+20412 ext= 81 FUN_3000_0412          c-frameless  intra=0 F:0756CFUN_1000_756c F:044CEFUN_1000_44ce F:044CEFUN_1000_44ce F:04977FUN_1000_4977
+27DBF ext= 81 FUN_3000_7dbf          c-frameless  intra=0 F:05972waitress_record F:07BCDFUN_1000_7bcd F:07D57FUN_1000_7d57 F:14278FUN_2000_4278 F:07690FUN_1000_7690
+31228 ext= 81 FUN_4000_1228          c-frame      intra=0 F:059ACship_slot F:0598Cprovisions_record
+096F4 ext= 82 FUN_1000_96f4          c-frame      intra=0 T:035C4FUN_1000_35c4 T:035C4FUN_1000_35c4
+1943D ext= 82 FUN_2000_943d          c-frameless  intra=0 F:059CEship_record F:04CBBmouse_hide F:08F64FUN_1000_8f64 F:05952hero_record F:33D36FUN_4000_3d36 T:14278FUN_2000_4278 F:07690FUN_1000_7690 F:04CA3mouse_show
+041C7 ext= 83 FUN_1000_41c7          c-frameless  intra=2 I:04711FUN_1000_4711 I:04790FUN_1000_4790
+0E672 ext= 83 FUN_1000_e672          c-frame      intra=4 I:0E4DBFUN_1000_e4db T:0CBB0FUN_1000_cbb0 I:0E421FUN_1000_e421 I:0E463FUN_1000_e463 I:0E3BEFUN_1000_e3be
+29246 ext= 83 FUN_3000_9246          c-frameless  intra=0 F:12D8CFUN_2000_2d8c F:08F64FUN_1000_8f64 F:059EEport_record F:07B56FUN_1000_7b56 F:33D36FUN_4000_3d36 F:14278FUN_2000_4278 F:07690FUN_1000_7690
+2A10C ext= 83 FUN_3000_a10c          c-frame      intra=1 F:12C01FUN_2000_2c01 F:15544FUN_2000_5544 F:05952hero_record I:29D6Fitem_msg_window F:33D36FUN_4000_3d36 F:14278FUN_2000_4278 F:07690FUN_1000_7690
+31115 ext= 83 FUN_4000_1115          c-frame      intra=0 F:12BD2FUN_2000_2bd2 F:05952hero_record F:05952hero_record F:04B54min
+321A1 ext= 83 FUN_4000_21a1          c-frameless  intra=1 F:04E98FUN_1000_4e98 F:0707BFUN_1000_707b I:32178set_panel_bounds
+02FA7 ext= 84 FUN_1000_2fa7          c-frameless  intra=1 I:031CDFUN_1000_31cd
+05DC9 ext= 84 FUN_1000_5dc9          c-frameless  intra=0 
+21808 ext= 84 FUN_3000_1808          c-frame-bp   intra=0 
+31485 ext= 84 FUN_4000_1485          c-frame      intra=0 F:12DECFUN_2000_2dec
+08C3A ext= 85 FUN_1000_8c3a          c-frame      intra=0 T:003CAFUN_1000_03ca
+3186C ext= 85 FUN_4000_186c          c-frame      intra=0 
+358AD ext= 85 FUN_4000_58ad          c-frame      intra=1 I:35827read_file_byte
+3635C ext= 86 FUN_4000_635c          c-frame      intra=5 I:362AFFUN_4000_62af I:36138index_from_ptr I:36313FUN_4000_6313 I:36313FUN_4000_6313 I:362AFFUN_4000_62af
+02FFB ext= 87 FUN_1000_2ffb          c-frameless  intra=0 
+15D79 ext= 87 FUN_2000_5d79          c-frameless  intra=0 F:0721AFUN_1000_721a F:33D36FUN_4000_3d36 T:14169FUN_2000_4169 F:07690FUN_1000_7690
+247B8 ext= 87 FUN_3000_47b8          c-frame      intra=0 F:0598Cprovisions_record F:059ACship_slot F:059CEship_record F:05A8Acargo
+2A2C4 ext= 87 FUN_3000_a2c4          c-frame      intra=5 F:05A32item_record I:29EE4FUN_3000_9ee4 I:2A15FFUN_3000_a15f I:29FC9FUN_3000_9fc9 I:2A0C2FUN_3000_a0c2 I:2A2BCshow_treasure_map
+311D0 ext= 88 FUN_4000_11d0          c-frame      intra=0 F:12ACAFUN_2000_2aca F:0598Cprovisions_record F:0598Cprovisions_record F:04B54min
+0173C ext= 89 FUN_1000_173c          c-frame-bp   intra=0 
+0E074 ext= 89 FUN_1000_e074          c-frame      intra=3 I:0E00Ccount_changes F:3642FFUN_4000_642f I:0E04Ecopy_10_bytes I:0E04Ecopy_10_bytes
+20D0C ext= 89 FUN_3000_0d0c          c-frame      intra=0 F:0598Cprovisions_record F:059ACship_slot
+22BF6 ext= 89 FUN_3000_2bf6          c-frame      intra=1 I:22BE0hash_xy
+2EDCD ext= 89 FUN_3000_edcd          c-frameless  intra=1 I:2EDB0fill_center F:00906FUN_1000_0906 F:00906FUN_1000_0906 F:00906FUN_1000_0906
+3491D ext= 89 FUN_4000_491d          c-frame      intra=0 F:059ACship_slot F:0598Cprovisions_record F:04B54min
+134FD ext= 90 FUN_2000_34fd          c-frame      intra=4 F:04CA3mouse_show I:13104FUN_2000_3104 I:1347CFUN_2000_347c I:13104FUN_2000_3104 I:1306Freset_input F:04CBBmouse_hide
+3132D ext= 90 FUN_4000_132d          c-frame      intra=0 F:059ACship_slot F:0598Cprovisions_record F:17E0Fupdate_ship_condition
+total 248

@@ -1,0 +1,1353 @@
+image_offset;size;symbol;class;evidence
+0x00010;12;FUN_1000_0010;c-frameless;"no frame; no low-level; calls 1"
+0x0001C;20;FUN_1000_001c;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x00030;20;FUN_1000_0030;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x00044;23;FUN_1000_0044;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x0005B;28;FUN_1000_005b;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x00077;23;FUN_1000_0077;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x0008E;28;FUN_1000_008e;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x000AA;26;FUN_1000_00aa;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x000C4;19;FUN_1000_00c4;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x000D7;20;FUN_1000_00d7;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x000EB;45;FUN_1000_00eb;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x00118;22;FUN_1000_0118;asm-lowlevel;"no frame; low-level: out; calls 0"
+0x0012E;88;FUN_1000_012e;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x00186;80;FUN_1000_0186;asm-lowlevel;"no frame; low-level: out; calls 0"
+0x001D6;146;FUN_1000_01d6;c-frameless;"no frame; no low-level; calls 0"
+0x00268;63;FUN_1000_0268;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x002A7;52;FUN_1000_02a7;asm-bp-noframe;"no frame but uses bp; no low-level; calls 2"
+0x002DB;239;FUN_1000_02db;asm-lowlevel;"no frame; low-level: out; calls 0"
+0x003CA;8;FUN_1000_03ca;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x003D2;15;FUN_1000_03d2;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x003E1;78;FUN_1000_03e1;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x0042F;30;FUN_1000_042f;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x0044D;273;FUN_1000_044d;switch-candidate;switch@0x471
+0x0055E;20;FUN_1000_055e;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x00572;196;FUN_1000_0572;asm-lowlevel;"no frame; low-level: out; calls 4"
+0x00636;8;FUN_1000_0636;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x0063E;21;FUN_1000_063e;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x00653;420;FUN_1000_0653;frame-lowlevel;"frame, no sp restore; low-level: out"
+0x007F7;39;FUN_1000_07f7;asm-lowlevel;"no frame; low-level: out; calls 1"
+0x0081E;45;FUN_1000_081e;asm-lowlevel;"no frame; low-level: out; calls 0"
+0x0084B;91;FUN_1000_084b;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x008A6;96;FUN_1000_08a6;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x00906;59;FUN_1000_0906;frame-lowlevel;"frame, no sp restore; low-level: out"
+0x00941;105;FUN_1000_0941;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x009AA;69;FUN_1000_09aa;frame-lowlevel;"frame, no sp restore; low-level: out"
+0x009EF;75;FUN_1000_09ef;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x00A3A;53;FUN_1000_0a3a;frame-lowlevel;"frame, no sp restore; low-level: out"
+0x00A6F;98;FUN_1000_0a6f;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x00AD1;98;FUN_1000_0ad1;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x00B33;105;FUN_1000_0b33;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x00B9C;1004;FUN_1000_0b9c;asm-lowlevel;"no frame; low-level: out; calls 8"
+0x00F88;20;FUN_1000_0f88;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x00F9C;19;FUN_1000_0f9c;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x00FAF;21;FUN_1000_0faf;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x00FC4;825;FUN_1000_0fc4;switch-candidate;switch@0x11F7
+0x012FD;579;FUN_1000_12fd;c-frame-bp;"frame without mov sp,bp; no low-level; calls 6"
+0x01540;26;FUN_1000_1540;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x0155A;128;FUN_1000_155a;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x015DA;76;FUN_1000_15da;asm-known;names.csv:palette_set_color
+0x01626;52;FUN_1000_1626;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x0165A;30;FUN_1000_165a;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x01678;13;FUN_1000_1678;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x01685;27;FUN_1000_1685;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x016A0;30;FUN_1000_16a0;asm-lowlevel;"no frame; low-level: cli,in,out,sti; calls 0"
+0x016BE;85;FUN_1000_16be;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x01713;41;FUN_1000_1713;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x0173C;89;FUN_1000_173c;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x01795;2023;FUN_1000_1795;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x01F7C;343;FUN_1000_1f7c;c-frame-bp;"frame without mov sp,bp; no low-level; calls 5"
+0x020D3;22;FUN_1000_20d3;c-frameless;"no frame; no low-level; calls 0"
+0x020E9;40;FUN_1000_20e9;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x02111;287;FUN_1000_2111;c-frame-bp;"frame without mov sp,bp; no low-level; calls 5"
+0x02230;106;FUN_1000_2230;c-frameless;"no frame; no low-level; calls 2"
+0x0229A;47;FUN_1000_229a;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x022C9;131;FUN_1000_22c9;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x0234C;123;FUN_1000_234c;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x023C7;106;FUN_1000_23c7;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x02431;91;FUN_1000_2431;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x0248C;1133;FUN_1000_248c;c-frame-bp;"frame without mov sp,bp; no low-level; calls 8"
+0x028F9;110;FUN_1000_28f9;c-frame-bp;"frame without mov sp,bp; no low-level; calls 4"
+0x02967;142;FUN_1000_2967;c-frame-bp;"frame without mov sp,bp; no low-level; calls 4"
+0x029F5;5;FUN_1000_29f5;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x029FA;19;FUN_1000_29fa;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x02A0D;73;FUN_1000_2a0d;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x02A56;41;FUN_1000_2a56;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x02A7F;26;FUN_1000_2a7f;asm-known;names.csv:kbd_key_available
+0x02A99;19;FUN_1000_2a99;asm-known;names.csv:kbd_read_key
+0x02AAC;16;FUN_1000_2aac;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x02ABC;106;FUN_1000_2abc;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x02B26;21;FUN_1000_2b26;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x02B3B;111;FUN_1000_2b3b;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x02BAA;831;FUN_1000_2baa;c-frameless;"no frame; no low-level; calls 2"
+0x02EE9;49;FUN_1000_2ee9;frame-lowlevel;"frame, no sp restore; low-level: cli,sti"
+0x02F1A;36;FUN_1000_2f1a;asm-known;names.csv:mouse_set_event_handler
+0x02F3E;44;FUN_1000_2f3e;asm-known;names.csv:mouse_clear_event_handler
+0x02F6A;38;FUN_1000_2f6a;asm-known;names.csv:mouse_get_position
+0x02F90;23;FUN_1000_2f90;c-frameless;"no frame; no low-level; calls 1"
+0x02FA7;84;FUN_1000_2fa7;c-frameless;"no frame; no low-level; calls 0"
+0x02FFB;87;FUN_1000_2ffb;c-frameless;"no frame; no low-level; calls 0"
+0x03052;156;FUN_1000_3052;asm-lowlevel;"no frame; low-level: in,out; calls 0"
+0x030EE;103;FUN_1000_30ee;asm-lowlevel;"no frame; low-level: in,out; calls 0"
+0x03155;120;FUN_1000_3155;c-frameless;"no frame; no low-level; calls 0"
+0x031CD;267;FUN_1000_31cd;asm-known;names.csv:mouse_cursor_update
+0x032D8;28;FUN_1000_32d8;c-frameless;"no frame; no low-level; calls 1"
+0x032F4;80;FUN_1000_32f4;frame-lowlevel;"frame, no sp restore; low-level: int"
+0x03344;211;FUN_1000_3344;runtime;runtime region 0x3344-0x3FE8
+0x03417;37;FUN_1000_3417;runtime;runtime region 0x3344-0x3FE8
+0x0343C;197;FUN_1000_343c;runtime;runtime region 0x3344-0x3FE8
+0x03501;131;FUN_1000_3501;runtime;runtime region 0x3344-0x3FE8
+0x03584;45;FUN_1000_3584;runtime;runtime region 0x3344-0x3FE8
+0x035B1;19;FUN_1000_35b1;runtime;runtime region 0x3344-0x3FE8
+0x035C4;128;FUN_1000_35c4;runtime;runtime region 0x3344-0x3FE8
+0x03644;150;FUN_1000_3644;runtime;runtime region 0x3344-0x3FE8
+0x036DA;24;FUN_1000_36da;runtime;runtime region 0x3344-0x3FE8
+0x036F2;154;FUN_1000_36f2;runtime;runtime region 0x3344-0x3FE8
+0x0378C;50;FUN_1000_378c;runtime;runtime region 0x3344-0x3FE8
+0x037BE;160;FUN_1000_37be;runtime;runtime region 0x3344-0x3FE8
+0x0385E;12;FUN_1000_385e;runtime;runtime region 0x3344-0x3FE8
+0x0386A;32;FUN_1000_386a;runtime;runtime region 0x3344-0x3FE8
+0x0388A;96;FUN_1000_388a;runtime;runtime region 0x3344-0x3FE8
+0x038EA;12;FUN_1000_38ea;runtime;runtime region 0x3344-0x3FE8
+0x038F6;34;FUN_1000_38f6;runtime;runtime region 0x3344-0x3FE8
+0x03918;6;FUN_1000_3918;runtime;runtime region 0x3344-0x3FE8
+0x0391E;36;FUN_1000_391e;runtime;runtime region 0x3344-0x3FE8
+0x03942;514;FUN_1000_3942;runtime;runtime region 0x3344-0x3FE8
+0x03B44;126;FUN_1000_3b44;runtime;runtime region 0x3344-0x3FE8
+0x03BC2;43;FUN_1000_3bc2;runtime;runtime region 0x3344-0x3FE8
+0x03BED;89;FUN_1000_3bed;runtime;runtime region 0x3344-0x3FE8
+0x03C46;6;FUN_1000_3c46;runtime;runtime region 0x3344-0x3FE8
+0x03C4C;46;FUN_1000_3c4c;runtime;runtime region 0x3344-0x3FE8
+0x03C7A;38;FUN_1000_3c7a;runtime;runtime region 0x3344-0x3FE8
+0x03CA0;6;thunk_FUN_1000_3dc5;runtime;runtime region 0x3344-0x3FE8
+0x03CA6;140;FUN_1000_3ca6;runtime;runtime region 0x3344-0x3FE8
+0x03D32;81;FUN_1000_3d32;runtime;runtime region 0x3344-0x3FE8
+0x03D83;66;FUN_1000_3d83;runtime;runtime region 0x3344-0x3FE8
+0x03DC5;41;FUN_1000_3dc5;runtime;runtime region 0x3344-0x3FE8
+0x03DEE;506;FUN_1000_3dee;runtime;runtime region 0x3344-0x3FE8
+0x03FE8;6;kbd_poll;recovered-C;c-functions:src/main/c/kbd.c
+0x03FEE;23;kbd_flush_buffer;recovered-C;c-functions:src/main/c/kbd.c
+0x04005;130;kbd_dispatch_scancode;recovered-C;c-functions:src/main/c/kbd.c
+0x04087;24;kbd_get_key;recovered-C;c-functions:src/main/c/kbd.c
+0x0409F;53;parse_digits;recovered-C;c-functions:src/main/c/shortfuncs.c
+0x040D4;94;FUN_1000_40d4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x04132;69;FUN_1000_4132;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x04177;80;FUN_1000_4177;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x041C7;83;FUN_1000_41c7;c-frameless;"no frame; no low-level; calls 2"
+0x0421A;23;FUN_1000_421a;c-frameless;"no frame; no low-level; calls 1"
+0x04231;539;FUN_1000_4231;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x0444C;4;const_2228;recovered-C;c-functions:src/main/c/text.c
+0x04450;51;FUN_1000_4450;c-frameless;"no frame; no low-level; calls 0"
+0x04483;49;set_text_bounds;recovered-C;c-functions:src/main/c/text.c
+0x044B4;10;reset_text_bounds;recovered-C;c-functions:src/main/c/text.c
+0x044BE;8;FUN_1000_44be;c-frameless;"no frame; no low-level; calls 1"
+0x044C6;8;FUN_1000_44c6;c-frameless;"no frame; no low-level; calls 1"
+0x044CE;20;FUN_1000_44ce;c-frameless;"no frame; no low-level; calls 1"
+0x044E2;25;set_text_color;recovered-C;c-functions:src/main/c/text.c
+0x044FB;39;copy_glyph;recovered-C;c-functions:src/main/c/text.c
+0x04522;27;spread_bits_16;recovered-C;c-functions:src/main/c/text.c
+0x0453D;65;expand_bits_16;recovered-C;c-functions:src/main/c/text.c
+0x0457E;207;FUN_1000_457e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x0464D;122;FUN_1000_464d;c-frameless;"no frame; no low-level; calls 2"
+0x046C7;74;FUN_1000_46c7;c-frameless;"no frame; no low-level; calls 2"
+0x04711;127;FUN_1000_4711;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x04790;487;FUN_1000_4790;switch-candidate;switch@0x47A2
+0x04977;26;FUN_1000_4977;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x04991;45;FUN_1000_4991;c-frameless;"no frame; no low-level; calls 1"
+0x049BE;34;str_cmp;recovered-C;c-functions:src/main/c/strutil.c
+0x049E0;46;FUN_1000_49e0;c-frameless;"no frame; no low-level; calls 0"
+0x04A0E;31;mem_set;recovered-C;c-functions:src/main/c/strutil.c
+0x04A2D;93;FUN_1000_4a2d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x04A8A;102;FUN_1000_4a8a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x04AF0;24;str_copy;recovered-C;c-functions:src/main/c/util.c
+0x04B08;32;str_cat;recovered-C;c-functions:src/main/c/util.c
+0x04B28;15;str_len;recovered-C;c-functions:src/main/c/util.c
+0x04B37;23;toupper;recovered-C;c-functions:src/main/c/util.c
+0x04B4E;6;abs_val;recovered-C;c-functions:src/main/c/util.c
+0x04B54;7;min;recovered-C;c-functions:src/main/c/util.c
+0x04B5B;11;max;recovered-C;c-functions:src/main/c/util.c
+0x04B66;50;rand;recovered-C;c-functions:src/main/c/util.c
+0x04B98;26;rand_range;recovered-C;c-functions:src/main/c/util.c
+0x04BB2;18;sign;recovered-C;c-functions:src/main/c/util.c
+0x04BC4;87;set_mouse_bounds;recovered-C;c-functions:src/main/c/util.c
+0x04C1B;136;mouse_init;recovered-C;c-functions:src/main/c/util.c
+0x04CA3;24;mouse_show;recovered-C;c-functions:src/main/c/util.c
+0x04CBB;19;mouse_hide;recovered-C;c-functions:src/main/c/util.c
+0x04CCE;74;FUN_1000_4cce;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x04D18;49;mouse_set_xy;recovered-C;c-functions:src/main/c/util.c
+0x04D49;55;left_button;recovered-C;c-functions:src/main/c/util.c
+0x04D80;55;right_button;recovered-C;c-functions:src/main/c/util.c
+0x04DB7;63;mouse_get_delta;recovered-C;c-functions:src/main/c/util.c
+0x04DF6;46;mouse_set_event_mask;recovered-C;c-functions:src/main/c/util.c
+0x04E24;44;mouse_driver_config;recovered-C;c-functions:src/main/c/util.c
+0x04E50;1;noop_4e50;recovered-C;c-functions:src/main/c/stubs.c
+0x04E51;1;noop_4e51;recovered-C;c-functions:src/main/c/stubs.c
+0x04E52;20;mouse_clicked;recovered-C;c-functions:src/main/c/util.c
+0x04E66;50;mouse_status;recovered-C;c-functions:src/main/c/util.c
+0x04E98;141;FUN_1000_4e98;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x04F25;45;save_text_state;recovered-C;c-functions:src/main/c/textstate.c
+0x04F52;43;restore_text_state;recovered-C;c-functions:src/main/c/textstate.c
+0x04F7D;209;FUN_1000_4f7d;c-frameless;"no frame; no low-level; calls 4"
+0x0504E;438;FUN_1000_504e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x05204;67;FUN_1000_5204;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x05247;109;FUN_1000_5247;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x052B4;197;FUN_1000_52b4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x05379;969;FUN_1000_5379;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x05742;124;FUN_1000_5742;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x057BE;23;wait_mouse;recovered-C;c-functions:src/main/c/anim.c
+0x057D5;18;anim_1;recovered-C;c-functions:src/main/c/anim.c
+0x057E7;22;anim_2;recovered-C;c-functions:src/main/c/anim.c
+0x057FD;68;wait_key_loop;recovered-C;c-functions:src/main/c/anim.c
+0x05841;18;anim_3;recovered-C;c-functions:src/main/c/anim.c
+0x05853;100;FUN_1000_5853;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x058B7;129;FUN_1000_58b7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x05938;10;country_record;recovered-C;c-functions:src/main/c/records.c
+0x05942;16;fame_record;recovered-C;c-functions:src/main/c/records.c
+0x05952;16;hero_record;recovered-C;c-functions:src/main/c/records.c
+0x05962;16;npc_record;recovered-C;c-functions:src/main/c/records.c
+0x05972;10;waitress_record;recovered-C;c-functions:src/main/c/records.c
+0x0597C;16;fleet_record;recovered-C;c-functions:src/main/c/records.c
+0x0598C;16;provisions_record;recovered-C;c-functions:src/main/c/records.c
+0x0599C;16;record_5516;recovered-C;c-functions:src/main/c/records.c
+0x059AC;34;ship_slot;recovered-C;c-functions:src/main/c/records.c
+0x059CE;16;ship_record;recovered-C;c-functions:src/main/c/records.c
+0x059DE;16;shiptype_record;recovered-C;c-functions:src/main/c/records.c
+0x059EE;16;port_record;recovered-C;c-functions:src/main/c/records.c
+0x059FE;16;portmeta_record;recovered-C;c-functions:src/main/c/records.c
+0x05A0E;10;market_record;recovered-C;c-functions:src/main/c/records.c
+0x05A18;10;warehouse_record;recovered-C;c-functions:src/main/c/records.c
+0x05A22;16;discovery_record;recovered-C;c-functions:src/main/c/records.c
+0x05A32;16;item_record;recovered-C;c-functions:src/main/c/records.c
+0x05A42;72;FUN_1000_5a42;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x05A8A;85;cargo;recovered-C;c-functions:src/main/c/records.c
+0x05ADF;38;capacity;recovered-C;c-functions:src/main/c/records.c
+0x05B05;58;FUN_1000_5b05;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x05B3F;190;FUN_1000_5b3f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x05BFD;99;FUN_1000_5bfd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x05C60;94;FUN_1000_5c60;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x05CBE;192;FUN_1000_5cbe;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x05D7E;75;FUN_1000_5d7e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x05DC9;84;FUN_1000_5dc9;c-frameless;"no frame; no low-level; calls 0"
+0x05E1D;54;FUN_1000_5e1d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x05E53;71;FUN_1000_5e53;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x05E9A;21;is_night;recovered-C;c-functions:src/main/c/citizens.c
+0x05EAF;207;FUN_1000_5eaf;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x05F7E;40;is_outside_view;recovered-C;c-functions:src/main/c/citizens.c
+0x05FA6;602;FUN_1000_5fa6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x06200;488;FUN_1000_6200;switch-candidate;switch@0x625B
+0x063E8;937;FUN_1000_63e8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x06791;71;FUN_1000_6791;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x067D8;130;FUN_1000_67d8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0685A;456;FUN_1000_685a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x06A22;1156;FUN_1000_6a22;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 32"
+0x06EA6;45;show_text_right_4f;recovered-C;c-functions:src/main/c/price_text.c
+0x06ED3;25;show_year_value;recovered-C;c-functions:src/main/c/price_text.c
+0x06EEC;42;show_currency_table;recovered-C;c-functions:src/main/c/price_text.c
+0x06F16;21;show_day_value;recovered-C;c-functions:src/main/c/price_text.c
+0x06F2B;95;FUN_1000_6f2b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x06F8A;104;FUN_1000_6f8a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x06FF2;137;FUN_1000_6ff2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0707B;415;FUN_1000_707b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x0721A;642;FUN_1000_721a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 27"
+0x0749C;208;FUN_1000_749c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0756C;47;FUN_1000_756c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0759B;173;FUN_1000_759b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x07648;72;FUN_1000_7648;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x07690;289;FUN_1000_7690;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x077B1;122;FUN_1000_77b1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0782B;111;FUN_1000_782b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0789A;60;FUN_1000_789a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x078D6;224;FUN_1000_78d6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x079B6;36;FUN_1000_79b6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x079DA;36;FUN_1000_79da;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x079FE;92;FUN_1000_79fe;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x07A5A;19;FUN_1000_7a5a;c-frameless;"no frame; no low-level; calls 2"
+0x07A6D;96;FUN_1000_7a6d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x07ACD;73;FUN_1000_7acd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x07B16;32;FUN_1000_7b16;c-frameless;"no frame; no low-level; calls 3"
+0x07B36;32;FUN_1000_7b36;c-frameless;"no frame; no low-level; calls 3"
+0x07B56;43;FUN_1000_7b56;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x07B81;76;FUN_1000_7b81;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x07BCD;44;FUN_1000_7bcd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x07BF9;46;FUN_1000_7bf9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x07C27;46;FUN_1000_7c27;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x07C55;58;draw_ui_panel;recovered-C;c-functions:src/main/c/draw_ui_panel.c
+0x07C8F;58;window_7c8f;recovered-C;c-functions:src/main/c/window_7c8f.c
+0x07CC9;142;FUN_1000_7cc9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x07D57;142;FUN_1000_7d57;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x07DE5;23;draw_graph_shifted;recovered-C;c-functions:src/main/c/draw_graph_shifted.c
+0x07DFC;1013;FUN_1000_7dfc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 35"
+0x081F1;68;FUN_1000_81f1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x08235;65;FUN_1000_8235;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x08276;358;FUN_1000_8276;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 26"
+0x083DC;873;FUN_1000_83dc;switch-candidate;switch@0x860C
+0x08745;15;FUN_1000_8745;c-frameless;"no frame; no low-level; calls 3"
+0x08754;66;FUN_1000_8754;c-frameless;"no frame; no low-level; calls 4"
+0x08796;588;FUN_1000_8796;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 29"
+0x089E2;287;FUN_1000_89e2;c-frameless;"no frame; no low-level; calls 3"
+0x08B01;313;FUN_1000_8b01;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 20"
+0x08C3A;85;FUN_1000_8c3a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x08C8F;191;FUN_1000_8c8f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x08D4E;71;FUN_1000_8d4e;c-frameless;"no frame; no low-level; calls 7"
+0x08D95;131;FUN_1000_8d95;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x08E18;112;FUN_1000_8e18;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x08E88;81;FUN_1000_8e88;c-frameless;"no frame; no low-level; calls 3"
+0x08ED9;102;FUN_1000_8ed9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x08F3F;37;FUN_1000_8f3f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x08F64;37;FUN_1000_8f64;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x08F89;225;FUN_1000_8f89;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x0906A;117;FUN_1000_906a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x090DF;225;FUN_1000_90df;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x091C0;127;FUN_1000_91c0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0923F;8;set_bar_colors;recovered-C;c-functions:src/main/c/barcolors.c
+0x09247;24;draw_tile_50;recovered-C;c-functions:src/main/c/draw_tile_50.c
+0x0925F;178;FUN_1000_925f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x09311;167;FUN_1000_9311;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x093B8;61;FUN_1000_93b8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x093F5;187;FUN_1000_93f5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x094B0;61;FUN_1000_94b0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x094ED;23;FUN_1000_94ed;c-frameless;"no frame; no low-level; calls 3"
+0x09504;42;wait_mouse_tone;recovered-C;c-functions:src/main/c/wait_mouse_tone.c
+0x0952E;123;FUN_1000_952e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x095A9;39;int66_ah4;recovered-C;c-functions:src/main/c/int66_ah4.c
+0x095D0;39;int66_ah2;recovered-C;c-functions:src/main/c/int66_ah2.c
+0x095F7;47;int66_ah3;recovered-C;c-functions:src/main/c/int66_ah3.c
+0x09626;60;int66_ah5;recovered-C;c-functions:src/main/c/int66_ah5.c
+0x09662;96;FUN_1000_9662;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x096C2;50;int66_ah6;recovered-C;c-functions:src/main/c/int66_ah6.c
+0x096F4;82;FUN_1000_96f4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x09746;112;FUN_1000_9746;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x097B6;6;FUN_1000_97b6;c-frameless;"no frame; no low-level; calls 1"
+0x097BC;27;copy_palette;recovered-C;c-functions:src/main/c/misc4.c
+0x097D7;173;FUN_1000_97d7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x09884;9;FUN_1000_9884;c-frameless;"no frame; no low-level; calls 1"
+0x0988D;26;FUN_1000_988d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x098A7;10;FUN_1000_98a7;c-frameless;"no frame; no low-level; calls 1"
+0x098B1;30;FUN_1000_98b1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x098CF;155;FUN_1000_98cf;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0996A;81;FUN_1000_996a;c-frameless;"no frame; no low-level; calls 1"
+0x099BB;54;map_edge;recovered-C;c-functions:src/main/c/shortfuncs.c
+0x099F1;28;CHECK_99F1;recovered-C;c-functions:src/main/c/check_99f1.c
+0x09A0D;600;FUN_1000_9a0d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x09C65;230;FUN_1000_9c65;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x09D4B;308;FUN_1000_9d4b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x09E7F;35;FUN_1000_9e7f;c-frameless;"no frame; no low-level; calls 1"
+0x09EA2;317;FUN_1000_9ea2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x09FDF;57;FUN_1000_9fdf;c-frameless;"no frame; no low-level; calls 2"
+0x0A018;186;FUN_1000_a018;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0A0D2;41;FUN_1000_a0d2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0A0FB;68;FUN_1000_a0fb;c-frameless;"no frame; no low-level; calls 5"
+0x0A13F;46;menu_check_9c4e;recovered-C;c-functions:src/main/c/menu_check_9c4e.c
+0x0A16D;135;FUN_1000_a16d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0A1F4;99;FUN_1000_a1f4;c-frameless;"no frame; no low-level; calls 2"
+0x0A257;59;FUN_1000_a257;c-frameless;"no frame; no low-level; calls 8"
+0x0A292;311;FUN_1000_a292;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x0A3C9;129;FUN_1000_a3c9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0A44A;156;FUN_1000_a44a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0A4E6;148;FUN_1000_a4e6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0A57A;277;FUN_1000_a57a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0A68F;130;FUN_1000_a68f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0A711;533;FUN_1000_a711;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x0A926;309;FUN_1000_a926;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x0AA5B;142;FUN_1000_aa5b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x0AAE9;163;FUN_1000_aae9;c-frameless;"no frame; no low-level; calls 14"
+0x0AB8C;24;FUN_1000_ab8c;c-frameless;"no frame; no low-level; calls 3"
+0x0ABA4;5;FUN_1000_aba4;c-frameless;"no frame; no low-level; calls 1"
+0x0ABA9;98;FUN_1000_aba9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x0AC0B;8;FUN_1000_ac0b;c-frameless;"no frame; no low-level; calls 1"
+0x0AC13;53;ship_list_loop;recovered-C;c-functions:src/main/c/ship_list_loop.c
+0x0AC48;125;FUN_1000_ac48;c-frameless;"no frame; no low-level; calls 11"
+0x0ACC5;103;FUN_1000_acc5;c-frameless;"no frame; no low-level; calls 4"
+0x0AD2C;120;FUN_1000_ad2c;c-frameless;"no frame; no low-level; calls 5"
+0x0ADA4;204;FUN_1000_ada4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x0AE70;64;FUN_1000_ae70;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0AEB0;126;FUN_1000_aeb0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0AF2E;237;FUN_1000_af2e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x0B01B;178;FUN_1000_b01b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0B0CD;93;FUN_1000_b0cd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0B12A;81;menu_print;recovered-C;c-functions:src/main/c/menu.c
+0x0B17B;355;FUN_1000_b17b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x0B2DE;91;FUN_1000_b2de;c-frameless;"no frame; no low-level; calls 10"
+0x0B339;350;FUN_1000_b339;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x0B497;91;FUN_1000_b497;c-frameless;"no frame; no low-level; calls 10"
+0x0B4F2;184;FUN_1000_b4f2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0B5AA;23;FUN_1000_b5aa;c-frameless;"no frame; no low-level; calls 2"
+0x0B5C1;41;menu_action_307;recovered-C;c-functions:src/main/c/menu_actions.c
+0x0B5EA;8;menu_item_info;recovered-C;c-functions:src/main/c/menu_actions.c
+0x0B5F2;46;menu_action_308;recovered-C;c-functions:src/main/c/menu_actions.c
+0x0B620;346;FUN_1000_b620;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x0B77A;100;FUN_1000_b77a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0B7DE;134;FUN_1000_b7de;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x0B864;130;FUN_1000_b864;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0B8E6;233;FUN_1000_b8e6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0B9CF;117;FUN_1000_b9cf;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0BA44;77;FUN_1000_ba44;c-frameless;"no frame; no low-level; calls 4"
+0x0BA91;106;FUN_1000_ba91;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0BAFB;109;FUN_1000_bafb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0BB68;86;yesno_dialog;recovered-C;c-functions:src/main/c/yesno.c
+0x0BBBE;44;FUN_1000_bbbe;c-frameless;"no frame; no low-level; calls 2"
+0x0BBEA;25;FUN_1000_bbea;c-frameless;"no frame; no low-level; calls 2"
+0x0BC03;220;FUN_1000_bc03;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0BCDF;41;FUN_1000_bcdf;c-frameless;"no frame; no low-level; calls 3"
+0x0BD08;61;FUN_1000_bd08;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0BD45;49;in_rect;recovered-C;c-functions:src/main/c/misc7.c
+0x0BD76;95;FUN_1000_bd76;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0BDD5;325;FUN_1000_bdd5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0BF1A;80;FUN_1000_bf1a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0BF6A;57;FUN_1000_bf6a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0BFA3;104;FUN_1000_bfa3;c-frameless;"no frame; no low-level; calls 1"
+0x0C00B;339;FUN_1000_c00b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0C15E;43;FUN_1000_c15e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0C189;31;FUN_1000_c189;c-frameless;"no frame; no low-level; calls 1"
+0x0C1A8;57;window_c1a8;recovered-C;c-functions:src/main/c/window_c1a8.c
+0x0C1E1;394;FUN_1000_c1e1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 20"
+0x0C36B;121;FUN_1000_c36b;c-frameless;"no frame; no low-level; calls 6"
+0x0C3E4;9;FUN_1000_c3e4;c-frameless;"no frame; no low-level; calls 2"
+0x0C3ED;9;FUN_1000_c3ed;c-frameless;"no frame; no low-level; calls 2"
+0x0C3F6;233;FUN_1000_c3f6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0C4DF;74;FUN_1000_c4df;c-frameless;"no frame; no low-level; calls 3"
+0x0C529;271;FUN_1000_c529;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0C638;1400;FUN_1000_c638;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 29"
+0x0CBB0;1019;FUN_1000_cbb0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 34"
+0x0CFAB;520;FUN_1000_cfab;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x0D1B3;34;fill_far;recovered-C;c-functions:src/main/c/misc6.c
+0x0D1D5;12;field_14;recovered-C;c-functions:src/main/c/ui.c
+0x0D1E1;102;FUN_1000_d1e1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0D247;85;max_crew_field;recovered-C;c-functions:src/main/c/max_crew_field.c
+0x0D29C;72;is_crew_available;recovered-C;c-functions:src/main/c/is_crew_available.c
+0x0D2E4;30;entry_active;recovered-C;c-functions:src/main/c/ui.c
+0x0D302;108;FUN_1000_d302;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x0D36E;40;FUN_1000_d36e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0D396;61;FUN_1000_d396;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0D3D3;8;field_nibble;recovered-C;c-functions:src/main/c/ui.c
+0x0D3DB;19;ptr_9c62;recovered-C;c-functions:src/main/c/ui.c
+0x0D3EE;156;ptr_9c5a;recovered-C;c-functions:src/main/c/ui.c
+0x0D48A;25;in_rect_52x48;recovered-C;c-functions:src/main/c/ui.c
+0x0D4A3;79;FUN_1000_d4a3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x0D4F2;65;FUN_1000_d4f2;recovered-C;c-functions:src/main/c/ui.c
+0x0D533;12;check_ge_50;recovered-C;c-functions:src/main/c/ui.c
+0x0D53F;100;FUN_1000_d53f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0D5A3;15;FUN_1000_d5a3;c-frameless;"no frame; no low-level; calls 1"
+0x0D5B2;231;FUN_1000_d5b2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x0D699;66;FUN_1000_d699;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0D6DB;45;FUN_1000_d6db;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0D708;125;FUN_1000_d708;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x0D785;320;FUN_1000_d785;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x0D8C5;284;FUN_1000_d8c5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x0D9E1;220;FUN_1000_d9e1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0DABD;116;FUN_1000_dabd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0DB31;151;FUN_1000_db31;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0DBC8;291;FUN_1000_dbc8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0DCEB;292;FUN_1000_dceb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x0DE0F;296;FUN_1000_de0f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0DF37;57;FUN_1000_df37;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0DF70;156;FUN_1000_df70;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0E00C;66;count_changes;recovered-C;c-functions:src/main/c/buffers.c
+0x0E04E;38;copy_10_bytes;recovered-C;c-functions:src/main/c/buffers.c
+0x0E074;89;FUN_1000_e074;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0E0CD;296;FUN_1000_e0cd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x0E1F5;258;FUN_1000_e1f5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0E2F7;98;FUN_1000_e2f7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0E359;75;FUN_1000_e359;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0E3A4;26;FUN_1000_e3a4;c-frameless;"no frame; no low-level; calls 2"
+0x0E3BE;99;FUN_1000_e3be;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0E421;66;FUN_1000_e421;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0E463;120;FUN_1000_e463;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0E4DB;407;FUN_1000_e4db;switch-candidate;switch@0xE523,0xE58B
+0x0E672;83;FUN_1000_e672;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0E6C5;63;FUN_1000_e6c5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0E704;214;FUN_1000_e704;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x0E7DA;121;FUN_1000_e7da;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0E853;117;FUN_1000_e853;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x0E8C8;29;FUN_1000_e8c8;c-frameless;"no frame; no low-level; calls 3"
+0x0E8E5;95;FUN_1000_e8e5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0E944;48;ship_index_by_ptr;recovered-C;c-functions:src/main/c/ship_index_by_ptr.c
+0x0E974;558;FUN_1000_e974;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x0EBA2;541;FUN_1000_eba2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0EDBF;104;FUN_1000_edbf;c-frameless;"no frame; no low-level; calls 2"
+0x0EE27;60;FUN_1000_ee27;c-frameless;"no frame; no low-level; calls 5"
+0x0EE63;121;FUN_1000_ee63;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0EEDC;279;FUN_1000_eedc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x0EFF3;393;FUN_1000_eff3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x0F17C;395;FUN_1000_f17c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x0F307;36;sum_node_values;recovered-C;c-functions:src/main/c/nodes.c
+0x0F32B;177;FUN_1000_f32b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x0F3DC;52;set_node_field;recovered-C;c-functions:src/main/c/nodes.c
+0x0F410;229;FUN_1000_f410;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x0F4F5;143;FUN_1000_f4f5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0F584;73;set_hit_xy;recovered-C;c-functions:src/main/c/hitrect.c
+0x0F5CD;33;FUN_1000_f5cd;c-frameless;"no frame; no low-level; calls 1"
+0x0F5EE;80;FUN_1000_f5ee;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x0F63E;191;FUN_1000_f63e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x0F6FD;21;draw_frame_pair_2;recovered-C;c-functions:src/main/c/misc.c
+0x0F712;233;FUN_1000_f712;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x0F7FB;640;FUN_1000_f7fb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 31"
+0x0FA7B;30;FUN_1000_fa7b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x0FA99;191;FUN_1000_fa99;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x0FB58;128;FUN_1000_fb58;c-frameless;"no frame; no low-level; calls 4"
+0x0FBD8;98;FUN_1000_fbd8;c-frameless;"no frame; no low-level; calls 1"
+0x0FC3A;6;FUN_1000_fc3a;c-frameless;"no frame; no low-level; calls 1"
+0x0FD61;375;FUN_1000_fd61;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x0FED8;1033;FUN_1000_fed8;asm-bp-noframe;"no frame but uses bp; no low-level; calls 8"
+0x102E1;49;is_vowel;recovered-C;c-functions:src/main/c/shortfuncs.c
+0x10312;324;FUN_2000_0312;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x10456;56;draw_graph_record;recovered-C;c-functions:src/main/c/draw.c
+0x1048E;55;draw_frame_pair;recovered-C;c-functions:src/main/c/draw.c
+0x104C5;800;FUN_2000_04c5;switch-candidate;switch@0x10507
+0x107E5;603;FUN_2000_07e5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x10A40;528;FUN_2000_0a40;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x10C50;122;FUN_2000_0c50;c-frameless;"no frame; no low-level; calls 9"
+0x10CCA;286;FUN_2000_0cca;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x10DE8;164;FUN_2000_0de8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x10E8C;184;FUN_2000_0e8c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x10F44;47;lock_view_a;recovered-C;c-functions:src/main/c/misc.c
+0x10F73;47;lock_view_b;recovered-C;c-functions:src/main/c/misc.c
+0x10FA2;47;lock_view_c;recovered-C;c-functions:src/main/c/misc.c
+0x10FD1;47;lock_view_d;recovered-C;c-functions:src/main/c/misc.c
+0x11000;22;caseD_9;artifact;Ghidra artifact (case label/thunk)
+0x11016;15;close_and_exit;recovered-C;c-functions:src/main/c/close_and_exit.c
+0x11025;104;FUN_2000_1025;c-frameless;"no frame; no low-level; calls 9"
+0x1108D;63;FUN_2000_108d;c-frameless;"no frame; no low-level; calls 6"
+0x110CC;61;draw_commands_panel;recovered-C;c-functions:src/main/c/draw_commands_panel.c
+0x11109;226;FUN_2000_1109;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x111EB;72;FUN_2000_11eb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x11233;72;FUN_2000_1233;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x1127B;73;FUN_2000_127b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x112C4;27;calc_rating;recovered-C;c-functions:src/main/c/misc5.c
+0x112DF;105;FUN_2000_12df;c-frameless;"no frame; no low-level; calls 5"
+0x11348;47;update_duel_value;recovered-C;c-functions:src/main/c/shortfuncs.c
+0x11377;206;FUN_2000_1377;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x11445;130;FUN_2000_1445;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x114C7;158;FUN_2000_14c7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x11565;164;FUN_2000_1565;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x11609;144;FUN_2000_1609;c-frameless;"no frame; no low-level; calls 3"
+0x11699;280;FUN_2000_1699;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x117B1;233;FUN_2000_17b1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1189A;257;FUN_2000_189a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x1199B;368;FUN_2000_199b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x11B0B;271;FUN_2000_1b0b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x11C1A;159;FUN_2000_1c1a;c-frameless;"no frame; no low-level; calls 8"
+0x11CB9;320;FUN_2000_1cb9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x11DF9;410;FUN_2000_1df9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x11F93;45;FUN_2000_1f93;c-frameless;"no frame; no low-level; calls 2"
+0x11FC0;425;FUN_2000_1fc0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x12169;355;FUN_2000_2169;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x122CC;386;FUN_2000_22cc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1244E;902;FUN_2000_244e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 49"
+0x127D4;251;FUN_2000_27d4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x128CF;187;FUN_2000_28cf;c-frameless;"no frame; no low-level; calls 8"
+0x1298A;113;FUN_2000_298a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x129FB;207;FUN_2000_29fb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x12ACA;63;FUN_2000_2aca;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x12B09;75;FUN_2000_2b09;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x12B54;126;FUN_2000_2b54;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x12BD2;47;FUN_2000_2bd2;c-frameless;"no frame; no low-level; calls 0"
+0x12C01;40;FUN_2000_2c01;c-frameless;"no frame; no low-level; calls 0"
+0x12C29;120;FUN_2000_2c29;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x12CA1;139;FUN_2000_2ca1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x12D2C;96;FUN_2000_2d2c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x12D8C;96;FUN_2000_2d8c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x12DEC;78;FUN_2000_2dec;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x12E3A;96;FUN_2000_2e3a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x12E9A;116;FUN_2000_2e9a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x12F0E;61;FUN_2000_2f0e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x12F4B;81;FUN_2000_2f4b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x12F9C;38;FUN_2000_2f9c;c-frameless;"no frame; no low-level; calls 0"
+0x12FC2;73;FUN_2000_2fc2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x1300B;51;FUN_2000_300b;c-frameless;"no frame; no low-level; calls 0"
+0x1303E;27;input_type;recovered-C;c-functions:src/main/c/misc.c
+0x13059;22;FUN_2000_3059;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1306F;22;reset_input;recovered-C;c-functions:src/main/c/misc.c
+0x13085;19;FUN_2000_3085;c-frameless;"no frame; no low-level; calls 4"
+0x13098;108;get_command;recovered-C;c-functions:src/main/c/misc.c
+0x13104;252;FUN_2000_3104;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x13200;128;FUN_2000_3200;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x13280;30;FUN_2000_3280;c-frameless;"no frame; no low-level; calls 2"
+0x1329E;106;FUN_2000_329e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x13308;95;FUN_2000_3308;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x13367;277;FUN_2000_3367;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x1347C;129;FUN_2000_347c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x134FD;90;FUN_2000_34fd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x13557;102;FUN_2000_3557;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x135BD;49;FUN_2000_35bd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x135EE;55;FUN_2000_35ee;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x13625;174;FUN_2000_3625;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x136D3;51;max_name_length;recovered-C;c-functions:src/main/c/misc.c
+0x13706;250;FUN_2000_3706;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x13800;186;FUN_2000_3800;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x138BA;44;save_list_window;recovered-C;c-functions:src/main/c/save_list_window.c
+0x138E6;149;FUN_2000_38e6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1397B;543;FUN_2000_397b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x13B9A;133;FUN_2000_3b9a;c-frameless;"no frame; no low-level; calls 1"
+0x13C1F;112;FUN_2000_3c1f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x13C8F;267;FUN_2000_3c8f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x13D9A;151;FUN_2000_3d9a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x13E31;173;FUN_2000_3e31;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x13EDE;168;FUN_2000_3ede;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x13F86;107;FUN_2000_3f86;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x13FF1;104;FUN_2000_3ff1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x14059;272;FUN_2000_4059;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x14169;271;FUN_2000_4169;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x14278;229;FUN_2000_4278;c-frameless;"no frame; no low-level; calls 14"
+0x1435D;49;print_ship_name_s;recovered-C;c-functions:src/main/c/misc.c
+0x1438E;111;FUN_2000_438e;c-frameless;"no frame; no low-level; calls 9"
+0x143FD;36;print_instance_name_14;recovered-C;c-functions:src/main/c/misc.c
+0x14421;42;print_ship_name;recovered-C;c-functions:src/main/c/misc.c
+0x1444B;50;print_mate_name;recovered-C;c-functions:src/main/c/misc.c
+0x1447D;76;FUN_2000_447d;c-frameless;"no frame; no low-level; calls 4"
+0x144C9;70;FUN_2000_44c9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1450F;27;print_port_name;recovered-C;c-functions:src/main/c/misc.c
+0x1452A;50;print_mate_name_2;recovered-C;c-functions:src/main/c/misc.c
+0x1455C;213;FUN_2000_455c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x14631;101;FUN_2000_4631;c-frame-bp;"frame without mov sp,bp; no low-level; calls 4"
+0x14696;132;FUN_2000_4696;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x1471A;29;print_goods_name;recovered-C;c-functions:src/main/c/misc.c
+0x14737;46;print_item_name;recovered-C;c-functions:src/main/c/misc.c
+0x14765;29;print_wood_name;recovered-C;c-functions:src/main/c/misc.c
+0x14782;29;print_ship_type_name;recovered-C;c-functions:src/main/c/misc.c
+0x1479F;29;print_weapon_name;recovered-C;c-functions:src/main/c/misc.c
+0x147BC;43;FUN_2000_47bc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x147E7;16;print_fleet_number;recovered-C;c-functions:src/main/c/seg1_calls.c
+0x147F7;14;print_msg_1d1;recovered-C;c-functions:src/main/c/seg1_calls.c
+0x14805;177;FUN_2000_4805;c-frameless;"no frame; no low-level; calls 5"
+0x148B6;182;FUN_2000_48b6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x1496C;1294;FUN_2000_496c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 44"
+0x14E7A;73;drag_outline;recovered-C;c-functions:src/main/c/drag_outline.c
+0x14EC3;513;FUN_2000_4ec3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x150C4;724;FUN_2000_50c4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x15398;130;FUN_2000_5398;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x1541A;298;FUN_2000_541a;c-frameless;"no frame; no low-level; calls 12"
+0x15544;259;FUN_2000_5544;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x15647;320;FUN_2000_5647;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x15787;173;FUN_2000_5787;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x15834;25;FUN_2000_5834;c-frameless;"no frame; no low-level; calls 2"
+0x1584D;158;FUN_2000_584d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x158EB;419;FUN_2000_58eb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x15A8E;79;FUN_2000_5a8e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x15ADD;56;is_century_nonleap;recovered-C;c-functions:src/main/c/shortfuncs.c
+0x15B15;39;FUN_2000_5b15;c-frameless;"no frame; no low-level; calls 1"
+0x15B3C;55;set_drive_letters;recovered-C;c-functions:src/main/c/misc3.c
+0x15B73;45;FUN_2000_5b73;c-frameless;"no frame; no low-level; calls 4"
+0x15BA0;12;FUN_2000_5ba0;c-frameless;"no frame; no low-level; calls 1"
+0x15BAC;51;close_handles;recovered-C;c-functions:src/main/c/handles.c
+0x15BDF;53;FUN_2000_5bdf;c-frameless;"no frame; no low-level; calls 9"
+0x15C14;77;advance_month;recovered-C;c-functions:src/main/c/advance_month.c
+0x15C61;49;init_date_from_slot;recovered-C;c-functions:src/main/c/init_date_from_slot.c
+0x15C92;188;FUN_2000_5c92;c-frame-bp;"frame without mov sp,bp; no low-level; calls 16"
+0x15D4E;25;set_hero_pointers;recovered-C;c-functions:src/main/c/misc.c
+0x15D67;17;clear_palette_invert;recovered-C;c-functions:src/main/c/seg1_calls.c
+0x15D78;1;noop_5d78;recovered-C;c-functions:src/main/c/stubs.c
+0x15D79;87;FUN_2000_5d79;c-frameless;"no frame; no low-level; calls 4"
+0x15DD0;548;FUN_2000_5dd0;c-frameless;"no frame; no low-level; calls 13"
+0x15FF4;41;show_msg_3ac;recovered-C;c-functions:src/main/c/misc.c
+0x1601D;42;copy_hero_to_buffer;recovered-C;c-functions:src/main/c/namebuf.c
+0x16047;44;copy_buffer_to_hero;recovered-C;c-functions:src/main/c/namebuf.c
+0x16073;50;FUN_2000_6073;c-frameless;"no frame; no low-level; calls 1"
+0x160A5;277;FUN_2000_60a5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x161BA;336;FUN_2000_61ba;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x1630A;94;FUN_2000_630a;c-frameless;"no frame; no low-level; calls 1"
+0x16368;58;FUN_2000_6368;c-frameless;"no frame; no low-level; calls 3"
+0x163A2;150;init_active_records;recovered-C;c-functions:src/main/c/init_active_records.c
+0x16438;94;update_sea_window;recovered-C;c-functions:src/main/c/update_sea_window.c
+0x16496;114;FUN_2000_6496;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x16508;75;FUN_2000_6508;c-frameless;"no frame; no low-level; calls 0"
+0x16553;270;FUN_2000_6553;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x16661;433;FUN_2000_6661;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 27"
+0x16812;470;FUN_2000_6812;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x169E8;134;FUN_2000_69e8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x16A6E;46;FUN_2000_6a6e;c-frameless;"no frame; no low-level; calls 3"
+0x16A9C;110;FUN_2000_6a9c;c-frameless;"no frame; no low-level; calls 6"
+0x16B0A;102;FUN_2000_6b0a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x16B70;114;FUN_2000_6b70;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x16BE2;198;FUN_2000_6be2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x16CA8;125;FUN_2000_6ca8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x16D25;19;enter_game;recovered-C;c-functions:src/main/c/misc.c
+0x16D38;10;call_3501;recovered-C;c-functions:src/main/c/seg1_calls.c
+0x16D42;605;FUN_2000_6d42;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 47"
+0x16F9F;119;FUN_2000_6f9f;c-frameless;"no frame; no low-level; calls 14"
+0x17016;34;FUN_2000_7016;c-frameless;"no frame; no low-level; calls 3"
+0x17038;55;FUN_2000_7038;c-frameless;"no frame; no low-level; calls 9"
+0x1706F;77;FUN_2000_706f;c-frameless;"no frame; no low-level; calls 10"
+0x170BC;133;FUN_2000_70bc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x17141;717;FUN_2000_7141;c-frame-inline-asm;"frame; low-level: int; calls 32"
+0x1740E;129;FUN_2000_740e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x1748F;191;FUN_2000_748f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x1754E;152;FUN_2000_754e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x175E6;409;FUN_2000_75e6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1777F;308;update_relations;recovered-C;c-functions:src/main/c/country.c
+0x178B3;50;set_country_relation;recovered-C;c-functions:src/main/c/country.c
+0x178E5;22;randomize_field_3;recovered-C;c-functions:src/main/c/seg1_calls.c
+0x178FB;132;FUN_2000_78fb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1797F;26;CHECK_TYPE6;recovered-C;c-functions:src/main/c/misc5.c
+0x17999;38;FUN_2000_7999;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x179BF;21;check_range;recovered-C;c-functions:src/main/c/misc6.c
+0x179D4;54;FUN_2000_79d4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x17A0A;71;FUN_2000_7a0a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x17A51;225;FUN_2000_7a51;asm-bp-noframe;"no frame but uses bp; no low-level; calls 37"
+0x17B32;13;FUN_2000_7b32;c-frameless;"no frame; no low-level; calls 3"
+0x17B3F;263;FUN_2000_7b3f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x17C46;146;FUN_2000_7c46;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x17CD8;139;FUN_2000_7cd8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x17D63;75;FUN_2000_7d63;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x17DAE;97;FUN_2000_7dae;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x17E0F;70;update_ship_condition;recovered-C;c-functions:src/main/c/update_ship_condition.c
+0x17E55;244;FUN_2000_7e55;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x17F49;245;FUN_2000_7f49;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1803E;223;FUN_2000_803e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1811D;459;FUN_2000_811d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 25"
+0x182E8;178;FUN_2000_82e8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x1839A;346;FUN_2000_839a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x184F4;120;FUN_2000_84f4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x1856C;210;FUN_2000_856c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x1863E;21;FUN_2000_863e;c-frameless;"no frame; no low-level; calls 5"
+0x18653;17;FUN_2000_8653;c-frameless;"no frame; no low-level; calls 4"
+0x18664;171;FUN_2000_8664;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x1870F;193;FUN_2000_870f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x187D0;161;FUN_2000_87d0;c-frameless;"no frame; no low-level; calls 6"
+0x18871;389;FUN_2000_8871;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x189F6;358;FUN_2000_89f6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x18B5C;17;FUN_2000_8b5c;c-frameless;"no frame; no low-level; calls 4"
+0x18B6D;33;FUN_2000_8b6d;c-frameless;"no frame; no low-level; calls 5"
+0x18B8E;64;damage_ship_crew;recovered-C;c-functions:src/main/c/ship_crew_health.c
+0x18BCE;178;FUN_2000_8bce;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x18C80;176;FUN_2000_8c80;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x18D30;46;decay_ship_health;recovered-C;c-functions:src/main/c/ship_crew_health.c
+0x18D5E;214;FUN_2000_8d5e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x18E34;212;FUN_2000_8e34;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x18F08;130;FUN_2000_8f08;c-frameless;"no frame; no low-level; calls 10"
+0x18F8A;75;dec_provisions_word;recovered-C;c-functions:src/main/c/dec_provisions_word.c
+0x18FD5;23;FUN_2000_8fd5;c-frameless;"no frame; no low-level; calls 2"
+0x18FEC;99;FUN_2000_8fec;c-frameless;"no frame; no low-level; calls 9"
+0x1904F;112;FUN_2000_904f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x190BF;23;FUN_2000_90bf;c-frameless;"no frame; no low-level; calls 2"
+0x190D6;142;FUN_2000_90d6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x19164;181;FUN_2000_9164;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x19219;5;FUN_2000_9219;c-frameless;"no frame; no low-level; calls 1"
+0x1921E;43;set_record_type;recovered-C;c-functions:src/main/c/misc8.c
+0x19249;11;set_field_13;recovered-C;c-functions:src/main/c/fields.c
+0x19254;59;adjust_ship_rates;recovered-C;c-functions:src/main/c/adjust_ship_rates.c
+0x1928F;167;FUN_2000_928f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x19336;40;waitress_timers;recovered-C;c-functions:src/main/c/misc.c
+0x1935E;66;FUN_2000_935e;c-frameless;"no frame; no low-level; calls 4"
+0x193A0;20;palette_slot_for_tick;recovered-C;c-functions:src/main/c/palette.c
+0x193B4;70;FUN_2000_93b4;c-frameless;"no frame; no low-level; calls 2"
+0x193FA;67;draw_time_icon;recovered-C;c-functions:src/main/c/draw_time_icon.c
+0x1943D;82;FUN_2000_943d;c-frameless;"no frame; no low-level; calls 8"
+0x1948F;67;remove_hero_from_crew;recovered-C;c-functions:src/main/c/remove_hero_from_crew.c
+0x194D2;125;FUN_2000_94d2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1954F;140;FUN_2000_954f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x195DB;125;FUN_2000_95db;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x19658;56;FUN_2000_9658;c-frameless;"no frame; no low-level; calls 4"
+0x19690;30;FUN_2000_9690;c-frameless;"no frame; no low-level; calls 2"
+0x196AE;42;FUN_2000_96ae;c-frameless;"no frame; no low-level; calls 3"
+0x196D8;264;FUN_2000_96d8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x197E0;48;refresh_capacity;recovered-C;c-functions:src/main/c/misc3.c
+0x19810;731;FUN_2000_9810;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 47"
+0x19AEB;125;FUN_2000_9aeb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x19B68;81;FUN_2000_9b68;c-frameless;"no frame; no low-level; calls 9"
+0x19BB9;201;FUN_2000_9bb9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x19C82;190;FUN_2000_9c82;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x19D40;163;FUN_2000_9d40;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x19DE3;115;FUN_2000_9de3;c-frameless;"no frame; no low-level; calls 2"
+0x19E56;709;FUN_2000_9e56;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x1A11B;563;FUN_2000_a11b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x1A34E;130;FUN_2000_a34e;c-frameless;"no frame; no low-level; calls 6"
+0x1A3D0;78;update_hero_status;recovered-C;c-functions:src/main/c/update_hero_status.c
+0x1A41E;721;FUN_2000_a41e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x1A6EF;274;FUN_2000_a6ef;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x1A801;147;FUN_2000_a801;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x1A894;166;FUN_2000_a894;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x1A93A;406;FUN_2000_a93a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x1AAD0;397;FUN_2000_aad0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x1AC5D;443;FUN_2000_ac5d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x1AE18;47;draw_world_hero;recovered-C;c-functions:src/main/c/misc.c
+0x1AE47;232;FUN_2000_ae47;c-frameless;"no frame; no low-level; calls 17"
+0x1AF2F;223;FUN_2000_af2f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x1B00E;28;time_invalid;recovered-C;c-functions:src/main/c/timecheck.c
+0x1B02A;98;FUN_2000_b02a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1B08C;52;capital_nation;recovered-C;c-functions:src/main/c/misc.c
+0x1B0C0;36;avg_port_meta;recovered-C;c-functions:src/main/c/avg_port_meta.c
+0x1B0E4;38;FUN_2000_b0e4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1B10A;1;noop_b10a;recovered-C;c-functions:src/main/c/stubs.c
+0x1B10B;1;noop_b10b;recovered-C;c-functions:src/main/c/stubs.c
+0x1B10C;198;FUN_2000_b10c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1B1D2;36;show_graph_22;recovered-C;c-functions:src/main/c/misc.c
+0x1B1F6;13;FUN_2000_b1f6;c-frameless;"no frame; no low-level; calls 3"
+0x1B203;52;closed_window;recovered-C;c-functions:src/main/c/misc4.c
+0x1B237;249;FUN_2000_b237;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x1B330;526;FUN_2000_b330;asm-bp-noframe;"no frame but uses bp; no low-level; calls 52"
+0x1B53E;158;FUN_2000_b53e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1B5DC;419;FUN_2000_b5dc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 24"
+0x1B77F;67;FUN_2000_b77f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1B7C2;58;find_port_record;recovered-C;c-functions:src/main/c/misc3.c
+0x1B7FC;24;min_square;recovered-C;c-functions:src/main/c/seg1_calls.c
+0x1B814;120;FUN_2000_b814;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x1B88C;255;FUN_2000_b88c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x1B98B;566;FUN_2000_b98b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x1BBC1;45;show_port_message;recovered-C;c-functions:src/main/c/show_port_message.c
+0x1BBEE;302;FUN_2000_bbee;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1BD1C;249;FUN_2000_bd1c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x1BE15;1277;FUN_2000_be15;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 58"
+0x1C312;515;FUN_2000_c312;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x1C515;746;FUN_2000_c515;c-frame-bp;"frame without mov sp,bp; no low-level; calls 31"
+0x1C7FF;138;caseD_0;artifact;Ghidra artifact (case label/thunk)
+0x1C889;12;FUN_2000_c889;c-frameless;"no frame; no low-level; calls 1"
+0x1C895;50;FUN_2000_c895;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x1C8C7;28;FUN_2000_c8c7;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x1C8E3;465;FUN_2000_c8e3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 26"
+0x1CAB4;221;FUN_2000_cab4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x1CB91;189;FUN_2000_cb91;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1CC4E;431;FUN_2000_cc4e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x1CDFD;100;FUN_2000_cdfd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x1CE61;1300;FUN_2000_ce61;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 56"
+0x1D375;52;FUN_2000_d375;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1D3A9;77;pick_hero_from_list;recovered-C;c-functions:src/main/c/pick_hero_from_list.c
+0x1D3F6;55;FUN_2000_d3f6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1D42D;81;FUN_2000_d42d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1D47E;412;FUN_2000_d47e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1D61A;239;FUN_2000_d61a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x1D709;263;FUN_2000_d709;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x1D810;636;FUN_2000_d810;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 39"
+0x1DA8C;579;FUN_2000_da8c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 20"
+0x1DCCF;652;FUN_2000_dccf;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 27"
+0x1DF5B;134;FUN_2000_df5b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x1DFE1;153;FUN_2000_dfe1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x1E07A;1398;FUN_2000_e07a;switch-candidate;switch@0x1E44B
+0x1E5F6;381;FUN_2000_e5f6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x1E773;111;FUN_2000_e773;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x1E7E2;48;FUN_2000_e7e2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x1E812;48;FUN_2000_e812;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x1E842;48;FUN_2000_e842;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x1E872;23;message_window;recovered-C;c-functions:src/main/c/windows.c
+0x1E889;108;FUN_2000_e889;c-frameless;"no frame; no low-level; calls 1"
+0x1E8F5;181;FUN_2000_e8f5;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x1E9AA;99;hero_commands_ship;recovered-C;c-functions:src/main/c/windows.c
+0x1EA0D;96;FUN_2000_ea0d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x1EA6D;72;draw_crew_jobs;recovered-C;c-functions:src/main/c/draw_crew_jobs.c
+0x1EAB5;330;FUN_2000_eab5;c-frameless;"no frame; no low-level; calls 15"
+0x1EBFF;258;FUN_2000_ebff;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x1ED01;136;FUN_2000_ed01;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x1ED89;68;question_window;recovered-C;c-functions:src/main/c/windows.c
+0x1EDCD;497;FUN_2000_edcd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x1EFBE;22;window_721a;recovered-C;c-functions:src/main/c/seg2_calls.c
+0x1EFD4;157;FUN_2000_efd4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x1F071;267;FUN_2000_f071;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x1F17C;232;FUN_2000_f17c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x1F264;51;adjust_shares;recovered-C;c-functions:src/main/c/misc4.c
+0x1F297;265;FUN_2000_f297;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x1F3A0;54;FUN_2000_f3a0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x1F3D6;23;scrap_question_window;recovered-C;c-functions:src/main/c/windows.c
+0x1F3ED;151;FUN_2000_f3ed;c-frameless;"no frame; no low-level; calls 2"
+0x1F484;29;scrap_ship;recovered-C;c-functions:src/main/c/misc.c
+0x1F4A1;113;FUN_2000_f4a1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x1F512;140;FUN_2000_f512;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x1F59E;27;narrow_window;recovered-C;c-functions:src/main/c/windows.c
+0x1F5B9;256;FUN_2000_f5b9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x1F6B9;571;FUN_2000_f6b9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 27"
+0x1F8F4;236;FUN_2000_f8f4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x1F9E0;585;FUN_2000_f9e0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x1FC29;23;FUN_2000_fc29;c-frame-bp;"frame without mov sp,bp; no low-level; calls 1"
+0x1FC40;190;FUN_2000_fc40;asm-bp-noframe;"no frame but uses bp; no low-level; calls 6"
+0x1FCFE;4;FUN_2000_fcfe;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x1FD02;95;FUN_2000_fd02;asm-lowlevel;"no frame; low-level: in; calls 6"
+0x1FD61;81;FUN_2000_fd61;asm-bp-noframe;"no frame but uses bp; no low-level; calls 7"
+0x1FDB2;190;FUN_2000_fdb2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x1FE70;74;FUN_2000_fe70;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x1FEBA;30;FUN_2000_feba;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x1FED8;204;FUN_2000_fed8;asm-lowlevel;"no frame; low-level: cli; calls 7"
+0x1FFA4;85;FUN_2000_ffa4;asm-bp-noframe;"no frame but uses bp; no low-level; calls 4"
+0x1FFF9;674;FUN_2000_fff9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 27"
+0x2029B;375;FUN_3000_029b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x20412;81;FUN_3000_0412;c-frameless;"no frame; no low-level; calls 4"
+0x20463;108;FUN_3000_0463;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x204CF;134;FUN_3000_04cf;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x20555;127;FUN_3000_0555;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x205D4;179;FUN_3000_05d4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x20687;110;FUN_3000_0687;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x206F5;384;FUN_3000_06f5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 20"
+0x20875;363;FUN_3000_0875;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x209E0;101;FUN_3000_09e0;c-frameless;"no frame; no low-level; calls 6"
+0x20A45;132;FUN_3000_0a45;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x20AC9;485;FUN_3000_0ac9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x20CAE;52;menu_display;recovered-C;c-functions:src/main/c/misc9.c
+0x20CE2;42;draw_world_hero_fade;recovered-C;c-functions:src/main/c/misc.c
+0x20D0C;89;FUN_3000_0d0c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x20D65;283;FUN_3000_0d65;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x20E80;172;FUN_3000_0e80;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x20F2C;384;FUN_3000_0f2c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x210AC;201;FUN_3000_10ac;switch-candidate;switch@0x2110A
+0x21175;28;set_view_flag;recovered-C;c-functions:src/main/c/misc.c
+0x21191;233;FUN_3000_1191;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x2127A;106;FUN_3000_127a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x212E4;234;FUN_3000_12e4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x213CE;264;FUN_3000_13ce;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x214D6;131;FUN_3000_14d6;c-frameless;"no frame; no low-level; calls 3"
+0x21559;109;FUN_3000_1559;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x215C6;157;FUN_3000_15c6;c-frameless;"no frame; no low-level; calls 5"
+0x21663;421;FUN_3000_1663;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x21808;84;FUN_3000_1808;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x2185C;44;clip_action_a;recovered-C;c-functions:src/main/c/misc2.c
+0x21888;48;clip_action_b;recovered-C;c-functions:src/main/c/misc2.c
+0x218B8;361;FUN_3000_18b8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x21A21;15;call_0a6f;recovered-C;c-functions:src/main/c/seg2_calls.c
+0x21A30;15;call_0ad1;recovered-C;c-functions:src/main/c/seg2_calls.c
+0x21A3F;15;call_0b33;recovered-C;c-functions:src/main/c/seg2_calls.c
+0x21A4E;341;FUN_3000_1a4e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x21BA3;343;FUN_3000_1ba3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x21CFA;343;FUN_3000_1cfa;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x21E51;35;FUN_3000_1e51;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x21E74;80;FUN_3000_1e74;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x21EC4;80;FUN_3000_1ec4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x21F14;118;FUN_3000_1f14;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x21F8A;159;FUN_3000_1f8a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x22029;353;FUN_3000_2029;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x2218A;27;FUN_3000_218a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x221A5;27;FUN_3000_21a5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x221C0;2592;FUN_3000_21c0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x22BE0;22;hash_xy;recovered-C;c-functions:src/main/c/misc5.c
+0x22BF6;89;FUN_3000_2bf6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x22C4F;91;FUN_3000_2c4f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x22CAA;591;FUN_3000_2caa;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x22EF9;429;FUN_3000_2ef9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x230A6;300;FUN_3000_30a6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x231D2;108;FUN_3000_31d2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x2323E;152;FUN_3000_323e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x232D6;26;same_key;recovered-C;c-functions:src/main/c/seg2_helpers.c
+0x232F0;73;FUN_3000_32f0;c-frameless;"no frame; no low-level; calls 0"
+0x23339;223;FUN_3000_3339;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x23418;1312;FUN_3000_3418;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x23938;52;set_object_pos;recovered-C;c-functions:src/main/c/set_object_pos.c
+0x2396C;121;FUN_3000_396c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x239E5;536;FUN_3000_39e5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x23BFD;170;FUN_3000_3bfd;c-frame-bp;"frame without mov sp,bp; no low-level; calls 2"
+0x23CA7;143;FUN_3000_3ca7;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x23D36;64;FUN_3000_3d36;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x23D76;148;FUN_3000_3d76;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x23E0A;184;thunk_FUN_3000_3ec2;artifact;Ghidra artifact (case label/thunk)
+0x23EC2;30;FUN_3000_3ec2;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x23EE0;158;FUN_3000_3ee0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x23F7E;58;FUN_3000_3f7e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x23FB8;164;FUN_3000_3fb8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x2405C;273;FUN_3000_405c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x2416D;159;FUN_3000_416d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x2420C;283;FUN_3000_420c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x24327;166;FUN_3000_4327;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x243CD;19;FUN_3000_43cd;c-frameless;"no frame; no low-level; calls 1"
+0x243E0;30;FUN_3000_43e0;c-frameless;"no frame; no low-level; calls 0"
+0x243FE;616;FUN_3000_43fe;switch-candidate;switch@0x2440E,0x24486
+0x24666;7;FUN_3000_4666;c-frameless;"no frame; no low-level; calls 1"
+0x2466D;8;FUN_3000_466d;c-frameless;"no frame; no low-level; calls 1"
+0x24675;8;FUN_3000_4675;c-frameless;"no frame; no low-level; calls 1"
+0x2467D;8;FUN_3000_467d;c-frameless;"no frame; no low-level; calls 1"
+0x24685;5;FUN_3000_4685;c-frameless;"no frame; no low-level; calls 0"
+0x2468A;3;caseD_0;artifact;Ghidra artifact (case label/thunk)
+0x2468D;8;FUN_3000_468d;c-frameless;"no frame; no low-level; calls 1"
+0x24695;8;FUN_3000_4695;c-frameless;"no frame; no low-level; calls 1"
+0x2469D;8;FUN_3000_469d;c-frameless;"no frame; no low-level; calls 1"
+0x246A5;8;FUN_3000_46a5;c-frameless;"no frame; no low-level; calls 1"
+0x246AD;35;FUN_3000_46ad;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x246D0;25;FUN_3000_46d0;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x246E9;76;FUN_3000_46e9;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x24735;131;FUN_3000_4735;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x247B8;87;FUN_3000_47b8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x2480F;133;FUN_3000_480f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x24894;35;goods_category;recovered-C;c-functions:src/main/c/misc4.c
+0x248B7;44;tax_free_permit;recovered-C;c-functions:src/main/c/misc7.c
+0x248E3;142;FUN_3000_48e3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x24971;481;FUN_3000_4971;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x24B52;484;FUN_3000_4b52;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 29"
+0x24D36;8;FUN_3000_4d36;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x24D3E;18;FUN_3000_4d3e;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x24D50;16;FUN_3000_4d50;c-frameless;"no frame; no low-level; calls 1"
+0x24D60;891;FUN_3000_4d60;asm-bp-noframe;"no frame but uses bp; no low-level; calls 31"
+0x250DB;40;FUN_3000_50db;c-frameless;"no frame; no low-level; calls 5"
+0x25103;109;FUN_3000_5103;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x25170;26;has_goods;recovered-C;c-functions:src/main/c/seg2_helpers.c
+0x2518A;98;FUN_3000_518a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x251EC;216;FUN_3000_51ec;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x252C4;481;FUN_3000_52c4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 28"
+0x254A5;290;FUN_3000_54a5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x255C7;193;FUN_3000_55c7;c-frameless;"no frame; no low-level; calls 12"
+0x25688;79;caseD_0;artifact;Ghidra artifact (case label/thunk)
+0x256D7;42;FUN_3000_56d7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x25701;676;FUN_3000_5701;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 37"
+0x259A5;44;FUN_3000_59a5;c-frameless;"no frame; no low-level; calls 2"
+0x259D1;187;FUN_3000_59d1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x25A8C;129;FUN_3000_5a8c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x25B0D;96;FUN_3000_5b0d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x25B6D;144;FUN_3000_5b6d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x25BFD;38;spend_gold;recovered-C;c-functions:src/main/c/gold.c
+0x25C23;45;add_gold;recovered-C;c-functions:src/main/c/misc.c
+0x25C50;374;FUN_3000_5c50;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x25DC6;328;FUN_3000_5dc6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x25F0E;380;FUN_3000_5f0e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 24"
+0x2608A;175;FUN_3000_608a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x26139;76;FUN_3000_6139;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x26185;132;FUN_3000_6185;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x26209;126;FUN_3000_6209;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x26287;149;FUN_3000_6287;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2631C;93;FUN_3000_631c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x26379;338;FUN_3000_6379;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x264CB;47;show_hero_face;recovered-C;c-functions:src/main/c/misc3.c
+0x264FA;403;FUN_3000_64fa;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x2668D;314;FUN_3000_668d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x267C7;355;FUN_3000_67c7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x2692A;247;FUN_3000_692a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x26A21;245;FUN_3000_6a21;c-frameless;"no frame; no low-level; calls 23"
+0x26B16;365;FUN_3000_6b16;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x26C83;288;FUN_3000_6c83;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x26DA3;107;FUN_3000_6da3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x26E0E;224;FUN_3000_6e0e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x26EEE;281;FUN_3000_6eee;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x27007;8;FUN_3000_7007;c-frameless;"no frame; no low-level; calls 1"
+0x2700F;100;FUN_3000_700f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x27073;68;check_selection_message;recovered-C;c-functions:src/main/c/check_selection_message.c
+0x270B7;43;pick_sailor_list86;recovered-C;c-functions:src/main/c/pick_sailor_list86.c
+0x270E2;66;FUN_3000_70e2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x27124;300;FUN_3000_7124;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x27250;381;FUN_3000_7250;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x273CD;216;FUN_3000_73cd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x274A5;562;FUN_3000_74a5;switch-candidate;switch@0x275E8
+0x276D7;97;FUN_3000_76d7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x27738;820;FUN_3000_7738;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 36"
+0x27A6C;36;building_message;recovered-C;c-functions:src/main/c/misc3.c
+0x27A90;114;FUN_3000_7a90;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x27B02;327;FUN_3000_7b02;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x27C49;233;FUN_3000_7c49;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x27D32;64;find_port_record2;recovered-C;c-functions:src/main/c/find_port_record2.c
+0x27D72;77;find_port_record_27d72;recovered-C;c-functions:src/main/c/find_port_record_27d72.c
+0x27DBF;81;FUN_3000_7dbf;c-frameless;"no frame; no low-level; calls 5"
+0x27E10;285;FUN_3000_7e10;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x27F2D;16;FUN_3000_7f2d;c-frameless;"no frame; no low-level; calls 2"
+0x27F3D;19;FUN_3000_7f3d;c-frameless;"no frame; no low-level; calls 2"
+0x27F50;67;show_panel_message;recovered-C;c-functions:src/main/c/show_panel_message.c
+0x27F93;618;FUN_3000_7f93;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 34"
+0x281FD;32;FUN_3000_81fd;c-frameless;"no frame; no low-level; calls 3"
+0x2821D;489;FUN_3000_821d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x28406;258;FUN_3000_8406;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x28508;311;FUN_3000_8508;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x2863F;300;FUN_3000_863f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x2876B;165;FUN_3000_876b;c-frameless;"no frame; no low-level; calls 5"
+0x28810;249;FUN_3000_8810;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x28909;319;FUN_3000_8909;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x28A48;322;FUN_3000_8a48;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x28B8A;348;FUN_3000_8b8a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x28CE6;221;FUN_3000_8ce6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x28DC3;78;clear_crew_slot;recovered-C;c-functions:src/main/c/clear_crew_slot.c
+0x28E11;215;FUN_3000_8e11;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x28EE8;119;FUN_3000_8ee8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x28F5F;743;FUN_3000_8f5f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 32"
+0x29246;83;FUN_3000_9246;c-frameless;"no frame; no low-level; calls 7"
+0x29299;9;meet_sailor_action;recovered-C;c-functions:src/main/c/meet_sailor_action.c
+0x292A2;9;hire_sailor_action;recovered-C;c-functions:src/main/c/hire_sailor_action.c
+0x292AB;411;FUN_3000_92ab;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x29446;69;FUN_3000_9446;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x2948B;11;fade_daily;recovered-C;c-functions:src/main/c/seg2_calls.c
+0x29496;173;FUN_3000_9496;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x29543;175;FUN_3000_9543;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x295F2;369;FUN_3000_95f2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x29763;300;FUN_3000_9763;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x2988F;362;FUN_3000_988f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x299F9;333;FUN_3000_99f9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x29B46;158;FUN_3000_9b46;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x29BE4;355;FUN_3000_9be4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x29D47;40;FUN_3000_9d47;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x29D6F;22;item_msg_window;recovered-C;c-functions:src/main/c/windows.c
+0x29D85;351;FUN_3000_9d85;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x29EE4;229;FUN_3000_9ee4;switch-candidate;switch@0x29EF9
+0x29FC9;68;FUN_3000_9fc9;switch-candidate;switch@0x29FDA
+0x2A00D;44;use_rats;recovered-C;c-functions:src/main/c/windows.c
+0x2A039;93;FUN_3000_a039;c-frameless;"no frame; no low-level; calls 8"
+0x2A096;44;use_scurvy;recovered-C;c-functions:src/main/c/windows.c
+0x2A0C2;74;FUN_3000_a0c2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x2A10C;83;FUN_3000_a10c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x2A15F;349;FUN_3000_a15f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x2A2BC;8;show_treasure_map;recovered-C;c-functions:src/main/c/seg2_calls.c
+0x2A2C4;87;FUN_3000_a2c4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x2A31B;131;FUN_3000_a31b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x2A39E;46;gold_action;recovered-C;c-functions:src/main/c/misc.c
+0x2A3CC;16;FUN_3000_a3cc;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x2A3DC;84;FUN_3000_a3dc;asm-bp-noframe;"no frame but uses bp; no low-level; calls 4"
+0x2A430;205;FUN_3000_a430;asm-bp-noframe;"no frame but uses bp; no low-level; calls 8"
+0x2A4FD;6;FUN_3000_a4fd;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x2A503;407;FUN_3000_a503;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x2A69A;132;FUN_3000_a69a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x2A71E;64;show_hero_title;recovered-C;c-functions:src/main/c/show_hero_title.c
+0x2A75E;47;FUN_3000_a75e;c-frameless;"no frame; no low-level; calls 1"
+0x2A78D;294;FUN_3000_a78d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x2A8B3;53;show_count_message;recovered-C;c-functions:src/main/c/show_count_message.c
+0x2A8E8;519;FUN_3000_a8e8;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x2AAEF;77;count_ports_by_terrain;recovered-C;c-functions:src/main/c/count_ports_by_terrain.c
+0x2AB3C;107;FUN_3000_ab3c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x2ABA7;268;FUN_3000_aba7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x2ACB3;407;FUN_3000_acb3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 24"
+0x2AE4A;211;FUN_3000_ae4a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x2AF1D;285;FUN_3000_af1d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x2B03A;136;FUN_3000_b03a;c-frameless;"no frame; no low-level; calls 7"
+0x2B0C2;333;FUN_3000_b0c2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x2B20F;405;FUN_3000_b20f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 37"
+0x2B3A4;482;FUN_3000_b3a4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 26"
+0x2B586;164;FUN_3000_b586;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x2B62A;425;FUN_3000_b62a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x2B7D3;48;print_number_3d;recovered-C;c-functions:src/main/c/misc.c
+0x2B803;118;FUN_3000_b803;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x2B879;514;FUN_3000_b879;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x2BA7B;132;FUN_3000_ba7b;c-frameless;"no frame; no low-level; calls 8"
+0x2BAFF;359;FUN_3000_baff;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x2BC66;52;find_ready_hero;recovered-C;c-functions:src/main/c/find_ready_hero.c
+0x2BC9A;454;FUN_3000_bc9a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x2BE60;127;FUN_3000_be60;c-frameless;"no frame; no low-level; calls 7"
+0x2BEDF;250;FUN_3000_bedf;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x2BFD9;151;FUN_3000_bfd9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2C070;343;FUN_3000_c070;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x2C1C7;54;FUN_3000_c1c7;c-frameless;"no frame; no low-level; calls 3"
+0x2C1FD;627;FUN_3000_c1fd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 34"
+0x2C470;190;FUN_3000_c470;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2C52E;488;FUN_3000_c52e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 25"
+0x2C716;211;FUN_3000_c716;c-frameless;"no frame; no low-level; calls 18"
+0x2C7E9;251;FUN_3000_c7e9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x2C8E4;269;FUN_3000_c8e4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x2C9F1;218;FUN_3000_c9f1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x2CACB;203;FUN_3000_cacb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x2CB96;430;FUN_3000_cb96;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x2CD44;204;FUN_3000_cd44;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x2CE10;185;FUN_3000_ce10;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x2CEC9;210;FUN_3000_cec9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x2CF9B;162;FUN_3000_cf9b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x2D03D;98;FUN_3000_d03d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x2D09F;292;FUN_3000_d09f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x2D1C3;225;FUN_3000_d1c3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x2D2A4;268;FUN_3000_d2a4;c-frameless;"no frame; no low-level; calls 17"
+0x2D3B0;248;FUN_3000_d3b0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x2D4A8;72;FUN_3000_d4a8;c-frameless;"no frame; no low-level; calls 4"
+0x2D4F0;265;FUN_3000_d4f0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x2D5F9;67;check_chip_file;recovered-C;c-functions:src/main/c/check_chip_file.c
+0x2D63C;147;FUN_3000_d63c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2D6CF;75;FUN_3000_d6cf;c-frameless;"no frame; no low-level; calls 5"
+0x2D71A;11;check_gt_60;recovered-C;c-functions:src/main/c/charcheck.c
+0x2D725;331;FUN_3000_d725;c-frameless;"no frame; no low-level; calls 19"
+0x2D870;301;FUN_3000_d870;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2D99D;577;FUN_3000_d99d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 30"
+0x2DBDE;261;FUN_3000_dbde;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x2DCE3;113;FUN_3000_dce3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x2DD54;31;show_hero_stat;recovered-C;c-functions:src/main/c/misc.c
+0x2DD73;186;FUN_3000_dd73;c-frameless;"no frame; no low-level; calls 10"
+0x2DE2D;123;FUN_3000_de2d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x2DEA8;115;FUN_3000_dea8;c-frameless;"no frame; no low-level; calls 9"
+0x2DF1B;213;FUN_3000_df1b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x2DFFC;94;FUN_3000_dffc;c-frameless;"no frame; no low-level; calls 5"
+0x2E05A;496;FUN_3000_e05a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x2E24A;352;FUN_3000_e24a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x2E3AA;198;FUN_3000_e3aa;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2E470;146;FUN_3000_e470;c-frameless;"no frame; no low-level; calls 11"
+0x2E502;244;FUN_3000_e502;c-frame-bp;"frame without mov sp,bp; no low-level; calls 13"
+0x2E5F6;4;FUN_3000_e5f6;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x2E5FA;351;FUN_3000_e5fa;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 19"
+0x2E759;446;FUN_3000_e759;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 25"
+0x2E917;281;FUN_3000_e917;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x2EA30;348;FUN_3000_ea30;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x2EB8C;315;FUN_3000_eb8c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x2ECC7;105;FUN_3000_ecc7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x2ED30;24;gold_capped;recovered-C;c-functions:src/main/c/gold.c
+0x2ED48;104;FUN_3000_ed48;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x2EDB0;29;fill_center;recovered-C;c-functions:src/main/c/seg3_calls.c
+0x2EDCD;89;FUN_3000_edcd;c-frameless;"no frame; no low-level; calls 4"
+0x2EE26;170;FUN_3000_ee26;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x2EED0;60;sum_bytes_with_flag;recovered-C;c-functions:src/main/c/sum_bytes_with_flag.c
+0x2EF0C;424;FUN_3000_ef0c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 25"
+0x2F0B4;19;bucket13;recovered-C;c-functions:src/main/c/seg3_helpers.c
+0x2F0C7;766;FUN_3000_f0c7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x2F3C5;507;FUN_3000_f3c5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 26"
+0x2F5C0;952;FUN_3000_f5c0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x2F978;113;FUN_3000_f978;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x2F9E9;126;FUN_3000_f9e9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x2FA67;44;count_dups;recovered-C;c-functions:src/main/c/count_dups.c
+0x2FA93;45;FUN_3000_fa93;c-frameless;"no frame; no low-level; calls 0"
+0x2FAC0;51;FUN_3000_fac0;c-frameless;"no frame; no low-level; calls 0"
+0x2FAF3;312;FUN_3000_faf3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x2FC2B;391;FUN_3000_fc2b;c-frame-bp;"frame without mov sp,bp; no low-level; calls 7"
+0x2FDB2;168;FUN_3000_fdb2;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x2FE5A;22;FUN_3000_fe5a;asm-bp-noframe;"no frame but uses bp; no low-level; calls 0"
+0x2FE70;152;FUN_3000_fe70;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x2FF08;486;FUN_3000_ff08;asm-bp-noframe;"no frame but uses bp; no low-level; calls 6"
+0x300EE;127;FUN_4000_00ee;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x3016D;542;FUN_4000_016d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x3038B;431;FUN_4000_038b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x3053A;60;FUN_4000_053a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x30576;1155;FUN_4000_0576;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 63"
+0x309F9;353;FUN_4000_09f9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 33"
+0x30B5A;123;FUN_4000_0b5a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x30BD5;125;FUN_4000_0bd5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x30C52;78;FUN_4000_0c52;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x30CA0;113;FUN_4000_0ca0;c-frameless;"no frame; no low-level; calls 8"
+0x30D11;76;FUN_4000_0d11;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x30D5D;125;FUN_4000_0d5d;c-frameless;"no frame; no low-level; calls 5"
+0x30DDA;342;FUN_4000_0dda;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 17"
+0x30F30;158;FUN_4000_0f30;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x30FCE;86;FUN_4000_0fce;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x31024;22;window_31024;recovered-C;c-functions:src/main/c/windows.c
+0x3103A;206;FUN_4000_103a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x31108;13;call_4eea_19;recovered-C;c-functions:src/main/c/call_4eea_19.c
+0x31115;83;FUN_4000_1115;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x31168;100;FUN_4000_1168;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x311CC;4;const_one;recovered-C;c-functions:src/main/c/misc5.c
+0x311D0;88;FUN_4000_11d0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x31228;81;FUN_4000_1228;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x31279;100;FUN_4000_1279;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x312DD;80;dec_provisions_byte;recovered-C;c-functions:src/main/c/dec_provisions_byte.c
+0x3132D;90;FUN_4000_132d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x31387;28;trim_hero_stat;recovered-C;c-functions:src/main/c/seg3_calls.c
+0x313A3;226;FUN_4000_13a3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 22"
+0x31485;84;FUN_4000_1485;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x314D9;466;FUN_4000_14d9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 18"
+0x316AB;449;FUN_4000_16ab;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x3186C;85;FUN_4000_186c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 0"
+0x318C1;314;FUN_4000_18c1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x319FB;458;FUN_4000_19fb;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x31BC5;117;FUN_4000_1bc5;c-frameless;"no frame; no low-level; calls 6"
+0x31C3A;575;FUN_4000_1c3a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x31E79;633;FUN_4000_1e79;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x320F2;95;show_flag_bits;recovered-C;c-functions:src/main/c/show_flag_bits.c
+0x32151;10;print_panel_marker;recovered-C;c-functions:src/main/c/panel_text.c
+0x3215B;29;fill_panel;recovered-C;c-functions:src/main/c/panel_text.c
+0x32178;41;set_panel_bounds;recovered-C;c-functions:src/main/c/panel_text.c
+0x321A1;83;FUN_4000_21a1;c-frameless;"no frame; no low-level; calls 3"
+0x321F4;92;FUN_4000_21f4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x32250;93;FUN_4000_2250;c-frameless;"no frame; no low-level; calls 2"
+0x322AD;58;thunk_FUN_4000_22e7;artifact;Ghidra artifact (case label/thunk)
+0x322E7;153;FUN_4000_22e7;c-frameless;"no frame; no low-level; calls 2"
+0x32380;26;call_driver_15;recovered-C;c-functions:src/main/c/misc.c
+0x3239A;80;FUN_4000_239a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 7"
+0x323EA;33;redraw_panel_portrait;recovered-C;c-functions:src/main/c/misc.c
+0x3240B;25;redraw_panel_sprite;recovered-C;c-functions:src/main/c/misc.c
+0x32424;467;FUN_4000_2424;c-frame-inline-asm;"frame; low-level: in,out,sti; calls 12"
+0x325F7;259;FUN_4000_25f7;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x326FA;327;FUN_4000_26fa;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x32841;157;FUN_4000_2841;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x328DE;71;set_question_bit;recovered-C;c-functions:src/main/c/set_question_bit.c
+0x32925;42;div_gold;recovered-C;c-functions:src/main/c/math.c
+0x3294F;114;FUN_4000_294f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x329C1;37;shift_scenario;recovered-C;c-functions:src/main/c/math.c
+0x329E6;101;FUN_4000_29e6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x32A4B;328;FUN_4000_2a4b;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x32B93;166;FUN_4000_2b93;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x32C39;86;add_crew_member;recovered-C;c-functions:src/main/c/add_crew_member.c
+0x32C8F;40;waitress_stat;recovered-C;c-functions:src/main/c/misc.c
+0x32CB7;20;read_far_byte_61a;recovered-C;c-functions:src/main/c/read_far_byte_61a.c
+0x32CCB;43;read_far_word_61a;recovered-C;c-functions:src/main/c/read_far_word_61a.c
+0x32CF6;18;build_far_ptr_61a;recovered-C;c-functions:src/main/c/build_far_ptr_61a.c
+0x32D08;111;FUN_4000_2d08;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x32D77;46;int_to_dec;recovered-C;c-functions:src/main/c/int_to_dec.c
+0x32DA5;292;FUN_4000_2da5;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x32EC9;66;FUN_4000_2ec9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x32F0B;136;FUN_4000_2f0b;c-frameless;"no frame; no low-level; calls 8"
+0x32F93;248;FUN_4000_2f93;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x3308B;108;source_operand;recovered-C;c-functions:src/main/c/source_operand.c
+0x330F7;71;dest_operand;recovered-C;c-functions:src/main/c/dest_operand.c
+0x3313E;512;FUN_4000_313e;switch-candidate;switch@0x331E8
+0x3333E;314;FUN_4000_333e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x33478;399;FUN_4000_3478;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 9"
+0x33607;840;FUN_4000_3607;switch-candidate;switch@0x33626
+0x3394F;165;FUN_4000_394f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x339F4;145;FUN_4000_39f4;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x33A85;164;FUN_4000_3a85;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x33B29;33;FUN_4000_3b29;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x33B4A;124;FUN_4000_3b4a;c-frameless;"no frame; no low-level; calls 4"
+0x33BC6;182;FUN_4000_3bc6;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x33C7C;34;FUN_4000_3c7c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x33C9E;76;FUN_4000_3c9e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x33CEA;76;FUN_4000_3cea;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x33D36;42;FUN_4000_3d36;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x33D60;170;FUN_4000_3d60;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x33E0A;7;FUN_4000_3e0a;c-frame-bp;"frame without mov sp,bp; no low-level; calls 0"
+0x33E11;13;FUN_4000_3e11;asm-bp-noframe;"no frame but uses bp; no low-level; calls 1"
+0x33E1E;211;FUN_4000_3e1e;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x33EF1;200;FUN_4000_3ef1;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 4"
+0x33FB9;198;FUN_4000_3fb9;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x3407F;92;FUN_4000_407f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x340DB;292;FUN_4000_40db;switch-candidate;switch@0x34117,0x3414F
+0x341FF;112;FUN_4000_41ff;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x3426F;23;dec_c1c0_27;recovered-C;c-functions:src/main/c/misc5.c
+0x34286;2;FUN_4000_4286;c-frameless;"no frame; no low-level; calls 0"
+0x34288;265;FUN_4000_4288;asm-lowlevel;"no frame; low-level: in; calls 12"
+0x34391;380;FUN_4000_4391;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x3450D;301;FUN_4000_450d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 15"
+0x3463A;1;noop_463a;recovered-C;c-functions:src/main/c/stubs.c
+0x3463B;1;noop_463b;recovered-C;c-functions:src/main/c/stubs.c
+0x3463C;1;noop_463c;recovered-C;c-functions:src/main/c/stubs.c
+0x3463D;1;noop_463d;recovered-C;c-functions:src/main/c/stubs.c
+0x3463E;1;noop_463e;recovered-C;c-functions:src/main/c/stubs.c
+0x3463F;1;noop_463f;recovered-C;c-functions:src/main/c/stubs.c
+0x34640;1;noop_4640;recovered-C;c-functions:src/main/c/stubs.c
+0x34641;1;noop_4641;recovered-C;c-functions:src/main/c/stubs.c
+0x34642;1;noop_4642;recovered-C;c-functions:src/main/c/stubs.c
+0x34643;65;FUN_4000_4643;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x34684;46;FUN_4000_4684;c-frameless;"no frame; no low-level; calls 0"
+0x346B2;16;call_2aca_8a;recovered-C;c-functions:src/main/c/misc2.c
+0x346C2;219;FUN_4000_46c2;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 16"
+0x3479D;384;FUN_4000_479d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x3491D;89;FUN_4000_491d;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x34976;406;FUN_4000_4976;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 21"
+0x34B0C;103;FUN_4000_4b0c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x34B73;16;call_2aca_8b;recovered-C;c-functions:src/main/c/misc2.c
+0x34B83;193;FUN_4000_4b83;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 14"
+0x34C44;108;FUN_4000_4c44;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x34CB0;97;FUN_4000_4cb0;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x34D11;45;FUN_4000_4d11;c-frameless;"no frame; no low-level; calls 3"
+0x34D3E;18;open_colony_file;recovered-C;c-functions:src/main/c/open_colony.c
+0x34D50;16;close_handle_c0b6;recovered-C;c-functions:src/main/c/close_handle_c0b6.c
+0x34D60;29;gfx_call_125;recovered-C;c-functions:src/main/c/gfx_call_125.c
+0x34D7D;117;FUN_4000_4d7d;c-frame-bp;"frame without mov sp,bp; no low-level; calls 9"
+0x34DF2;165;FUN_4000_4df2;asm-bp-noframe;"no frame but uses bp; no low-level; calls 10"
+0x34E97;8;FUN_4000_4e97;c-frameless;"no frame; no low-level; calls 1"
+0x34E9F;75;has_provisions;recovered-C;c-functions:src/main/c/has_provisions.c
+0x34EEA;211;FUN_4000_4eea;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x34FBD;471;FUN_4000_4fbd;c-frameless;"no frame; no low-level; calls 29"
+0x35194;157;FUN_4000_5194;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 11"
+0x35231;53;FUN_4000_5231;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 3"
+0x35266;238;FUN_4000_5266;c-frameless;"no frame; no low-level; calls 18"
+0x35354;121;FUN_4000_5354;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x353CD;136;FUN_4000_53cd;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 8"
+0x35455;277;FUN_4000_5455;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 13"
+0x3556A;31;set_rect;recovered-C;c-functions:src/main/c/misc5.c
+0x35589;58;FUN_4000_5589;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x355C3;499;FUN_4000_55c3;switch-candidate;switch@0x355FC
+0x357B6;1;noop_57b6;recovered-C;c-functions:src/main/c/stubs.c
+0x357B7;2;noop_57b7;recovered-C;c-functions:src/main/c/stubs.c
+0x357B9;46;read_record_data;recovered-C;c-functions:src/main/c/read_record_data.c
+0x357E7;49;read_record_far;recovered-C;c-functions:src/main/c/read_record_far.c
+0x35818;15;reset_c785;recovered-C;c-functions:src/main/c/misc5.c
+0x35827;61;read_file_byte;recovered-C;c-functions:src/main/c/read_file_byte.c
+0x35864;73;FUN_4000_5864;c-frameless;"no frame; no low-level; calls 1"
+0x358AD;85;FUN_4000_58ad;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x35902;73;FUN_4000_5902;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x3594B;47;read_record_header;recovered-C;c-functions:src/main/c/read_record_header.c
+0x3597A;421;FUN_4000_597a;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x35B1F;375;FUN_4000_5b1f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 12"
+0x35C96;29;gfx_call_10;recovered-C;c-functions:src/main/c/gfx_call_10.c
+0x35CB3;380;FUN_4000_5cb3;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 10"
+0x35E2F;747;FUN_4000_5e2f;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 23"
+0x3611A;30;get_table_entry_20;recovered-C;c-functions:src/main/c/get_table_entry_20.c
+0x36138;20;index_from_ptr;recovered-C;c-functions:src/main/c/seg3_helpers.c
+0x3614C;42;find_free_c0d6;recovered-C;c-functions:src/main/c/find_free_c0d6.c
+0x36176;195;FUN_4000_6176;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 6"
+0x36239;55;FUN_4000_6239;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x36270;63;FUN_4000_6270;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x362AF;100;FUN_4000_62af;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x36313;73;FUN_4000_6313;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 2"
+0x3635C;86;FUN_4000_635c;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 5"
+0x363B2;70;FUN_4000_63b2;c-frameless;"no frame; no low-level; calls 3"
+0x363F8;4;set_bd9a;recovered-C;c-functions:src/main/c/misc5.c
+0x363FC;51;FUN_4000_63fc;c-frame;"frame push bp/mov bp,sp + mov sp,bp; no low-level; calls 1"
+0x3642F;55;FUN_4000_642f;c-frameless;"no frame; no low-level; calls 2"
+0x36466;32;FUN_4000_6466;asm-lowlevel;"no frame; low-level: int; calls 0"
+0x36486;20;FUN_4000_6486;asm-known;names.csv:ems_get_status
+0x3649A;13;caseD_0;artifact;Ghidra artifact (case label/thunk)
+0x364A7;25;FUN_4000_64a7;asm-known;names.csv:ems_get_mappable_count
+0x364C0;31;FUN_4000_64c0;asm-known;names.csv:ems_get_page_count
+0x364DF;26;FUN_4000_64df;asm-known;names.csv:ems_get_page_frame
+0x364F9;27;FUN_4000_64f9;asm-known;names.csv:ems_alloc_pages
+0x36514;23;FUN_4000_6514;asm-known;names.csv:ems_get_mappable_array
+0x3652B;22;FUN_4000_652b;asm-known;names.csv:ems_map_page
+0x36541;47;FUN_4000_6541;asm-known;names.csv:ems_free_pages

@@ -18,8 +18,11 @@ every AI-assisted change.
 
 1. **Never add, request, generate or copy:** original executables, data files,
    graphics, music, sound, text banks, save files, game-art screenshots, or full
-   disassembly/decompilation dumps. Do not put hashes of private data in code
-   changes unless they are already public research facts.
+   disassembly/decompilation dumps. The reconstructed stage-1 assembly already
+   maintained in `src_dos/` for the C-recovery campaign is the documented
+   exception; the original executable and game data remain forbidden. Do not
+   put hashes of private data in code changes unless they are already public
+   research facts.
 2. **Keep the repository data-free.** If a test needs original data, it must
    take a user-provided path at run time; it must never commit fixtures made
    from that data.
@@ -46,6 +49,17 @@ every AI-assisted change.
 - `docs/architecture.md` and the relevant `src/uw2_*.c` module
 - `research/` for public technical evidence
 - `docs/ai-collaboration.md` for task shapes and prompt guidance
+- `src_dos/README.md` and `src_dos/AGENTS.md` for the C-source recovery workspace
+
+## C-source recovery workspace
+
+The `src_dos/` directory recovers the original C sources from the byte-exact
+stage-1 assembly. It is a separate task from the portable port: original C
+stays C, original ASM helpers stay ASM, and port test modules are not part of
+it. Read [`src_dos/AGENTS.md`](src_dos/AGENTS.md) before changing anything
+under `src_dos/`. The workspace contains the reconstructed stage-1 assembly,
+the recovered C files and the recovery tools; it does not contain the
+original game files, the compiler or DOSBox.
 
 ## Build and check
 

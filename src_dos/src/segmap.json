@@ -1,0 +1,272 @@
+{
+  "target": {
+    "file": "MAIN.EXE",
+    "size": 293537,
+    "sha256": "6a02745af59b9a95918b42c2e5f8fe249a05f2d48bb33a6d54599536cb1a3eeb"
+  },
+  "header": {
+    "e_magic": "MZ",
+    "e_cblp": 161,
+    "e_cp": 574,
+    "e_crlc": 5422,
+    "e_cparhdr": 1376,
+    "e_minalloc": 1030,
+    "e_maxalloc": 65535,
+    "e_ss": 17104,
+    "e_sp": 14336,
+    "e_csum": 0,
+    "e_ip": 13124,
+    "e_cs": 0,
+    "e_lfarlc": 30,
+    "e_ovno": 0
+  },
+  "image": {
+    "fileOffset": 22016,
+    "size": 271521,
+    "fileEnd": 293537,
+    "paras": 16971
+  },
+  "entry": {
+    "cs": 0,
+    "ip": 13124,
+    "fileOffset": 35140,
+    "ghidraAddress": 78660
+  },
+  "stack": {
+    "ss": 17104,
+    "sp": 14336,
+    "ssFileOffset": 295680,
+    "minallocBytes": 16480
+  },
+  "ds": {
+    "found": true,
+    "para": 13911,
+    "fileOffset": 244592,
+    "stringOffset": 244600,
+    "stringAtDsOffset": 8,
+    "paragraphAligned": true,
+    "relocFramePara": 13915
+  },
+  "bss": {
+    "nearDataSize": 48688,
+    "clearFrom": 48946,
+    "clearTo": 51088
+  },
+  "objects": [
+    {
+      "index": 0,
+      "basePara": 0,
+      "baseFile": 22016,
+      "size": 64576,
+      "fileStart": 22016,
+      "fileEnd": 86591,
+      "kind": "code",
+      "split": false,
+      "relocAsLocation": 291,
+      "relocAsTarget": 3624,
+      "relocMinOff": 5673,
+      "relocMaxOff": 64283
+    },
+    {
+      "index": 1,
+      "basePara": 4036,
+      "baseFile": 86592,
+      "size": 59824,
+      "fileStart": 86592,
+      "fileEnd": 146415,
+      "kind": "code",
+      "split": false,
+      "relocAsLocation": 1851,
+      "relocAsTarget": 735,
+      "relocMinOff": 54,
+      "relocMaxOff": 59821
+    },
+    {
+      "index": 2,
+      "basePara": 7775,
+      "baseFile": 146416,
+      "size": 64000,
+      "fileStart": 146416,
+      "fileEnd": 210415,
+      "kind": "code",
+      "split": false,
+      "relocAsLocation": 2253,
+      "relocAsTarget": 203,
+      "relocMinOff": 19,
+      "relocMaxOff": 63996
+    },
+    {
+      "index": 3,
+      "basePara": 11775,
+      "baseFile": 210416,
+      "size": 34176,
+      "fileStart": 210416,
+      "fileEnd": 244591,
+      "kind": "code+data-prefix",
+      "split": false,
+      "relocAsLocation": 829,
+      "relocAsTarget": 851,
+      "relocMinOff": 27,
+      "relocMaxOff": 34160
+    },
+    {
+      "index": 4,
+      "basePara": 13911,
+      "baseFile": 244592,
+      "size": 64,
+      "fileStart": 244592,
+      "fileEnd": 244655,
+      "kind": "data-runtime-prefix",
+      "split": true,
+      "relocAsLocation": 0,
+      "relocAsTarget": 9,
+      "relocMinOff": null,
+      "relocMaxOff": null
+    },
+    {
+      "index": 5,
+      "basePara": 13915,
+      "baseFile": 244656,
+      "size": 48624,
+      "fileStart": 244656,
+      "fileEnd": 293279,
+      "kind": "data-near",
+      "split": false,
+      "relocAsLocation": 197,
+      "relocAsTarget": 0,
+      "relocMinOff": 36380,
+      "relocMaxOff": 48585
+    },
+    {
+      "index": 6,
+      "basePara": 16954,
+      "baseFile": 293280,
+      "size": 257,
+      "fileStart": 293280,
+      "fileEnd": 293536,
+      "kind": "data-runtime-messages",
+      "split": false,
+      "relocAsLocation": 1,
+      "relocAsTarget": 0,
+      "relocMinOff": 16,
+      "relocMaxOff": 16
+    }
+  ],
+  "relocations": {
+    "count": 5422,
+    "tableOffset": 30,
+    "tableEnd": 21718,
+    "frames": [
+      {
+        "frame": 0,
+        "count": 291,
+        "minOffset": 5673,
+        "maxOffset": 64283
+      },
+      {
+        "frame": 4036,
+        "count": 1851,
+        "minOffset": 54,
+        "maxOffset": 59821
+      },
+      {
+        "frame": 7775,
+        "count": 2253,
+        "minOffset": 19,
+        "maxOffset": 63996
+      },
+      {
+        "frame": 11775,
+        "count": 829,
+        "minOffset": 27,
+        "maxOffset": 34160
+      },
+      {
+        "frame": 13915,
+        "count": 197,
+        "minOffset": 36380,
+        "maxOffset": 48585
+      },
+      {
+        "frame": 16954,
+        "count": 1,
+        "minOffset": 16,
+        "maxOffset": 16
+      }
+    ]
+  },
+  "markers": {
+    "C:SNR*.DAT": 247720,
+    "C:SNR*.MES": 247812,
+    "MS Run-Time Library": 244600,
+    "EMMXXXX0": 293132,
+    "<<NMSG>>": 293312
+  },
+  "checks": [
+    {
+      "name": "size matches e_cp/e_cblp",
+      "ok": true,
+      "detail": "header=293537, file=293537"
+    },
+    {
+      "name": "image offset is paragraph aligned",
+      "ok": true,
+      "detail": "0x5600"
+    },
+    {
+      "name": "relocation table fits before image",
+      "ok": true,
+      "detail": "table end=0x54D6, image=0x5600"
+    },
+    {
+      "name": "objects cover image exactly",
+      "ok": true,
+      "detail": "sum=271521, image=271521"
+    },
+    {
+      "name": "first object starts at 0",
+      "ok": true,
+      "detail": "base=0x0"
+    },
+    {
+      "name": "objects are contiguous",
+      "ok": true,
+      "detail": "7 objects"
+    },
+    {
+      "name": "no overlay (e_ovno==0)",
+      "ok": true,
+      "detail": "e_ovno=0"
+    },
+    {
+      "name": "DS base detected",
+      "ok": true,
+      "detail": "paragraph 0x3657"
+    },
+    {
+      "name": "DS base is paragraph aligned",
+      "ok": true,
+      "detail": "string at DS:0x8"
+    },
+    {
+      "name": "DGROUP prefix is 64 bytes",
+      "ok": true,
+      "detail": "64 B"
+    },
+    {
+      "name": "marker C:SNR*.DAT",
+      "ok": true,
+      "detail": "0x3C7A8"
+    },
+    {
+      "name": "marker EMMXXXX0 (EMS)",
+      "ok": true,
+      "detail": "0x4790C"
+    },
+    {
+      "name": "marker MS Run-Time Library",
+      "ok": true,
+      "detail": "0x3BB78"
+    }
+  ]
+}

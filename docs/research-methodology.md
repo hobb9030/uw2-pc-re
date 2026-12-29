@@ -23,11 +23,12 @@ and remain useful for the port:
 - treat the original binary as the only final authority;
 - use objective, reproducible gates (a verification script for each claim).
 
-The reconstructed assembly, the original binary and the byte-exact build
-pipeline are **not** included in this public snapshot. The byte-exact result is
-used as a verified behavioural specification and as a source of function
-addresses and data layouts. The public research notes describe the resulting
-map and formats.
+The reconstructed stage-1 assembly is published only as the target material for
+the C-source recovery workspace under [`../src_dos/`](../src_dos/README.md).
+The original binary and the byte-exact build pipeline are **not** included in
+this public snapshot. The byte-exact result is used as a verified behavioural
+specification and as a source of function addresses and data layouts. The
+public research notes describe the resulting map and formats.
 
 ## Stage 2: native port (current work)
 

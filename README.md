@@ -51,11 +51,23 @@ third-party material. Read [LEGAL.md](LEGAL.md) before using or contributing.
 | [`src/`](src) | C11 port sources. All code comments are in English. |
 | [`docs/`](docs) | English documentation: status, architecture, build, research sources, roadmap and collaboration guides. |
 | [`research/`](research) | Public research notes on the target release, binary layout, data formats and script VM. |
+| [`src_dos/`](src_dos) | C-source recovery workspace: recovered C, reconstructed stage-1 assembly, recovery tools and methodology. |
 | [`CMakeLists.txt`](CMakeLists.txt) | Portable CMake build for Windows and Linux. |
 | [`LICENSE`](LICENSE) | MIT license for the project's own work. |
 | [`LEGAL.md`](LEGAL.md) | Copyright, asset policy and takedown information. |
 | [`CREDITS.md`](CREDITS.md) | Game rights holders, prior research and tools. |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute safely and usefully. |
+
+## C-source recovery workspace
+
+The [`src_dos/`](src_dos) directory is a separate, self-contained workspace for
+recovering the original C sources of `MAIN.EXE` from the project's byte-exact
+stage-1 assembly. It contains the recovered C files and their manifest, the
+reconstructed stage-1 assembly, the recovery tools and the methodology. The
+task is distinct from the portable port: original C stays C, original ASM
+helpers stay ASM. The workspace needs a locally supplied `MAIN.EXE`, Microsoft
+C 6.00A and DOSBox; it does not distribute them. Start with
+[`src_dos/README.md`](src_dos/README.md).
 
 ## Quick start
 
@@ -147,6 +159,7 @@ See [docs/status.md](docs/status.md) for the fuller picture and
 | [docs/ai-collaboration.md](docs/ai-collaboration.md) | Guidance for contributors using frontier AI models/agents. |
 | [docs/glossary.md](docs/glossary.md) | Terms used in the code and research notes. |
 | [research/](research) | Technical research notes (target release, binary map, formats, VM, saves). |
+| [`src_dos/README.md`](src_dos/README.md) | C-source recovery workspace, setup and contributor guide. |
 
 ## Research background
 
